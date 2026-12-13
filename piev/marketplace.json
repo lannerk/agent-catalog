@@ -1,7 +1,2864 @@
 {
   "name": "piev",
-  "owner": { "name": "lannerk", "url": "https://github.com/lannerk" },
-  "interface": { "displayName": "PiEv" },
+  "owner": {
+    "name": "lannerk",
+    "url": "https://github.com/lannerk"
+  },
+  "interface": {
+    "displayName": "PiEv"
+  },
   "description": "PiEv plugins (Agent Plugins 1.0 packages; the entries use what Claude Code and Codex marketplaces share, so either can read this file too).",
-  "plugins": []
+  "plugins": [
+    {
+      "name": "style-texture",
+      "title": "PiEv 风格 · 质感",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lannerk/agent-catalog.git",
+        "path": "styles/style-texture",
+        "sha": "3601e1ae08dee3e4745cc63a1425c42d5e98bf93"
+      },
+      "description": "Official PiEv style pack (Texture): 24 styles, colours, fonts and restricted rules only (style-pack/1.1), no scripts. PiEv package id piev.style-texture.",
+      "version": "1.0.0",
+      "category": "style",
+      "tags": [
+        "recommended",
+        "style"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/lannerk/agent-catalog/tree/main/styles/style-texture",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "piev": {
+        "style": {
+          "count": 24,
+          "swatch": {
+            "light": {
+              "canvas": "#ece2d0",
+              "surface": "#fffaf0",
+              "accent": "#cc4641",
+              "fg": "#2f2a22"
+            },
+            "dark": {
+              "canvas": "#ece2d0",
+              "surface": "#fffaf0",
+              "accent": "#cc4641",
+              "fg": "#2f2a22"
+            }
+          },
+          "styles": [
+            {
+              "id": "collage-freeform-light-shadow",
+              "label": "拼贴·异形·轻影",
+              "swatch": {
+                "canvas": "#ece2d0",
+                "surface": "#fffaf0",
+                "accent": "#cc4641",
+                "fg": "#2f2a22"
+              },
+              "swatchLight": {
+                "canvas": "#ece2d0",
+                "surface": "#fffaf0",
+                "accent": "#cc4641",
+                "fg": "#2f2a22"
+              }
+            },
+            {
+              "id": "collage-pill-light-shadow",
+              "label": "拼贴·胶囊·轻影",
+              "swatch": {
+                "canvas": "#f4ead8",
+                "surface": "#fff8ec",
+                "accent": "#bc534c",
+                "fg": "#2a2220"
+              },
+              "swatchLight": {
+                "canvas": "#f4ead8",
+                "surface": "#fff8ec",
+                "accent": "#bc534c",
+                "fg": "#2a2220"
+              }
+            },
+            {
+              "id": "collage",
+              "label": "拼贴",
+              "swatch": {
+                "canvas": "#d8d2c4",
+                "surface": "#f7f2e6",
+                "accent": "#d64545",
+                "fg": "#2a2622"
+              },
+              "swatchLight": {
+                "canvas": "#d8d2c4",
+                "surface": "#f7f2e6",
+                "accent": "#d24444",
+                "fg": "#2a2622"
+              }
+            },
+            {
+              "id": "grain-grey-soft",
+              "label": "颗粒噪点·灰·微圆",
+              "swatch": {
+                "canvas": "#f2efe8",
+                "surface": "#f4efe3",
+                "accent": "#79756b",
+                "fg": "#3a382f"
+              },
+              "swatchLight": {
+                "canvas": "#f2efe8",
+                "accent": "#79756b",
+                "fg": "#3a382f"
+              }
+            },
+            {
+              "id": "grain-orange-rounded",
+              "label": "颗粒噪点·橙·圆润",
+              "swatch": {
+                "canvas": "#eee6d8",
+                "surface": "#f6f0e4",
+                "accent": "#a86438",
+                "fg": "#332c20"
+              },
+              "swatchLight": {
+                "canvas": "#eee6d8",
+                "surface": "#f6f0e4",
+                "accent": "#a86438",
+                "fg": "#332c20"
+              }
+            },
+            {
+              "id": "grain",
+              "label": "颗粒噪点",
+              "swatch": {
+                "canvas": "#e8e2d3",
+                "surface": "#f4efe3",
+                "accent": "#b5533c",
+                "fg": "#2d2620"
+              },
+              "swatchLight": {
+                "canvas": "#e8e2d3",
+                "surface": "#f4efe3",
+                "accent": "#b5533c",
+                "fg": "#2d2620"
+              }
+            },
+            {
+              "id": "maximalism-magenta-round",
+              "label": "极繁主义·品红·大圆",
+              "swatch": {
+                "canvas": "#ffe9f3",
+                "surface": "#fffdf7",
+                "accent": "#c026d3",
+                "fg": "#2b0a3d"
+              },
+              "swatchLight": {
+                "canvas": "#ffe9f3",
+                "surface": "#fffdf7",
+                "accent": "#c026d3",
+                "fg": "#2b0a3d"
+              }
+            },
+            {
+              "id": "maximalism-orange-rounded",
+              "label": "极繁主义·橙·圆润",
+              "swatch": {
+                "canvas": "#2b1a3d",
+                "surface": "#4a2f63",
+                "accent": "#ff7a3d",
+                "fg": "#fdf3ff"
+              },
+              "swatchLight": {
+                "canvas": "#2b1a3d",
+                "surface": "#4a2f63",
+                "accent": "#ff7a3d",
+                "fg": "#fdf3ff"
+              }
+            },
+            {
+              "id": "maximalism",
+              "label": "极繁主义",
+              "swatch": {
+                "canvas": "#ece0c4",
+                "surface": "#fdf6e9",
+                "accent": "#c9a227",
+                "fg": "#2a1a12"
+              },
+              "swatchLight": {
+                "canvas": "#ece0c4",
+                "surface": "#fdf6e9",
+                "accent": "#c9a227",
+                "fg": "#2a1a12"
+              }
+            },
+            {
+              "id": "metallic-cobalt-rounded",
+              "label": "金属质感·钴蓝·圆润",
+              "swatch": {
+                "canvas": "#b8c0ca",
+                "surface": "#dce2e9",
+                "accent": "#42515f",
+                "fg": "#28313b"
+              },
+              "swatchLight": {
+                "canvas": "#b8c0ca",
+                "surface": "#dce2e9",
+                "accent": "#42515f",
+                "fg": "#28313b"
+              }
+            },
+            {
+              "id": "metallic-rounded-deep-shadow",
+              "label": "金属质感·圆润·深影",
+              "swatch": {
+                "canvas": "#1f2026",
+                "surface": "#202329",
+                "accent": "#cfdde8",
+                "fg": "#e8eef4"
+              },
+              "swatchLight": {
+                "canvas": "#1f2026",
+                "surface": "#202329",
+                "accent": "#cfdde8",
+                "fg": "#e8eef4"
+              }
+            },
+            {
+              "id": "metallic",
+              "label": "金属质感",
+              "swatch": {
+                "canvas": "#c9ccd2",
+                "fg": "#1e2128"
+              },
+              "swatchLight": {
+                "canvas": "#c9ccd2",
+                "surface": "#e9eaee",
+                "accent": "#4b5a75",
+                "fg": "#1e2128"
+              }
+            },
+            {
+              "id": "skeuomorphism-cobalt-rounded",
+              "label": "拟物化·钴蓝·圆润",
+              "swatch": {
+                "canvas": "#d8dce1",
+                "surface": "#e9ecef",
+                "accent": "#4773c0",
+                "fg": "#242a31"
+              },
+              "swatchLight": {
+                "canvas": "#d8dce1",
+                "surface": "#e9ecef",
+                "accent": "#4773c0",
+                "fg": "#242a31"
+              }
+            },
+            {
+              "id": "skeuomorphism-cobalt-soft",
+              "label": "拟物化·钴蓝·微圆",
+              "swatch": {
+                "canvas": "#d8dde3",
+                "surface": "#e9ebee",
+                "accent": "#4b74c4",
+                "fg": "#1f2937"
+              },
+              "swatchLight": {
+                "canvas": "#d8dde3",
+                "surface": "#e9ebee",
+                "accent": "#4b74c4",
+                "fg": "#1f2937"
+              }
+            },
+            {
+              "id": "skeuomorphism",
+              "label": "拟物化",
+              "swatch": {
+                "canvas": "#d9d2c3",
+                "surface": "#f6f1e6",
+                "accent": "#b5651d",
+                "fg": "#3b2f22"
+              },
+              "swatchLight": {
+                "canvas": "#d9d2c3",
+                "surface": "#f6f1e6",
+                "accent": "#ae611c",
+                "fg": "#3b2f22"
+              }
+            },
+            {
+              "id": "steampunk-amber-rounded",
+              "label": "蒸汽朋克·琥珀·圆润",
+              "swatch": {
+                "canvas": "#241a12",
+                "surface": "#2c1f14",
+                "accent": "#c9a24b",
+                "fg": "#ecd9b8"
+              },
+              "swatchLight": {
+                "canvas": "#241a12",
+                "surface": "#2c1f14",
+                "accent": "#c9a24b",
+                "fg": "#ecd9b8"
+              }
+            },
+            {
+              "id": "steampunk-soft-shadow-gradient-ground",
+              "label": "蒸汽朋克·柔影·渐变底",
+              "swatch": {
+                "canvas": "#f0e2c0",
+                "surface": "#f8efda",
+                "accent": "#957029",
+                "fg": "#3d2a12"
+              },
+              "swatchLight": {
+                "canvas": "#f0e2c0",
+                "surface": "#f8efda",
+                "accent": "#957029",
+                "fg": "#3d2a12"
+              }
+            },
+            {
+              "id": "steampunk",
+              "label": "蒸汽朋克",
+              "swatch": {
+                "canvas": "#2b1d14",
+                "surface": "#3d2a1c",
+                "fg": "#f1e2c6"
+              }
+            },
+            {
+              "id": "tactile-orange-rounded",
+              "label": "触感拟态·橙·圆润",
+              "swatch": {
+                "canvas": "#efe9df",
+                "surface": "#efede8",
+                "accent": "#827257",
+                "fg": "#3a352e"
+              },
+              "swatchLight": {
+                "canvas": "#efe9df",
+                "accent": "#827257",
+                "fg": "#3a352e"
+              }
+            },
+            {
+              "id": "tactile-rounded-textured",
+              "label": "触感拟态·圆润·纹理底",
+              "swatch": {
+                "canvas": "#dfe4e8",
+                "surface": "#eef1f4",
+                "accent": "#587793",
+                "fg": "#2e3640"
+              },
+              "swatchLight": {
+                "canvas": "#dfe4e8",
+                "surface": "#eef1f4",
+                "accent": "#587793",
+                "fg": "#2e3640"
+              }
+            },
+            {
+              "id": "tactile",
+              "label": "触感拟态",
+              "swatch": {
+                "canvas": "#e6e4df",
+                "surface": "#efede8",
+                "accent": "#3f6e8c",
+                "fg": "#26261f"
+              },
+              "swatchLight": {
+                "canvas": "#e6e4df",
+                "surface": "#efede8",
+                "accent": "#3f6e8c",
+                "fg": "#26261f"
+              }
+            },
+            {
+              "id": "vintage-deep-shadow-textured",
+              "label": "复古印刷·深影·纹理底",
+              "swatch": {
+                "canvas": "#e6dcc3",
+                "surface": "#f2ead4",
+                "accent": "#9c4a2f",
+                "fg": "#3f3220"
+              },
+              "swatchLight": {
+                "canvas": "#e6dcc3",
+                "surface": "#f2ead4",
+                "accent": "#9c4a2f",
+                "fg": "#3f3220"
+              }
+            },
+            {
+              "id": "vintage-orange-soft",
+              "label": "复古印刷·橙·微圆",
+              "swatch": {
+                "canvas": "#f1e6cf",
+                "surface": "#f6ecda",
+                "accent": "#9f694a",
+                "fg": "#4a3826"
+              },
+              "swatchLight": {
+                "canvas": "#f1e6cf",
+                "surface": "#f6ecda",
+                "accent": "#9f694a",
+                "fg": "#4a3826"
+              }
+            },
+            {
+              "id": "vintage",
+              "label": "复古印刷",
+              "swatch": {
+                "canvas": "#e9dfc8",
+                "surface": "#f3ead6",
+                "accent": "#9b2d2d",
+                "fg": "#2e2418"
+              },
+              "swatchLight": {
+                "canvas": "#e9dfc8",
+                "surface": "#f3ead6",
+                "accent": "#9b2d2d",
+                "fg": "#2e2418"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "style-flat",
+      "title": "PiEv 风格 · 扁平",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lannerk/agent-catalog.git",
+        "path": "styles/style-flat",
+        "sha": "3601e1ae08dee3e4745cc63a1425c42d5e98bf93"
+      },
+      "description": "Official PiEv style pack (Flat): 33 styles, colours, fonts and restricted rules only (style-pack/1.1), no scripts. PiEv package id piev.style-flat.",
+      "version": "1.0.0",
+      "category": "style",
+      "tags": [
+        "recommended",
+        "style"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/lannerk/agent-catalog/tree/main/styles/style-flat",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "piev": {
+        "style": {
+          "count": 33,
+          "swatch": {
+            "light": {
+              "canvas": "#ffe6f2",
+              "surface": "#fff",
+              "accent": "#e0284b",
+              "fg": "#1a1a1a"
+            },
+            "dark": {
+              "canvas": "#ffe6f2",
+              "surface": "#fff",
+              "accent": "#e0284b",
+              "fg": "#1a1a1a"
+            }
+          },
+          "styles": [
+            {
+              "id": "anti-design-crimson-pill",
+              "label": "反设计·赤红·胶囊",
+              "swatch": {
+                "canvas": "#ffe6f2",
+                "surface": "#fff",
+                "accent": "#e0284b",
+                "fg": "#1a1a1a"
+              },
+              "swatchLight": {
+                "canvas": "#ffe6f2",
+                "surface": "#fff",
+                "accent": "#e0284b",
+                "fg": "#1a1a1a"
+              }
+            },
+            {
+              "id": "anti-design-emerald-pill",
+              "label": "反设计·翠绿·胶囊",
+              "swatch": {
+                "canvas": "#fffbe7",
+                "surface": "#ffd9e0",
+                "accent": "#008743",
+                "fg": "#c20061"
+              },
+              "swatchLight": {
+                "canvas": "#fffbe7",
+                "surface": "#ffd9e0",
+                "accent": "#008743",
+                "fg": "#9b004e"
+              }
+            },
+            {
+              "id": "anti-design",
+              "label": "反设计",
+              "swatch": {
+                "canvas": "#f0ff3c",
+                "surface": "#ffffff",
+                "accent": "#7b00ff",
+                "fg": "#0a0a0a"
+              },
+              "swatchLight": {
+                "canvas": "#f0ff3c",
+                "surface": "#ffffff",
+                "accent": "#7b00ff",
+                "fg": "#0a0a0a"
+              }
+            },
+            {
+              "id": "bauhaus-crimson-bold-line",
+              "label": "包豪斯·赤红·粗线",
+              "swatch": {
+                "canvas": "#f2f0e6",
+                "surface": "#fff",
+                "accent": "#e5231c",
+                "fg": "#1a1a1a"
+              },
+              "swatchLight": {
+                "canvas": "#f2f0e6",
+                "surface": "#fff",
+                "accent": "#e5231c",
+                "fg": "#1a1a1a"
+              }
+            },
+            {
+              "id": "bauhaus-crimson-hard-shadow",
+              "label": "包豪斯·赤红·硬影",
+              "swatch": {
+                "canvas": "#f4f1ea",
+                "surface": "#ffffff",
+                "accent": "#d32f2f",
+                "fg": "#1a1a1a"
+              },
+              "swatchLight": {
+                "canvas": "#f4f1ea",
+                "surface": "#ffffff",
+                "accent": "#d32f2f",
+                "fg": "#1a1a1a"
+              }
+            },
+            {
+              "id": "bauhaus",
+              "label": "包豪斯",
+              "swatch": {
+                "canvas": "#f3efe6",
+                "surface": "#ffffff",
+                "accent": "#d93025",
+                "fg": "#141414"
+              },
+              "swatchLight": {
+                "canvas": "#f3efe6",
+                "surface": "#ffffff",
+                "accent": "#d93025",
+                "fg": "#141414"
+              }
+            },
+            {
+              "id": "dopamine-crimson-gradient-ground",
+              "label": "多巴胺·赤红·渐变底",
+              "swatch": {
+                "canvas": "#fff7d6",
+                "surface": "#ffffff",
+                "accent": "#d13f59",
+                "fg": "#2d1b4e"
+              },
+              "swatchLight": {
+                "canvas": "#fff7d6",
+                "surface": "#ffffff",
+                "accent": "#d13f59",
+                "fg": "#2d1b4e"
+              }
+            },
+            {
+              "id": "dopamine-rose-thin-line",
+              "label": "多巴胺·玫粉·细线",
+              "swatch": {
+                "canvas": "#ffd93d",
+                "surface": "#fff",
+                "accent": "#c7486c",
+                "fg": "#1d2433"
+              },
+              "swatchLight": {
+                "canvas": "#ffd93d",
+                "surface": "#fff",
+                "accent": "#c7486c",
+                "fg": "#1d2433"
+              }
+            },
+            {
+              "id": "dopamine",
+              "label": "多巴胺",
+              "swatch": {
+                "canvas": "#fff7e0",
+                "surface": "#ffffff",
+                "accent": "#7c3aed",
+                "fg": "#1f1235"
+              },
+              "swatchLight": {
+                "canvas": "#fff7e0",
+                "surface": "#ffffff",
+                "accent": "#7c3aed",
+                "fg": "#1f1235"
+              }
+            },
+            {
+              "id": "editorial-crimson-square",
+              "label": "杂志编辑风·赤红·方角",
+              "swatch": {
+                "canvas": "#faf8f4",
+                "surface": "#fff",
+                "accent": "#b23a2e",
+                "fg": "#1a1a1a"
+              },
+              "swatchLight": {
+                "canvas": "#faf8f4",
+                "surface": "#fff",
+                "accent": "#b23a2e",
+                "fg": "#1a1a1a"
+              }
+            },
+            {
+              "id": "editorial-ink-serif",
+              "label": "杂志编辑风·墨黑·衬线",
+              "swatch": {
+                "canvas": "#faf7ef",
+                "surface": "#ffffff",
+                "accent": "#161512",
+                "fg": "#161512"
+              },
+              "swatchLight": {
+                "canvas": "#faf7ef",
+                "surface": "#ffffff",
+                "accent": "#161512",
+                "fg": "#161512"
+              }
+            },
+            {
+              "id": "editorial",
+              "label": "杂志编辑风",
+              "swatch": {
+                "canvas": "#faf8f4",
+                "surface": "#faf8f4",
+                "accent": "#8a1c1c",
+                "fg": "#1a1714"
+              },
+              "swatchLight": {
+                "canvas": "#faf8f4",
+                "surface": "#faf8f4",
+                "accent": "#8a1c1c",
+                "fg": "#1a1714"
+              }
+            },
+            {
+              "id": "flat-cobalt-square",
+              "label": "扁平化·钴蓝·方角",
+              "swatch": {
+                "canvas": "#f5f5f5",
+                "surface": "#ffffff",
+                "accent": "#1d78c6",
+                "fg": "#212529"
+              },
+              "swatchLight": {
+                "canvas": "#f5f5f5",
+                "surface": "#ffffff",
+                "accent": "#1d78c6",
+                "fg": "#212529"
+              }
+            },
+            {
+              "id": "flat-rounded-soft-shadow",
+              "label": "扁平化·圆润·柔影",
+              "swatch": {
+                "canvas": "#f4f6fb",
+                "surface": "#ffffff",
+                "accent": "#3472d8",
+                "fg": "#18212f"
+              },
+              "swatchLight": {
+                "canvas": "#f4f6fb",
+                "surface": "#ffffff",
+                "accent": "#3472d8",
+                "fg": "#18212f"
+              }
+            },
+            {
+              "id": "flat",
+              "label": "扁平化",
+              "swatch": {
+                "canvas": "#eef1f5",
+                "surface": "#ffffff",
+                "accent": "#1e88e5",
+                "fg": "#171a21"
+              },
+              "swatchLight": {
+                "canvas": "#eef1f5",
+                "surface": "#ffffff",
+                "accent": "#1a78ca",
+                "fg": "#171a21"
+              }
+            },
+            {
+              "id": "memphis-crimson-gradient-ground",
+              "label": "孟菲斯·赤红·渐变底",
+              "swatch": {
+                "canvas": "#fdf6e3",
+                "surface": "#ffffff",
+                "accent": "#db335c",
+                "fg": "#191923"
+              },
+              "swatchLight": {
+                "canvas": "#fdf6e3",
+                "surface": "#ffffff",
+                "accent": "#db335c",
+                "fg": "#191923"
+              }
+            },
+            {
+              "id": "memphis-cyan-soft",
+              "label": "孟菲斯·青·微圆",
+              "swatch": {
+                "canvas": "#ff5e7d",
+                "surface": "#ffffff",
+                "accent": "#00808a",
+                "fg": "#1d1d1d"
+              },
+              "swatchLight": {
+                "canvas": "#ff5e7d",
+                "surface": "#ffffff",
+                "accent": "#00808a",
+                "fg": "#1d1d1d"
+              }
+            },
+            {
+              "id": "memphis",
+              "label": "孟菲斯",
+              "swatch": {
+                "canvas": "#fdf5e6",
+                "surface": "#ffffff",
+                "accent": "#ff3f8e",
+                "fg": "#111111"
+              },
+              "swatchLight": {
+                "canvas": "#fdf5e6",
+                "surface": "#ffffff",
+                "accent": "#ff3f8e",
+                "fg": "#111111"
+              }
+            },
+            {
+              "id": "mid-century-freeform-soft-shadow",
+              "label": "中世纪现代·异形·柔影",
+              "swatch": {
+                "canvas": "#efe6d4",
+                "surface": "#f8f2e5",
+                "accent": "#b55c36",
+                "fg": "#3a2f22"
+              },
+              "swatchLight": {
+                "canvas": "#efe6d4",
+                "surface": "#f8f2e5",
+                "accent": "#b55c36",
+                "fg": "#3a2f22"
+              }
+            },
+            {
+              "id": "mid-century-orange-deep-shadow",
+              "label": "中世纪现代·橙·深影",
+              "swatch": {
+                "canvas": "#f3ead8",
+                "surface": "#faf3e4",
+                "accent": "#9d6c3b",
+                "fg": "#3f382a"
+              },
+              "swatchLight": {
+                "canvas": "#f3ead8",
+                "surface": "#faf3e4",
+                "accent": "#9d6c3b",
+                "fg": "#3f382a"
+              }
+            },
+            {
+              "id": "mid-century",
+              "label": "中世纪现代",
+              "swatch": {
+                "canvas": "#efe7d6",
+                "surface": "#f8f3e8",
+                "accent": "#d96c3b",
+                "fg": "#2f2a24"
+              },
+              "swatchLight": {
+                "canvas": "#efe7d6",
+                "surface": "#f8f3e8",
+                "accent": "#b65b32",
+                "fg": "#2f2a24"
+              }
+            },
+            {
+              "id": "minimalism-ink-square",
+              "label": "极简主义·墨黑·方角",
+              "swatch": {
+                "canvas": "#fff",
+                "surface": "#fff",
+                "accent": "#111",
+                "fg": "#111"
+              },
+              "swatchLight": {
+                "canvas": "#fff",
+                "surface": "#fff",
+                "accent": "#111",
+                "fg": "#111"
+              }
+            },
+            {
+              "id": "minimalism-square-flat",
+              "label": "极简主义·方角·无影",
+              "swatch": {
+                "canvas": "#fafafa",
+                "surface": "#ffffff",
+                "accent": "#1a1a1a",
+                "fg": "#1a1a1a"
+              },
+              "swatchLight": {
+                "canvas": "#fafafa",
+                "surface": "#ffffff",
+                "accent": "#1a1a1a",
+                "fg": "#1a1a1a"
+              }
+            },
+            {
+              "id": "minimalism",
+              "label": "极简主义",
+              "swatch": {
+                "canvas": "#ffffff",
+                "surface": "#ffffff",
+                "accent": "#111111",
+                "fg": "#111111"
+              },
+              "swatchLight": {
+                "canvas": "#ffffff",
+                "surface": "#ffffff",
+                "accent": "#111111",
+                "fg": "#111111"
+              }
+            },
+            {
+              "id": "neo-vintage-orange-deep-shadow",
+              "label": "新复古·橙·深影",
+              "swatch": {
+                "canvas": "#f5ecde",
+                "surface": "#fffaf2",
+                "accent": "#af5f31",
+                "fg": "#33291c"
+              },
+              "swatchLight": {
+                "canvas": "#f5ecde",
+                "surface": "#fffaf2",
+                "accent": "#af5f31",
+                "fg": "#33291c"
+              }
+            },
+            {
+              "id": "neo-vintage-orange-rounded",
+              "label": "新复古·橙·圆润",
+              "swatch": {
+                "canvas": "#f6eeda",
+                "surface": "#fbf7ee",
+                "accent": "#9d6c3b",
+                "fg": "#43382c"
+              },
+              "swatchLight": {
+                "canvas": "#f6eeda",
+                "accent": "#9d6c3b",
+                "fg": "#43382c"
+              }
+            },
+            {
+              "id": "neo-vintage",
+              "label": "新复古",
+              "swatch": {
+                "canvas": "#f3ecdc",
+                "surface": "#fbf7ee",
+                "accent": "#c2452d",
+                "fg": "#2f2721"
+              },
+              "swatchLight": {
+                "canvas": "#f3ecdc",
+                "surface": "#fbf7ee",
+                "accent": "#c2452d",
+                "fg": "#2f2721"
+              }
+            },
+            {
+              "id": "organic-minimalism-amber-round",
+              "label": "有机极简·琥珀·大圆",
+              "swatch": {
+                "canvas": "#f6f1ea",
+                "surface": "#fdfaf6",
+                "accent": "#817459",
+                "fg": "#3a352e"
+              },
+              "swatchLight": {
+                "canvas": "#f6f1ea",
+                "surface": "#fdfaf6",
+                "accent": "#817459",
+                "fg": "#3a352e"
+              }
+            },
+            {
+              "id": "organic-minimalism-emerald-pill",
+              "label": "有机极简·翠绿·胶囊",
+              "swatch": {
+                "canvas": "#efe7d7",
+                "surface": "#fdfbf5",
+                "accent": "#6c7a5f",
+                "fg": "#3e3a30"
+              },
+              "swatchLight": {
+                "canvas": "#efe7d7",
+                "surface": "#fdfbf5",
+                "accent": "#6c7a5f",
+                "fg": "#3e3a30"
+              }
+            },
+            {
+              "id": "organic-minimalism",
+              "label": "有机极简",
+              "swatch": {
+                "canvas": "#f4efe8",
+                "surface": "#fbf8f3",
+                "accent": "#b5654a",
+                "fg": "#3b322b"
+              },
+              "swatchLight": {
+                "canvas": "#f4efe8",
+                "surface": "#fbf8f3",
+                "accent": "#ae6147",
+                "fg": "#3b322b"
+              }
+            },
+            {
+              "id": "swiss-crimson-bold-line",
+              "label": "瑞士国际主义·赤红·粗线",
+              "swatch": {
+                "canvas": "#f4f4f2",
+                "surface": "#fff",
+                "accent": "#e30613",
+                "fg": "#111"
+              },
+              "swatchLight": {
+                "canvas": "#f4f4f2",
+                "surface": "#fff",
+                "accent": "#e30613",
+                "fg": "#111"
+              }
+            },
+            {
+              "id": "swiss-crimson-square",
+              "label": "瑞士国际主义·赤红·方角",
+              "swatch": {
+                "canvas": "#ffffff",
+                "surface": "#ffffff",
+                "accent": "#e30613",
+                "fg": "#000000"
+              },
+              "swatchLight": {
+                "canvas": "#ffffff",
+                "surface": "#ffffff",
+                "accent": "#e30613",
+                "fg": "#000000"
+              }
+            },
+            {
+              "id": "swiss",
+              "label": "瑞士国际主义",
+              "swatch": {
+                "canvas": "#ffffff",
+                "surface": "#ffffff",
+                "accent": "#e30613",
+                "fg": "#000000"
+              },
+              "swatchLight": {
+                "canvas": "#ffffff",
+                "surface": "#ffffff",
+                "accent": "#e30613",
+                "fg": "#000000"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "style-elevation",
+      "title": "PiEv 风格 · 层次阴影",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lannerk/agent-catalog.git",
+        "path": "styles/style-elevation",
+        "sha": "3601e1ae08dee3e4745cc63a1425c42d5e98bf93"
+      },
+      "description": "Official PiEv style pack (Elevation): 21 styles, colours, fonts and restricted rules only (style-pack/1.1), no scripts. PiEv package id piev.style-elevation.",
+      "version": "1.0.0",
+      "category": "style",
+      "tags": [
+        "recommended",
+        "style"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/lannerk/agent-catalog/tree/main/styles/style-elevation",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "piev": {
+        "style": {
+          "count": 21,
+          "swatch": {
+            "light": {
+              "canvas": "#e8ebf0",
+              "surface": "#ffffff",
+              "accent": "#0974e0",
+              "fg": "#1d2333"
+            },
+            "dark": {
+              "canvas": "#e8ebf0",
+              "surface": "#ffffff",
+              "accent": "#0974e0",
+              "fg": "#1d2333"
+            }
+          },
+          "styles": [
+            {
+              "id": "bento-grid-cobalt-round",
+              "label": "便当盒网格·钴蓝·大圆",
+              "swatch": {
+                "canvas": "#e8ebf0",
+                "surface": "#ffffff",
+                "accent": "#0974e0",
+                "fg": "#1d2333"
+              },
+              "swatchLight": {
+                "canvas": "#e8ebf0",
+                "surface": "#ffffff",
+                "accent": "#0974e0",
+                "fg": "#1d2333"
+              }
+            },
+            {
+              "id": "bento-grid-indigo-deep-shadow",
+              "label": "便当盒网格·靛蓝·深影",
+              "swatch": {
+                "canvas": "#f2f5f9",
+                "surface": "#fff",
+                "accent": "#6c5ce7",
+                "fg": "#1a2333"
+              },
+              "swatchLight": {
+                "canvas": "#f2f5f9",
+                "surface": "#fff",
+                "accent": "#6c5ce7",
+                "fg": "#1a2333"
+              }
+            },
+            {
+              "id": "bento-grid",
+              "label": "便当盒网格",
+              "swatch": {
+                "canvas": "#e9ecf2",
+                "surface": "#ffffff",
+                "accent": "#5b5bd6",
+                "fg": "#1b1d29"
+              },
+              "swatchLight": {
+                "canvas": "#e9ecf2",
+                "surface": "#ffffff",
+                "accent": "#5b5bd6",
+                "fg": "#1b1d29"
+              }
+            },
+            {
+              "id": "isometric-cobalt-deep-shadow",
+              "label": "等距 2.5D·钴蓝·深影",
+              "swatch": {
+                "canvas": "#e8eef5",
+                "surface": "#ffffff",
+                "accent": "#2a7abf",
+                "fg": "#16263c"
+              },
+              "swatchLight": {
+                "canvas": "#e8eef5",
+                "surface": "#ffffff",
+                "accent": "#2a7abf",
+                "fg": "#16263c"
+              }
+            },
+            {
+              "id": "isometric-cobalt-soft-shadow",
+              "label": "等距 2.5D·钴蓝·柔影",
+              "swatch": {
+                "canvas": "#e8f1fb",
+                "surface": "#fdfeff",
+                "accent": "#4979a8",
+                "fg": "#23374f"
+              },
+              "swatchLight": {
+                "canvas": "#e8f1fb",
+                "surface": "#fdfeff",
+                "accent": "#4979a8",
+                "fg": "#23374f"
+              }
+            },
+            {
+              "id": "isometric",
+              "label": "等距 2.5D",
+              "swatch": {
+                "canvas": "#eef1fb",
+                "surface": "#ffffff",
+                "accent": "#4f6bff",
+                "fg": "#1c2247"
+              },
+              "swatchLight": {
+                "canvas": "#eef1fb",
+                "surface": "#ffffff",
+                "accent": "#4c67f5",
+                "fg": "#1c2247"
+              }
+            },
+            {
+              "id": "noir-orange-square",
+              "label": "暗黑叙事·橙·方角",
+              "swatch": {
+                "canvas": "#0d0d0f",
+                "surface": "#111111",
+                "accent": "#c9a86a",
+                "fg": "#ece8e0"
+              },
+              "swatchLight": {
+                "canvas": "#0d0d0f",
+                "accent": "#c9a86a",
+                "fg": "#ece8e0"
+              }
+            },
+            {
+              "id": "noir-square-gradient-ground",
+              "label": "暗黑叙事·方角·渐变底",
+              "swatch": {
+                "canvas": "#ece4d4",
+                "surface": "#f3ecdc",
+                "accent": "#7a5f28",
+                "fg": "#1e1b16"
+              },
+              "swatchLight": {
+                "canvas": "#ece4d4",
+                "surface": "#f3ecdc",
+                "accent": "#7a5f28",
+                "fg": "#1e1b16"
+              }
+            },
+            {
+              "id": "noir",
+              "label": "暗黑叙事",
+              "swatch": {
+                "canvas": "#050505",
+                "surface": "#111111",
+                "accent": "#d4a017",
+                "fg": "#e8e4dc"
+              }
+            },
+            {
+              "id": "origami-crimson-square",
+              "label": "折纸·赤红·方角",
+              "swatch": {
+                "canvas": "#e4e9f1",
+                "surface": "#f7f9fc",
+                "accent": "#c84d49",
+                "fg": "#2a3346"
+              },
+              "swatchLight": {
+                "canvas": "#e4e9f1",
+                "surface": "#f7f9fc",
+                "accent": "#c84d49",
+                "fg": "#2a3346"
+              }
+            },
+            {
+              "id": "origami-indigo-soft",
+              "label": "折纸·靛蓝·微圆",
+              "swatch": {
+                "canvas": "#efe9fb",
+                "surface": "#fafbfc",
+                "accent": "#746bbc",
+                "fg": "#3a3350"
+              },
+              "swatchLight": {
+                "canvas": "#efe9fb",
+                "accent": "#746bbc",
+                "fg": "#3a3350"
+              }
+            },
+            {
+              "id": "origami",
+              "label": "折纸",
+              "swatch": {
+                "canvas": "#e8ecef",
+                "surface": "#fafbfc",
+                "accent": "#0f766e",
+                "fg": "#1c2327"
+              },
+              "swatchLight": {
+                "canvas": "#e8ecef",
+                "surface": "#fafbfc",
+                "accent": "#0f766e",
+                "fg": "#1c2327"
+              }
+            },
+            {
+              "id": "paper-ink-cobalt-soft",
+              "label": "材质设计·钴蓝·微圆",
+              "swatch": {
+                "canvas": "#fafafa",
+                "surface": "#ffffff",
+                "accent": "#1976d2",
+                "fg": "#212121"
+              },
+              "swatchLight": {
+                "canvas": "#fafafa",
+                "surface": "#ffffff",
+                "accent": "#1976d2",
+                "fg": "#212121"
+              }
+            },
+            {
+              "id": "paper-ink-indigo-round",
+              "label": "材质设计·靛蓝·大圆",
+              "swatch": {
+                "canvas": "#eef0f6",
+                "surface": "#fff",
+                "accent": "#5b5ff0",
+                "fg": "#1f2433"
+              },
+              "swatchLight": {
+                "canvas": "#eef0f6",
+                "surface": "#fff",
+                "accent": "#5b5ff0",
+                "fg": "#1f2433"
+              }
+            },
+            {
+              "id": "paper-ui-orange-deep-shadow",
+              "label": "纸质·橙·深影",
+              "swatch": {
+                "canvas": "#ece4d4",
+                "surface": "#fbf7ee",
+                "accent": "#8a6e3f",
+                "fg": "#3a3327"
+              },
+              "swatchLight": {
+                "canvas": "#ece4d4",
+                "surface": "#fbf7ee",
+                "accent": "#8a6e3f",
+                "fg": "#3a3327"
+              }
+            },
+            {
+              "id": "paper-ui-orange-soft",
+              "label": "纸质·橙·微圆",
+              "swatch": {
+                "canvas": "#fbf7ef",
+                "surface": "#fdfaf2",
+                "accent": "#8c7044",
+                "fg": "#3a352e"
+              },
+              "swatchLight": {
+                "canvas": "#fbf7ef",
+                "surface": "#fdfaf2",
+                "accent": "#8c7044",
+                "fg": "#3a352e"
+              }
+            },
+            {
+              "id": "paper-ui",
+              "label": "纸质",
+              "swatch": {
+                "canvas": "#ede9e1",
+                "surface": "#fdfcf9",
+                "accent": "#2f5d8a",
+                "fg": "#2b2620"
+              },
+              "swatchLight": {
+                "canvas": "#ede9e1",
+                "surface": "#fdfcf9",
+                "accent": "#2f5d8a",
+                "fg": "#2b2620"
+              }
+            },
+            {
+              "id": "papercut-crimson-serif",
+              "label": "纸雕·赤红·衬线",
+              "swatch": {
+                "canvas": "#e7e2d5",
+                "surface": "#faf7ef",
+                "accent": "#b65b42",
+                "fg": "#38321f"
+              },
+              "swatchLight": {
+                "canvas": "#e7e2d5",
+                "surface": "#faf7ef",
+                "accent": "#b65b42",
+                "fg": "#38321f"
+              }
+            },
+            {
+              "id": "papercut-orange-rounded",
+              "label": "纸雕·橙·圆润",
+              "swatch": {
+                "canvas": "#f6e8d0",
+                "surface": "#f6f3ee",
+                "accent": "#f2a860",
+                "fg": "#5a4030"
+              },
+              "swatchLight": {
+                "canvas": "#f6e8d0",
+                "accent": "#f2a860",
+                "fg": "#5a4030"
+              }
+            },
+            {
+              "id": "papercut",
+              "label": "纸雕",
+              "swatch": {
+                "canvas": "#e4e0d8",
+                "surface": "#f6f3ee",
+                "accent": "#c94f4f",
+                "fg": "#2a2723"
+              },
+              "swatchLight": {
+                "canvas": "#e4e0d8",
+                "surface": "#f6f3ee",
+                "accent": "#c54d4d",
+                "fg": "#2a2723"
+              }
+            },
+            {
+              "id": "takiroui-default",
+              "label": "材质设计",
+              "swatch": {
+                "canvas": "#f4f6fb",
+                "surface": "#ffffff",
+                "accent": "#3b6fe0",
+                "fg": "#191c22"
+              },
+              "swatchLight": {
+                "canvas": "#f4f6fb",
+                "surface": "#ffffff",
+                "accent": "#3b6fe0",
+                "fg": "#191c22"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "style-soft-shadow",
+      "title": "PiEv 风格 · 柔阴影",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lannerk/agent-catalog.git",
+        "path": "styles/style-soft-shadow",
+        "sha": "3601e1ae08dee3e4745cc63a1425c42d5e98bf93"
+      },
+      "description": "Official PiEv style pack (Soft shadow): 21 styles, colours, fonts and restricted rules only (style-pack/1.1), no scripts. PiEv package id piev.style-soft-shadow.",
+      "version": "1.0.0",
+      "category": "style",
+      "tags": [
+        "recommended",
+        "style"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/lannerk/agent-catalog/tree/main/styles/style-soft-shadow",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "piev": {
+        "style": {
+          "count": 21,
+          "swatch": {
+            "light": {
+              "canvas": "#e8faf2",
+              "surface": "#fcfffd",
+              "accent": "#188567",
+              "fg": "#1f5140"
+            },
+            "dark": {
+              "canvas": "#e8faf2",
+              "surface": "#fcfffd",
+              "accent": "#188567",
+              "fg": "#1f5140"
+            }
+          },
+          "styles": [
+            {
+              "id": "blobby-cyan-textured",
+              "label": "软 blob·青·纹理底",
+              "swatch": {
+                "canvas": "#e8faf2",
+                "surface": "#fcfffd",
+                "accent": "#188567",
+                "fg": "#1f5140"
+              },
+              "swatchLight": {
+                "canvas": "#e8faf2",
+                "surface": "#fcfffd",
+                "accent": "#188567",
+                "fg": "#1f5140"
+              }
+            },
+            {
+              "id": "blobby-rose-pill",
+              "label": "软 blob·玫粉·胶囊",
+              "swatch": {
+                "canvas": "#fff3e6",
+                "surface": "#ffffff",
+                "accent": "#ff9ec7",
+                "fg": "#5a3a4a"
+              },
+              "swatchLight": {
+                "canvas": "#fff3e6",
+                "accent": "#ff9ec7",
+                "fg": "#5a3a4a"
+              }
+            },
+            {
+              "id": "blobby",
+              "label": "软 blob",
+              "swatch": {
+                "canvas": "#f6f1ff",
+                "surface": "#ffffff",
+                "accent": "#8a5cf6",
+                "fg": "#2b2340"
+              },
+              "swatchLight": {
+                "canvas": "#f6f1ff",
+                "surface": "#ffffff",
+                "accent": "#8458ec",
+                "fg": "#2b2340"
+              }
+            },
+            {
+              "id": "cartoon-3d-cyan-inset",
+              "label": "卡通 3D·青·内凹",
+              "swatch": {
+                "canvas": "#d9f5ec",
+                "surface": "#ffffff",
+                "accent": "#34816a",
+                "fg": "#1f4a3c"
+              },
+              "swatchLight": {
+                "canvas": "#d9f5ec",
+                "surface": "#ffffff",
+                "accent": "#34816a",
+                "fg": "#1f4a3c"
+              }
+            },
+            {
+              "id": "cartoon-3d-orange-soft-shadow",
+              "label": "卡通 3D·橙·柔影",
+              "swatch": {
+                "canvas": "#cde7ff",
+                "surface": "#ffffff",
+                "accent": "#ad5e29",
+                "fg": "#24304a"
+              },
+              "swatchLight": {
+                "canvas": "#cde7ff",
+                "surface": "#ffffff",
+                "accent": "#ad5e29",
+                "fg": "#24304a"
+              }
+            },
+            {
+              "id": "cartoon-3d",
+              "label": "卡通 3D",
+              "swatch": {
+                "canvas": "#e9f2ff",
+                "surface": "#ffffff",
+                "accent": "#3d8bff",
+                "fg": "#1f2d4d"
+              },
+              "swatchLight": {
+                "canvas": "#e9f2ff",
+                "surface": "#ffffff",
+                "accent": "#3375d6",
+                "fg": "#1f2d4d"
+              }
+            },
+            {
+              "id": "claymorphism-crimson-deep-shadow",
+              "label": "粘土拟态·赤红·深影",
+              "swatch": {
+                "canvas": "#fef3f2",
+                "surface": "#ffffff",
+                "accent": "#c74962",
+                "fg": "#4a1a2c"
+              },
+              "swatchLight": {
+                "canvas": "#fef3f2",
+                "surface": "#ffffff",
+                "accent": "#c74962",
+                "fg": "#4a1a2c"
+              }
+            },
+            {
+              "id": "claymorphism-rose-pill",
+              "label": "粘土拟态·玫粉·胶囊",
+              "swatch": {
+                "canvas": "#ffc8d8",
+                "surface": "#fff",
+                "accent": "#a85e75",
+                "fg": "#54333f"
+              },
+              "swatchLight": {
+                "canvas": "#ffc8d8",
+                "surface": "#fff",
+                "accent": "#a85e75",
+                "fg": "#54333f"
+              }
+            },
+            {
+              "id": "claymorphism",
+              "label": "粘土拟态",
+              "swatch": {
+                "canvas": "#eef0ff",
+                "surface": "#ffffff",
+                "accent": "#7c6cff",
+                "fg": "#2b2a55"
+              },
+              "swatchLight": {
+                "canvas": "#eef0ff",
+                "surface": "#ffffff",
+                "accent": "#7061e6",
+                "fg": "#2b2a55"
+              }
+            },
+            {
+              "id": "kawaii-pill-textured",
+              "label": "卡哇伊·胶囊·纹理底",
+              "swatch": {
+                "canvas": "#fff0f6",
+                "surface": "#fffafc",
+                "accent": "#a85e75",
+                "fg": "#6b4a5e"
+              },
+              "swatchLight": {
+                "canvas": "#fff0f6",
+                "surface": "#fffafc",
+                "accent": "#a85e75",
+                "fg": "#6b4a5e"
+              }
+            },
+            {
+              "id": "kawaii-pill-thin-line",
+              "label": "卡哇伊·胶囊·细线",
+              "swatch": {
+                "canvas": "#ffe9f3",
+                "surface": "#fff",
+                "accent": "#ff9ec7",
+                "fg": "#5a3a4a"
+              },
+              "swatchLight": {
+                "canvas": "#ffe9f3",
+                "surface": "#fff",
+                "accent": "#ff9ec7",
+                "fg": "#5a3a4a"
+              }
+            },
+            {
+              "id": "kawaii",
+              "label": "卡哇伊",
+              "swatch": {
+                "canvas": "#fff3f8",
+                "surface": "#ffffff",
+                "accent": "#ff8fb8",
+                "fg": "#4a3a4a"
+              },
+              "swatchLight": {
+                "canvas": "#fff3f8",
+                "surface": "#ffffff",
+                "accent": "#ff8fb8",
+                "fg": "#4a3a4a"
+              }
+            },
+            {
+              "id": "morphism-freeform-textured",
+              "label": "形变拟态·异形·纹理底",
+              "swatch": {
+                "canvas": "#eef2ff",
+                "accent": "#7265dd",
+                "fg": "#3b3564"
+              },
+              "swatchLight": {
+                "canvas": "#eef2ff",
+                "accent": "#7265dd",
+                "fg": "#3b3564"
+              }
+            },
+            {
+              "id": "morphism-indigo-round",
+              "label": "形变拟态·靛蓝·大圆",
+              "swatch": {
+                "canvas": "#f0e0ff",
+                "accent": "#666bd6",
+                "fg": "#2a2f4a"
+              },
+              "swatchLight": {
+                "canvas": "#f0e0ff",
+                "accent": "#666bd6",
+                "fg": "#2a2f4a"
+              }
+            },
+            {
+              "id": "morphism",
+              "label": "形变拟态",
+              "swatch": {
+                "canvas": "#eef0f6",
+                "fg": "#242a3f"
+              },
+              "swatchLight": {
+                "canvas": "#eef0f6",
+                "surface": "#f7f8fc",
+                "accent": "#506de0",
+                "fg": "#242a3f"
+              }
+            },
+            {
+              "id": "neumorphism-indigo-round",
+              "label": "新拟态·靛蓝·大圆",
+              "swatch": {
+                "canvas": "#e2e6ed",
+                "surface": "#e2e6ed",
+                "accent": "#506fd3",
+                "fg": "#3a4150"
+              },
+              "swatchLight": {
+                "canvas": "#e2e6ed",
+                "surface": "#e2e6ed",
+                "accent": "#506fd3",
+                "fg": "#3a4150"
+              }
+            },
+            {
+              "id": "neumorphism-rounded-soft-shadow",
+              "label": "新拟态·圆润·柔影",
+              "swatch": {
+                "canvas": "#e0e5ec",
+                "surface": "#e0e5ec",
+                "accent": "#4f6ce0",
+                "fg": "#3c4253"
+              },
+              "swatchLight": {
+                "canvas": "#e0e5ec",
+                "surface": "#e0e5ec",
+                "accent": "#4f6ce0",
+                "fg": "#3c4253"
+              }
+            },
+            {
+              "id": "neumorphism",
+              "label": "新拟态",
+              "swatch": {
+                "canvas": "#e3e8f0",
+                "surface": "#e3e8f0",
+                "accent": "#5b7bff",
+                "fg": "#2f3646"
+              },
+              "swatchLight": {
+                "canvas": "#e3e8f0",
+                "surface": "#e3e8f0",
+                "accent": "#506ce0",
+                "fg": "#2f3646"
+              }
+            },
+            {
+              "id": "silk-violet-inset",
+              "label": "丝绸·紫·内凹",
+              "swatch": {
+                "canvas": "#f0f7ff",
+                "accent": "#7c6aad",
+                "fg": "#3a3550"
+              },
+              "swatchLight": {
+                "canvas": "#f0f7ff",
+                "accent": "#7c6aad",
+                "fg": "#3a3550"
+              }
+            },
+            {
+              "id": "silk-violet-round",
+              "label": "丝绸·紫·大圆",
+              "swatch": {
+                "canvas": "#f5eef0",
+                "surface": "#fbf8fc",
+                "accent": "#866d92",
+                "fg": "#4a4055"
+              },
+              "swatchLight": {
+                "canvas": "#f5eef0",
+                "surface": "#fbf8fc",
+                "accent": "#866d92",
+                "fg": "#4a4055"
+              }
+            },
+            {
+              "id": "silk",
+              "label": "丝绸",
+              "swatch": {
+                "accent": "#7b5ea7",
+                "fg": "#2e2740"
+              },
+              "swatchLight": {
+                "canvas": "#eee9f4",
+                "surface": "#fbf9fd",
+                "accent": "#7b5ea7",
+                "fg": "#2e2740"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "style-glass",
+      "title": "PiEv 风格 · 玻璃",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lannerk/agent-catalog.git",
+        "path": "styles/style-glass",
+        "sha": "3601e1ae08dee3e4745cc63a1425c42d5e98bf93"
+      },
+      "description": "Official PiEv style pack (Glass): 12 styles, colours, fonts and restricted rules only (style-pack/1.1), no scripts. PiEv package id piev.style-glass.",
+      "version": "1.0.0",
+      "category": "style",
+      "tags": [
+        "recommended",
+        "style"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/lannerk/agent-catalog/tree/main/styles/style-glass",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "piev": {
+        "style": {
+          "count": 12,
+          "swatch": {
+            "light": {
+              "canvas": "#f3f6f8",
+              "accent": "#0f6cbd",
+              "fg": "#1c1e21"
+            },
+            "dark": {
+              "canvas": "#f3f6f8",
+              "surface": "rgba(255,255,255,.7)",
+              "accent": "#0f6cbd",
+              "fg": "#1c1e21"
+            }
+          },
+          "styles": [
+            {
+              "id": "frosted-cobalt-soft",
+              "label": "流畅设计·钴蓝·微圆",
+              "swatch": {
+                "canvas": "#f3f6f8",
+                "surface": "rgba(255,255,255,.7)",
+                "accent": "#0f6cbd",
+                "fg": "#1c1e21"
+              },
+              "swatchLight": {
+                "canvas": "#f3f6f8",
+                "accent": "#0f6cbd",
+                "fg": "#1c1e21"
+              }
+            },
+            {
+              "id": "frosted-rounded-frost",
+              "label": "流畅设计·圆润·磨砂",
+              "swatch": {
+                "canvas": "#e9edf3",
+                "surface": "rgba(255,255,255,.7)",
+                "accent": "#0078d4",
+                "fg": "#1a1a1a"
+              },
+              "swatchLight": {
+                "canvas": "#e9edf3",
+                "accent": "#0078d4",
+                "fg": "#1a1a1a"
+              }
+            },
+            {
+              "id": "frosted",
+              "label": "流畅设计",
+              "swatch": {
+                "surface": "rgba(255,255,255,.7)",
+                "accent": "#0067c0",
+                "fg": "#1b1b1b"
+              },
+              "swatchLight": {
+                "canvas": "#eef2f8",
+                "accent": "#0067c0",
+                "fg": "#1b1b1b"
+              }
+            },
+            {
+              "id": "glassmorphism-gradient-ground-frost",
+              "label": "玻璃拟态·渐变底·磨砂",
+              "swatch": {
+                "canvas": "#a5f3fc",
+                "surface": "rgba(255,255,255,.55)",
+                "accent": "#6164ec",
+                "fg": "#1e1b4b"
+              },
+              "swatchLight": {
+                "canvas": "#a5f3fc",
+                "accent": "#6164ec",
+                "fg": "#1e1b4b"
+              }
+            },
+            {
+              "id": "glassmorphism-silver-round",
+              "label": "玻璃拟态·银灰·大圆",
+              "swatch": {
+                "canvas": "#5f6cff",
+                "surface": "rgba(255,255,255,.55)",
+                "accent": "#fff",
+                "fg": "#121212"
+              },
+              "swatchLight": {
+                "canvas": "#5f6cff",
+                "accent": "#fff",
+                "fg": "#121212"
+              }
+            },
+            {
+              "id": "glassmorphism",
+              "label": "玻璃拟态",
+              "swatch": {
+                "surface": "rgba(255,255,255,.55)",
+                "accent": "#6d5bff",
+                "fg": "#1e1b4b"
+              },
+              "swatchLight": {
+                "canvas": "#c7d2fe",
+                "accent": "#6d5bff",
+                "fg": "#1e1b4b"
+              }
+            },
+            {
+              "id": "lens-cyan-round",
+              "label": "液态玻璃·青·大圆",
+              "swatch": {
+                "canvas": "#0b0f2a",
+                "surface": "rgba(255,255,255,.5)",
+                "accent": "#6ee7ff",
+                "fg": "#eef1ff"
+              },
+              "swatchLight": {
+                "canvas": "#0b0f2a",
+                "accent": "#6ee7ff",
+                "fg": "#eef1ff"
+              }
+            },
+            {
+              "id": "lens-indigo-frost",
+              "label": "液态玻璃·靛蓝·磨砂",
+              "swatch": {
+                "canvas": "#eef3ff",
+                "surface": "rgba(255,255,255,.5)",
+                "accent": "#4c67f5",
+                "fg": "#1b2450"
+              },
+              "swatchLight": {
+                "canvas": "#eef3ff",
+                "accent": "#4c67f5",
+                "fg": "#1b2450"
+              }
+            },
+            {
+              "id": "lens",
+              "label": "液态玻璃",
+              "swatch": {
+                "surface": "rgba(255,255,255,.5)",
+                "accent": "#0a84ff",
+                "fg": "#0f1a2b"
+              },
+              "swatchLight": {
+                "canvas": "#dbe7f5",
+                "accent": "#0974e0",
+                "fg": "#0f1a2b"
+              }
+            },
+            {
+              "id": "y2k-magenta-round",
+              "label": "千禧年·品红·大圆",
+              "swatch": {
+                "canvas": "#fdf6ff",
+                "surface": "#f7e9ff",
+                "accent": "#b84c99",
+                "fg": "#2a1b3d"
+              },
+              "swatchLight": {
+                "canvas": "#fdf6ff",
+                "surface": "#f7e9ff",
+                "accent": "#b84c99",
+                "fg": "#2a1b3d"
+              }
+            },
+            {
+              "id": "y2k-violet-deep-shadow",
+              "label": "千禧年·紫·深影",
+              "swatch": {
+                "canvas": "#fff3d6",
+                "surface": "rgba(255,255,255,.6)",
+                "accent": "#8458ec",
+                "fg": "#3b2a6b"
+              },
+              "swatchLight": {
+                "canvas": "#fff3d6",
+                "accent": "#8458ec",
+                "fg": "#3b2a6b"
+              }
+            },
+            {
+              "id": "y2k",
+              "label": "千禧年",
+              "swatch": {
+                "surface": "rgba(255,255,255,.6)",
+                "fg": "#1f2a4d"
+              },
+              "swatchLight": {
+                "canvas": "#e6eeff",
+                "accent": "#5f7fdc",
+                "fg": "#1f2a4d"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "style-outline",
+      "title": "PiEv 风格 · 描边",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lannerk/agent-catalog.git",
+        "path": "styles/style-outline",
+        "sha": "3601e1ae08dee3e4745cc63a1425c42d5e98bf93"
+      },
+      "description": "Official PiEv style pack (Outline): 27 styles, colours, fonts and restricted rules only (style-pack/1.1), no scripts. PiEv package id piev.style-outline.",
+      "version": "1.0.0",
+      "category": "style",
+      "tags": [
+        "recommended",
+        "style"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/lannerk/agent-catalog/tree/main/styles/style-outline",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "piev": {
+        "style": {
+          "count": 27,
+          "swatch": {
+            "light": {
+              "canvas": "#fff",
+              "surface": "#fff",
+              "accent": "#000",
+              "fg": "#000"
+            },
+            "dark": {
+              "canvas": "#fff",
+              "surface": "#fff",
+              "accent": "#000",
+              "fg": "#000"
+            }
+          },
+          "styles": [
+            {
+              "id": "brutalism-ink-bold-line",
+              "label": "粗野主义·墨黑·粗线",
+              "swatch": {
+                "canvas": "#fff",
+                "surface": "#fff",
+                "accent": "#000",
+                "fg": "#000"
+              },
+              "swatchLight": {
+                "canvas": "#fff",
+                "surface": "#fff",
+                "accent": "#000",
+                "fg": "#000"
+              }
+            },
+            {
+              "id": "brutalism-ink-mono",
+              "label": "粗野主义·墨黑·等宽",
+              "swatch": {
+                "canvas": "#ffffff",
+                "surface": "#ffffff",
+                "accent": "#000000",
+                "fg": "#000000"
+              },
+              "swatchLight": {
+                "canvas": "#ffffff",
+                "surface": "#ffffff",
+                "accent": "#000000",
+                "fg": "#000000"
+              }
+            },
+            {
+              "id": "brutalism",
+              "label": "粗野主义",
+              "swatch": {
+                "canvas": "#e0e0e0",
+                "surface": "#ffffff",
+                "accent": "#0000ee",
+                "fg": "#000000"
+              },
+              "swatchLight": {
+                "canvas": "#e0e0e0",
+                "surface": "#ffffff",
+                "accent": "#0000ee",
+                "fg": "#000000"
+              }
+            },
+            {
+              "id": "chunky-crimson-hard-shadow",
+              "label": "粗块·赤红·硬影",
+              "swatch": {
+                "canvas": "#ffe65c",
+                "surface": "#fff",
+                "accent": "#d13f59",
+                "fg": "#1a1a1a"
+              },
+              "swatchLight": {
+                "canvas": "#ffe65c",
+                "surface": "#fff",
+                "accent": "#d13f59",
+                "fg": "#1a1a1a"
+              }
+            },
+            {
+              "id": "chunky-crimson-rounded",
+              "label": "粗块·赤红·圆润",
+              "swatch": {
+                "canvas": "#e9edf4",
+                "surface": "#ffffff",
+                "accent": "#cc4830",
+                "fg": "#171c26"
+              },
+              "swatchLight": {
+                "canvas": "#e9edf4",
+                "surface": "#ffffff",
+                "accent": "#cc4830",
+                "fg": "#171c26"
+              }
+            },
+            {
+              "id": "chunky",
+              "label": "粗块",
+              "swatch": {
+                "canvas": "#f4f1ea",
+                "surface": "#ffffff",
+                "accent": "#ff6a00",
+                "fg": "#141414"
+              },
+              "swatchLight": {
+                "canvas": "#f4f1ea",
+                "surface": "#ffffff",
+                "accent": "#ff6a00",
+                "fg": "#141414"
+              }
+            },
+            {
+              "id": "cutout-rounded-flat",
+              "label": "镂空剪纸·圆润·无影",
+              "swatch": {
+                "canvas": "#111114",
+                "surface": "#f6f4ef",
+                "accent": "#ff6b6b",
+                "fg": "#fff"
+              },
+              "swatchLight": {
+                "canvas": "#111114",
+                "accent": "#ff6b6b",
+                "fg": "#fff"
+              }
+            },
+            {
+              "id": "cutout-square-hard-shadow",
+              "label": "镂空剪纸·方角·硬影",
+              "swatch": {
+                "canvas": "#f4f1ea",
+                "surface": "#fbf9f4",
+                "accent": "#c8472e",
+                "fg": "#20261d"
+              },
+              "swatchLight": {
+                "canvas": "#f4f1ea",
+                "surface": "#fbf9f4",
+                "accent": "#c8472e",
+                "fg": "#20261d"
+              }
+            },
+            {
+              "id": "cutout",
+              "label": "镂空剪纸",
+              "swatch": {
+                "canvas": "#f6f4ef",
+                "surface": "#f6f4ef",
+                "accent": "#e4572e",
+                "fg": "#1c1b18"
+              },
+              "swatchLight": {
+                "canvas": "#f6f4ef",
+                "surface": "#f6f4ef",
+                "accent": "#c94d28",
+                "fg": "#1c1b18"
+              }
+            },
+            {
+              "id": "doodle-amber-freeform",
+              "label": "手绘涂鸦·琥珀·异形",
+              "swatch": {
+                "canvas": "#fdfcf6",
+                "surface": "#fffef9",
+                "accent": "#ffd23f",
+                "fg": "#2e2a23"
+              },
+              "swatchLight": {
+                "canvas": "#fdfcf6",
+                "surface": "#fffef9",
+                "accent": "#ffd23f",
+                "fg": "#2e2a23"
+              }
+            },
+            {
+              "id": "doodle-crimson-pill",
+              "label": "手绘涂鸦·赤红·胶囊",
+              "swatch": {
+                "canvas": "#fdfbf3",
+                "surface": "#fffef7",
+                "accent": "#b85840",
+                "fg": "#33302b"
+              },
+              "swatchLight": {
+                "canvas": "#fdfbf3",
+                "surface": "#fffef7",
+                "accent": "#b85840",
+                "fg": "#33302b"
+              }
+            },
+            {
+              "id": "doodle",
+              "label": "手绘涂鸦",
+              "swatch": {
+                "canvas": "#fffdf5",
+                "surface": "#fffdf5",
+                "accent": "#2b6cff",
+                "fg": "#222222"
+              },
+              "swatchLight": {
+                "canvas": "#fffdf5",
+                "surface": "#fffdf5",
+                "accent": "#2a6afa",
+                "fg": "#222222"
+              }
+            },
+            {
+              "id": "line-art-ink-square",
+              "label": "线稿·墨黑·方角",
+              "swatch": {
+                "canvas": "#ffffff",
+                "surface": "#ffffff",
+                "accent": "#1a1a1a",
+                "fg": "#1a1a1a"
+              },
+              "swatchLight": {
+                "canvas": "#ffffff",
+                "surface": "#ffffff",
+                "accent": "#1a1a1a",
+                "fg": "#1a1a1a"
+              }
+            },
+            {
+              "id": "line-art-square-flat",
+              "label": "线稿·方角·无影",
+              "swatch": {
+                "canvas": "#ffffff",
+                "surface": "#fafafa",
+                "accent": "#111",
+                "fg": "#111"
+              },
+              "swatchLight": {
+                "canvas": "#ffffff",
+                "accent": "#111",
+                "fg": "#111"
+              }
+            },
+            {
+              "id": "line-art",
+              "label": "线稿",
+              "swatch": {
+                "canvas": "#fafafa",
+                "surface": "#fafafa",
+                "accent": "#1f1f1f",
+                "fg": "#1f1f1f"
+              },
+              "swatchLight": {
+                "canvas": "#fafafa",
+                "surface": "#fafafa",
+                "accent": "#1f1f1f",
+                "fg": "#1f1f1f"
+              }
+            },
+            {
+              "id": "monoline-cobalt-soft",
+              "label": "单线·钴蓝·微圆",
+              "swatch": {
+                "canvas": "#fafafa",
+                "surface": "#ffffff",
+                "accent": "#2a7cb4",
+                "fg": "#2b2b2b"
+              },
+              "swatchLight": {
+                "canvas": "#fafafa",
+                "surface": "#ffffff",
+                "accent": "#2a7cb4",
+                "fg": "#2b2b2b"
+              }
+            },
+            {
+              "id": "monoline-ink-square",
+              "label": "单线·墨黑·方角",
+              "swatch": {
+                "canvas": "#f7f7f5",
+                "surface": "#ffffff",
+                "accent": "#2f2f2f",
+                "fg": "#2f2f2f"
+              },
+              "swatchLight": {
+                "canvas": "#f7f7f5",
+                "accent": "#2f2f2f",
+                "fg": "#2f2f2f"
+              }
+            },
+            {
+              "id": "monoline",
+              "label": "单线",
+              "swatch": {
+                "canvas": "#f7f8fa",
+                "surface": "#ffffff",
+                "accent": "#3b82f6",
+                "fg": "#1e293b"
+              },
+              "swatchLight": {
+                "canvas": "#f7f8fa",
+                "surface": "#ffffff",
+                "accent": "#3472d8",
+                "fg": "#1e293b"
+              }
+            },
+            {
+              "id": "neo-brutalism-crimson-soft",
+              "label": "新粗野主义·赤红·微圆",
+              "swatch": {
+                "canvas": "#f4f0e6",
+                "surface": "#fff",
+                "accent": "#d13f59",
+                "fg": "#111"
+              },
+              "swatchLight": {
+                "canvas": "#f4f0e6",
+                "surface": "#fff",
+                "accent": "#d13f59",
+                "fg": "#111"
+              }
+            },
+            {
+              "id": "neo-brutalism-violet-square",
+              "label": "新粗野主义·紫·方角",
+              "swatch": {
+                "canvas": "#fde68a",
+                "surface": "#ffffff",
+                "accent": "#6d28d9",
+                "fg": "#000000"
+              },
+              "swatchLight": {
+                "canvas": "#fde68a",
+                "surface": "#ffffff",
+                "accent": "#6d28d9",
+                "fg": "#000000"
+              }
+            },
+            {
+              "id": "neo-brutalism",
+              "label": "新粗野主义",
+              "swatch": {
+                "canvas": "#fdf6e3",
+                "surface": "#ffffff",
+                "accent": "#ff5c5c",
+                "fg": "#111111"
+              },
+              "swatchLight": {
+                "canvas": "#fdf6e3",
+                "surface": "#ffffff",
+                "accent": "#ff5c5c",
+                "fg": "#111111"
+              }
+            },
+            {
+              "id": "soft-brutalism-orange-round",
+              "label": "柔和粗野·橙·大圆",
+              "swatch": {
+                "canvas": "#f5f2ec",
+                "surface": "#fff",
+                "accent": "#9d6c3b",
+                "fg": "#22211d"
+              },
+              "swatchLight": {
+                "canvas": "#f5f2ec",
+                "surface": "#fff",
+                "accent": "#9d6c3b",
+                "fg": "#22211d"
+              }
+            },
+            {
+              "id": "soft-brutalism-round-light-shadow",
+              "label": "柔和粗野·大圆·轻影",
+              "swatch": {
+                "canvas": "#fef5e3",
+                "surface": "#ffffff",
+                "accent": "#7263dd",
+                "fg": "#2a2e3d"
+              },
+              "swatchLight": {
+                "canvas": "#fef5e3",
+                "surface": "#ffffff",
+                "accent": "#7263dd",
+                "fg": "#2a2e3d"
+              }
+            },
+            {
+              "id": "soft-brutalism",
+              "label": "柔和粗野",
+              "swatch": {
+                "canvas": "#f1eee9",
+                "surface": "#fbfaf7",
+                "accent": "#6c8cff",
+                "fg": "#3a3834"
+              },
+              "swatchLight": {
+                "canvas": "#f1eee9",
+                "surface": "#fbfaf7",
+                "accent": "#6c8cff",
+                "fg": "#3a3834"
+              }
+            },
+            {
+              "id": "stencil-crimson-soft",
+              "label": "模板喷绘·赤红·微圆",
+              "swatch": {
+                "canvas": "#ece9e4",
+                "surface": "#e6e2d8",
+                "accent": "#c54d3c",
+                "fg": "#3a3632"
+              },
+              "swatchLight": {
+                "canvas": "#ece9e4",
+                "accent": "#c54d3c",
+                "fg": "#3a3632"
+              }
+            },
+            {
+              "id": "stencil-orange-textured",
+              "label": "模板喷绘·橙·纹理底",
+              "swatch": {
+                "canvas": "#d4d0c8",
+                "surface": "#e8e5dd",
+                "accent": "#d98e1e",
+                "fg": "#24262a"
+              },
+              "swatchLight": {
+                "canvas": "#d4d0c8",
+                "surface": "#e8e5dd",
+                "accent": "#d98e1e",
+                "fg": "#24262a"
+              }
+            },
+            {
+              "id": "stencil",
+              "label": "模板喷绘",
+              "swatch": {
+                "canvas": "#d8d3c8",
+                "surface": "#e6e2d8",
+                "accent": "#111111",
+                "fg": "#111111"
+              },
+              "swatchLight": {
+                "canvas": "#d8d3c8",
+                "surface": "#e6e2d8",
+                "accent": "#111111",
+                "fg": "#111111"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "style-glow",
+      "title": "PiEv 风格 · 辉光",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lannerk/agent-catalog.git",
+        "path": "styles/style-glow",
+        "sha": "3601e1ae08dee3e4745cc63a1425c42d5e98bf93"
+      },
+      "description": "Official PiEv style pack (Glow): 21 styles, colours, fonts and restricted rules only (style-pack/1.1), no scripts. PiEv package id piev.style-glow.",
+      "version": "1.0.0",
+      "category": "style",
+      "tags": [
+        "recommended",
+        "style"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/lannerk/agent-catalog/tree/main/styles/style-glow",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "piev": {
+        "style": {
+          "count": 21,
+          "swatch": {
+            "light": {
+              "canvas": "#07020e",
+              "surface": "#0e1b3a",
+              "accent": "#ff00ff",
+              "fg": "#f0f0ff"
+            },
+            "dark": {
+              "canvas": "#07020e",
+              "surface": "#0e1b3a",
+              "accent": "#ff00ff",
+              "fg": "#f0f0ff"
+            }
+          },
+          "styles": [
+            {
+              "id": "acid-magenta-deep-shadow",
+              "label": "酸性设计·品红·深影",
+              "swatch": {
+                "canvas": "#07020e",
+                "surface": "#0e1b3a",
+                "accent": "#ff00ff",
+                "fg": "#f0f0ff"
+              },
+              "swatchLight": {
+                "canvas": "#07020e",
+                "surface": "#0e1b3a",
+                "accent": "#ff00ff",
+                "fg": "#f0f0ff"
+              }
+            },
+            {
+              "id": "acid-magenta-rounded",
+              "label": "酸性设计·品红·圆润",
+              "swatch": {
+                "canvas": "#e7fffa",
+                "surface": "#ffffff",
+                "accent": "#c400f0",
+                "fg": "#1a0033"
+              },
+              "swatchLight": {
+                "canvas": "#e7fffa",
+                "surface": "#ffffff",
+                "accent": "#c400f0",
+                "fg": "#1a0033"
+              }
+            },
+            {
+              "id": "acid",
+              "label": "酸性设计",
+              "swatch": {
+                "canvas": "#050505",
+                "surface": "#101010",
+                "accent": "#b8ff1a",
+                "fg": "#e8ffd0"
+              }
+            },
+            {
+              "id": "aurora-cobalt-textured",
+              "label": "极光·钴蓝·纹理底",
+              "swatch": {
+                "canvas": "#eef0ff",
+                "surface": "rgba(255,255,255,.06)",
+                "accent": "#855cdb",
+                "fg": "#2b2350"
+              },
+              "swatchLight": {
+                "canvas": "#eef0ff",
+                "accent": "#855cdb",
+                "fg": "#2b2350"
+              }
+            },
+            {
+              "id": "aurora-indigo-round",
+              "label": "极光·靛蓝·大圆",
+              "swatch": {
+                "canvas": "#e6dcff",
+                "surface": "rgba(255,255,255,.06)",
+                "accent": "#5e6adb",
+                "fg": "#2a2f4a"
+              },
+              "swatchLight": {
+                "canvas": "#e6dcff",
+                "accent": "#5e6adb",
+                "fg": "#2a2f4a"
+              }
+            },
+            {
+              "id": "aurora",
+              "label": "极光",
+              "swatch": {
+                "surface": "rgba(255,255,255,.06)",
+                "fg": "#eef0ff"
+              }
+            },
+            {
+              "id": "cyberpunk-amber-light-shadow",
+              "label": "赛博朋克·琥珀·轻影",
+              "swatch": {
+                "canvas": "#e7ebf2",
+                "surface": "#ffffff",
+                "accent": "#e3c500",
+                "fg": "#10182b"
+              },
+              "swatchLight": {
+                "canvas": "#e7ebf2",
+                "surface": "#ffffff",
+                "accent": "#e3c500",
+                "fg": "#10182b"
+              }
+            },
+            {
+              "id": "cyberpunk-cyan-soft",
+              "label": "赛博朋克·青·微圆",
+              "swatch": {
+                "canvas": "#08080f",
+                "surface": "#0d1220",
+                "accent": "#00f0ff",
+                "fg": "#e6f7ff"
+              },
+              "swatchLight": {
+                "canvas": "#08080f",
+                "accent": "#00f0ff",
+                "fg": "#e6f7ff"
+              }
+            },
+            {
+              "id": "cyberpunk",
+              "label": "赛博朋克",
+              "swatch": {
+                "canvas": "#07090f",
+                "surface": "#0d1220",
+                "accent": "#00f0ff",
+                "fg": "#e6fbff"
+              }
+            },
+            {
+              "id": "glitch-cyan-mono",
+              "label": "故障艺术·青·等宽",
+              "swatch": {
+                "canvas": "#e9ebf3",
+                "surface": "#ffffff",
+                "accent": "#00808c",
+                "fg": "#151a2e"
+              },
+              "swatchLight": {
+                "canvas": "#e9ebf3",
+                "surface": "#ffffff",
+                "accent": "#00808c",
+                "fg": "#151a2e"
+              }
+            },
+            {
+              "id": "glitch-rose-soft-shadow",
+              "label": "故障艺术·玫粉·柔影",
+              "swatch": {
+                "canvas": "#0c0c0e",
+                "surface": "#17171b",
+                "accent": "#ff2a6d",
+                "fg": "#e8e8ea"
+              },
+              "swatchLight": {
+                "canvas": "#0c0c0e",
+                "surface": "#17171b",
+                "accent": "#ff2a6d",
+                "fg": "#e8e8ea"
+              }
+            },
+            {
+              "id": "glitch",
+              "label": "故障艺术",
+              "swatch": {
+                "canvas": "#0a0a0c",
+                "surface": "#141418",
+                "accent": "#00e5ff",
+                "fg": "#f2f2f5"
+              }
+            },
+            {
+              "id": "holographic-cobalt-inset",
+              "label": "全息·钴蓝·内凹",
+              "swatch": {
+                "canvas": "#d9f7ec",
+                "surface": "#ffffff",
+                "accent": "#5a73bd",
+                "fg": "#3a3050"
+              },
+              "swatchLight": {
+                "canvas": "#d9f7ec",
+                "accent": "#5a73bd",
+                "fg": "#3a3050"
+              }
+            },
+            {
+              "id": "holographic-cobalt-round",
+              "label": "全息·钴蓝·大圆",
+              "swatch": {
+                "canvas": "#e2fff3",
+                "surface": "#ffffff",
+                "accent": "#a14cd6",
+                "fg": "#3a2e5c"
+              },
+              "swatchLight": {
+                "canvas": "#e2fff3",
+                "accent": "#a14cd6",
+                "fg": "#3a2e5c"
+              }
+            },
+            {
+              "id": "holographic",
+              "label": "全息",
+              "swatch": {
+                "canvas": "#f3f2f8",
+                "surface": "#ffffff",
+                "fg": "#1c1a2a"
+              },
+              "swatchLight": {
+                "canvas": "#f3f2f8",
+                "surface": "#ffffff",
+                "accent": "#7061e6",
+                "fg": "#1c1a2a"
+              }
+            },
+            {
+              "id": "retrofuturism-magenta-rounded",
+              "label": "复古未来·品红·圆润",
+              "swatch": {
+                "canvas": "#12002e",
+                "surface": "#1b0b42",
+                "accent": "#ff2bd6",
+                "fg": "#f4f0ff"
+              },
+              "swatchLight": {
+                "canvas": "#12002e",
+                "surface": "#1b0b42",
+                "accent": "#ff2bd6",
+                "fg": "#f4f0ff"
+              }
+            },
+            {
+              "id": "retrofuturism-magenta-soft",
+              "label": "复古未来·品红·微圆",
+              "swatch": {
+                "canvas": "#f6e3ff",
+                "surface": "#ffffff",
+                "accent": "#d414a8",
+                "fg": "#3b1052"
+              },
+              "swatchLight": {
+                "canvas": "#f6e3ff",
+                "surface": "#ffffff",
+                "accent": "#d414a8",
+                "fg": "#3b1052"
+              }
+            },
+            {
+              "id": "retrofuturism",
+              "label": "复古未来",
+              "swatch": {
+                "canvas": "#f2e3c6",
+                "surface": "#fbf3e2",
+                "accent": "#e8632b",
+                "fg": "#3a2414"
+              },
+              "swatchLight": {
+                "canvas": "#f2e3c6",
+                "surface": "#fbf3e2",
+                "accent": "#c35324",
+                "fg": "#3a2414"
+              }
+            },
+            {
+              "id": "vaporwave-magenta-soft",
+              "label": "蒸汽波·品红·微圆",
+              "swatch": {
+                "canvas": "#e3f0ff",
+                "surface": "#ffffff",
+                "accent": "#cd33a9",
+                "fg": "#5c2180"
+              },
+              "swatchLight": {
+                "canvas": "#e3f0ff",
+                "surface": "#ffffff",
+                "accent": "#cd33a9",
+                "fg": "#5c2180"
+              }
+            },
+            {
+              "id": "vaporwave-rose-rounded",
+              "label": "蒸汽波·玫粉·圆润",
+              "swatch": {
+                "canvas": "#1a0533",
+                "surface": "rgba(20,8,40,.85)",
+                "accent": "#ff71ce",
+                "fg": "#f4eaff"
+              },
+              "swatchLight": {
+                "canvas": "#1a0533",
+                "accent": "#ff71ce",
+                "fg": "#f4eaff"
+              }
+            },
+            {
+              "id": "vaporwave",
+              "label": "蒸汽波",
+              "swatch": {
+                "surface": "rgba(20,8,40,.85)",
+                "accent": "#ff71ce",
+                "fg": "#fdf4ff"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "style-pixel",
+      "title": "PiEv 风格 · 像素",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lannerk/agent-catalog.git",
+        "path": "styles/style-pixel",
+        "sha": "3601e1ae08dee3e4745cc63a1425c42d5e98bf93"
+      },
+      "description": "Official PiEv style pack (Pixel): 3 styles, colours, fonts and restricted rules only (style-pack/1.1), no scripts. PiEv package id piev.style-pixel.",
+      "version": "1.0.0",
+      "category": "style",
+      "tags": [
+        "recommended",
+        "style"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/lannerk/agent-catalog/tree/main/styles/style-pixel",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "piev": {
+        "style": {
+          "count": 3,
+          "swatch": {
+            "light": {
+              "canvas": "#12121a",
+              "surface": "#1e1e2a",
+              "accent": "#3ddc84",
+              "fg": "#e8f6ff"
+            },
+            "dark": {
+              "canvas": "#12121a",
+              "surface": "#1e1e2a",
+              "accent": "#3ddc84",
+              "fg": "#e8f6ff"
+            }
+          },
+          "styles": [
+            {
+              "id": "pixel-art-emerald-square",
+              "label": "像素风·翠绿·方角",
+              "swatch": {
+                "canvas": "#12121a",
+                "surface": "#1e1e2a",
+                "accent": "#3ddc84",
+                "fg": "#e8f6ff"
+              },
+              "swatchLight": {
+                "canvas": "#12121a",
+                "surface": "#1e1e2a",
+                "accent": "#3ddc84",
+                "fg": "#e8f6ff"
+              }
+            },
+            {
+              "id": "pixel-art-square-mono",
+              "label": "像素风·方角·等宽",
+              "swatch": {
+                "canvas": "#9bb0d8",
+                "surface": "#e8eef8",
+                "accent": "#d63c56",
+                "fg": "#1d2338"
+              },
+              "swatchLight": {
+                "canvas": "#9bb0d8",
+                "surface": "#e8eef8",
+                "accent": "#d63c56",
+                "fg": "#1d2338"
+              }
+            },
+            {
+              "id": "pixel-art",
+              "label": "像素风",
+              "swatch": {
+                "canvas": "#e8e4d0",
+                "surface": "#fbf7e8",
+                "accent": "#d64545",
+                "fg": "#1a1a2e"
+              },
+              "swatchLight": {
+                "canvas": "#e8e4d0",
+                "surface": "#fbf7e8",
+                "accent": "#d24444",
+                "fg": "#1a1a2e"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
