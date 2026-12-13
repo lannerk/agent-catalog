@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "schema_minor": 18,
+  "id": "piev.style-outline",
+  "version": "1.0.0",
+  "name": {
+    "zh": "PiEv 风格 · 描边",
+    "en": "PiEv styles · Outline"
+  },
+  "description": {
+    "zh": "PiEv 官方风格包：描边一族 27 套，只有颜色、字体和受限规则，没有脚本。",
+    "en": "Official PiEv styles: 27 outline styles. Colors, fonts and restricted rules only, no scripts."
+  },
+  "hosts": {
+    "piev": {
+      "min": "0.0.3"
+    }
+  }
+}

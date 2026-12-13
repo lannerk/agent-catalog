@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "schema_minor": 18,
+  "id": "piev.style-flat",
+  "version": "1.0.0",
+  "name": {
+    "zh": "PiEv 风格 · 扁平",
+    "en": "PiEv styles · Flat"
+  },
+  "description": {
+    "zh": "PiEv 官方风格包：扁平一族 33 套，只有颜色、字体和受限规则，没有脚本。",
+    "en": "Official PiEv styles: 33 flat styles. Colors, fonts and restricted rules only, no scripts."
+  },
+  "hosts": {
+    "piev": {
+      "min": "0.0.3"
+    }
+  }
+}

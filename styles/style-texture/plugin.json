@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "schema_minor": 18,
+  "id": "piev.style-texture",
+  "version": "1.0.0",
+  "name": {
+    "zh": "PiEv 风格 · 质感",
+    "en": "PiEv styles · Texture"
+  },
+  "description": {
+    "zh": "PiEv 官方风格包：质感一族 24 套，只有颜色、字体和受限规则，没有脚本。",
+    "en": "Official PiEv styles: 24 texture styles. Colors, fonts and restricted rules only, no scripts."
+  },
+  "hosts": {
+    "piev": {
+      "min": "0.0.3"
+    }
+  }
+}
