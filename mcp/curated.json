@@ -3,6 +3,7 @@
   "servers": [
     {
       "name": "com.microsoft/microsoft-learn-mcp",
+      "title": "Microsoft Learn",
       "verified": {
         "date": "2026-10-31",
         "with": [
@@ -18,6 +19,7 @@
     },
     {
       "name": "com.browser-use/browser-use",
+      "title": "browser-use",
       "verified": {
         "date": "2026-11-13",
         "with": [
@@ -40,6 +42,7 @@
     },
     {
       "name": "io.github.modelcontextprotocol/git",
+      "title": "Git",
       "verified": {
         "date": "2026-12-13",
         "with": [
@@ -61,6 +64,7 @@
     },
     {
       "name": "io.github.Comfy-Org/comfy-mcp",
+      "title": "ComfyUI（本机）",
       "verified": {
         "date": "2026-12-13",
         "with": [
@@ -102,6 +106,7 @@
     },
     {
       "name": "org.comfy/cloud",
+      "title": "Comfy Cloud",
       "verified": {
         "date": "2026-12-13",
         "with": [
@@ -151,6 +156,7 @@
     },
     {
       "name": "org.blender.lab/mcp",
+      "title": "Blender",
       "verified": {
         "date": "2026-12-13",
         "with": [
@@ -179,6 +185,7 @@
     },
     {
       "name": "io.github.debpalash/VoiceStudio",
+      "title": "VoiceStudio",
       "verified": {
         "date": "2026-12-13",
         "with": [
@@ -214,6 +221,7 @@
     },
     {
       "name": "io.github.Leonxlnx/earshot",
+      "title": "earshot",
       "verified": {
         "date": "2026-12-13",
         "with": [

@@ -16,6 +16,7 @@
         "required": ["name", "verified", "connector"],
         "properties": {
           "name": { "type": "string", "description": "The server's name in the official registry (and so in the mirror)." },
+          "title": { "type": "string", "maxLength": 60, "description": "What to call it on a card (the registry's server.json has the same field); without it clients show the part of name after the last slash." },
           "verified": {
             "type": "object",
             "additionalProperties": false,
