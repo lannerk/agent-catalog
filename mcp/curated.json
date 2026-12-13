@@ -37,6 +37,249 @@
         }
       },
       "notes": "Drives a web browser: the model writes Python that runs in browser-use's session over the Chrome DevTools protocol (4 tools: browser_exec, browser_screenshot, browser_login, browser_feedback; about 680 tokens per request in Frey). Pinned at 1.0.3: it changes fast and asks to be pinned; the registry still lists 0.13.11, so write this connector entry rather than the registry's package. Two things to know: it drives the Chrome you are signed in to (when remote debugging is on there; otherwise a Chromium of its own on a temp profile), and it is not a sandbox: the code the model writes runs on this machine with your permissions. It sends anonymous usage statistics unless told not to: ANONYMIZED_TELEMETRY=false (set here) or `browser-use telemetry disable`. Needs uv (Python 3.11+). Checked on Windows: through this connector a DeepSeek turn opened a page, clicked its link and read the result in 7 to 10 requests; the same through its skill and command line took 14 to 16 requests, and Playwright MCP 0.0.85 offers 25 tools (about 4,900 tokens per request)."
+    },
+    {
+      "name": "io.github.modelcontextprotocol/git",
+      "verified": {
+        "date": "2026-12-13",
+        "with": [
+          "piev 0.x dev build (2026-12-13) on Windows 11, Pi 1.10.0, uv 0.11.28: pi mcp add --cwd . then pi mcp list (connected, 14 tools)"
+        ],
+        "version": "2026.12.11"
+      },
+      "connector": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "mcp-server-git@2026.12.11",
+          "--repository",
+          "."
+        ],
+        "cwd": "."
+      },
+      "notes": "The Model Context Protocol project's reference Git server (modelcontextprotocol/servers src/git; MIT; PyPI mcp-server-git pinned at 2026.12.11, wheel sha256 29d93bfd426d2ae54c953276d0ca8c35a67e7424f788fd5e9b7eda1ce50de1ff). 14 tools: status, diffs, log, show, add, commit, reset, branches, checkout, merge, remote. Started in the current project (`cwd: \".\"`, which Pi resolves against the session folder) with `--repository .`, so it only reaches that one repository; without --repository it would read and write any repository the process can reach. It is a reference implementation, not a hardened product. Needs uv (Python 3.10+) and git. Not listed in the official MCP registry (checked 2026-12-13); named after its repository or domain."
+    },
+    {
+      "name": "io.github.Comfy-Org/comfy-mcp",
+      "verified": {
+        "date": "2026-12-13",
+        "with": [
+          "piev 0.x dev build (2026-12-13) on Windows 11, uv 0.11.28: MCP handshake, 43 tools"
+        ],
+        "version": "0.12.0"
+      },
+      "connector": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "--with",
+          "comfy-cli==1.31.0",
+          "comfy-mcp@0.12.0"
+        ],
+        "env": {
+          "COMFY_API_KEY": "${user_config.COMFY_API_KEY}"
+        },
+        "user_config": {
+          "COMFY_API_KEY": {
+            "type": "string",
+            "title": {
+              "zh": "Comfy API 密钥（可不填）",
+              "en": "Comfy API key (optional)"
+            },
+            "description": {
+              "zh": "只有用合作方模型节点（Seedream、Veo、Kling、Gemini…）才要；以 comfyui- 开头，在 platform.comfy.org 建。",
+              "en": "Only for partner-API nodes (Seedream, Veo, Kling, Gemini…); starts with comfyui-, created at platform.comfy.org."
+            },
+            "sensitive": true
+          }
+        }
+      },
+      "requires_app": {
+        "name": "ComfyUI",
+        "port": 8188
+      },
+      "notes": "Comfy-Org's own MCP server for a ComfyUI on this computer (Comfy-Org/comfy-mcp; PyPI comfy-mcp pinned at 0.12.0, wheel sha256 122499f74f139699cc8a2634e341b4faf479e7369cf702287e402f85928d42c7; it drives ComfyUI through comfy-cli, pinned here at 1.31.0, GPL-3.0-only). 43 tools: run workflows and templates, generate images, fetch outputs, install nodes, and launch, stop, restart or update ComfyUI. Partner models call hosted services and spend Comfy credits. Comfy-Org's comfy-local plugin for Claude Code ships slash commands only, no skills, so this entry carries none. Needs uv (Python 3.10+) and a ComfyUI install."
+    },
+    {
+      "name": "org.comfy/cloud",
+      "verified": {
+        "date": "2026-12-13",
+        "with": [
+          "piev dev (2026-12-13): entry written from docs.comfy.org/agent-tools/mcp; not run (needs a Comfy Cloud key)"
+        ],
+        "version": ""
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://cloud.comfy.org/mcp",
+        "headers": {
+          "X-API-Key": "${user_config.COMFY_API_KEY}"
+        },
+        "user_config": {
+          "COMFY_API_KEY": {
+            "type": "string",
+            "title": {
+              "zh": "Comfy Cloud API 密钥",
+              "en": "Comfy Cloud API key"
+            },
+            "description": {
+              "zh": "在 platform.comfy.org/profile/api-keys 建，以 comfyui- 开头。",
+              "en": "Create it at platform.comfy.org/profile/api-keys; it starts with comfyui-."
+            },
+            "required": true,
+            "sensitive": true
+          }
+        }
+      },
+      "skills": [
+        {
+          "name": "comfy-cloud",
+          "description": "Comfy-Org's skills for Comfy Cloud: generate images, video, audio and 3D, clone a voice, remove backgrounds, upscale, search models, nodes and templates, consistent characters.",
+          "source": "https://github.com/Comfy-Org/comfy-skills.git#d870a775e9379aa4cd34015b777d6bb022a00b48",
+          "path": "claude-code/skills",
+          "license": "MIT",
+          "verified": {
+            "date": "2026-12-13",
+            "with": [
+              "piev dev (2026-12-13)"
+            ],
+            "commit": "d870a775e9379aa4cd34015b777d6bb022a00b48"
+          }
+        }
+      ],
+      "notes": "Comfy's hosted MCP server: workflows run on Comfy Cloud GPUs, no local ComfyUI or GPU needed; it never writes files to this computer (outputs come back as links). Needs a Comfy Cloud account; PiEv sends your API key in the X-API-Key header (Comfy's documented headless setup) and keeps it in the system keychain. Runs spend Comfy Cloud credits. Its skills are Comfy-Org/comfy-skills claude-code/skills (MIT), pinned. Not listed in the official MCP registry (checked 2026-12-13); named after its repository or domain."
+    },
+    {
+      "name": "org.blender.lab/mcp",
+      "verified": {
+        "date": "2026-12-13",
+        "with": [
+          "piev 0.x dev build (2026-12-13) on Windows 11, Pi 1.10.0, uv 0.11.28: pi mcp list connected, 26 tools, without Blender running"
+        ],
+        "version": "1.0.3"
+      },
+      "connector": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "--from",
+          "git+https://projects.blender.org/lab/blender_mcp.git@2cea8d566dde07fbac28a61d698909d69724e853#subdirectory=mcp",
+          "blender-mcp"
+        ]
+      },
+      "requires_app": {
+        "name": "Blender",
+        "port": 9876,
+        "addon": {
+          "zh": "它的 MCP 附加组件",
+          "en": "MCP add-on"
+        }
+      },
+      "notes": "Blender's own MCP server (Blender Lab, the Blender Foundation; GPL-3.0-or-later), at the pinned v1.0.3 commit (the same server as the v1.0.3 .mcpb, sha256 d6fe04dd17767f7c7fb452142f1f0e6787db575db49f3976a166142683b5b97e). 26 tools. Needs Blender 5.1 or newer running on this computer with the official MCP add-on installed and its server started (add-on: https://www.blender.org/lab/mcp-server/; it listens on localhost:9876). It runs the Python the model writes inside Blender with no guards: work on copies of your files. Not the community package that PyPI calls blender-mcp. No official skills."
+    },
+    {
+      "name": "io.github.debpalash/VoiceStudio",
+      "verified": {
+        "date": "2026-12-13",
+        "with": [
+          "piev dev (2026-12-13): pi mcp add --url, pi mcp list reports failed while VoiceStudio is not running"
+        ],
+        "version": "0.6.1"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "http://localhost:3900/mcp"
+      },
+      "requires_app": {
+        "name": "VoiceStudio",
+        "port": 3900
+      },
+      "skills": [
+        {
+          "name": "voicestudio",
+          "description": "VoiceStudio's own skill: generate local speech with saved or designed voices, transcribe audio, and automate dubbing or narration through the VoiceStudio connector.",
+          "source": "https://github.com/debpalash/VoiceStudio.git#5034c02bb81f448cfa9393f1c222206541b3e7ad",
+          "path": "skills/voicestudio",
+          "license": "AGPL-3.0",
+          "verified": {
+            "date": "2026-12-13",
+            "with": [
+              "piev dev (2026-12-13)"
+            ],
+            "commit": "5034c02bb81f448cfa9393f1c222206541b3e7ad"
+          }
+        }
+      ],
+      "notes": "VoiceStudio's built-in MCP endpoint (debpalash/VoiceStudio v0.6.1; AGPL-3.0): it is served by VoiceStudio's own backend while VoiceStudio is open, at http://localhost:3900/mcp, so nothing is installed for the connector itself. Open VoiceStudio first. Its skill is the repository's skills/voicestudio, pinned at the v0.6.1 commit. Not listed in the official MCP registry (checked 2026-12-13); named after its repository or domain."
+    },
+    {
+      "name": "io.github.Leonxlnx/earshot",
+      "verified": {
+        "date": "2026-12-13",
+        "with": [
+          "piev 0.x dev build (2026-12-13) on Windows 11, uv 0.11.28: MCP handshake, 20 tools"
+        ],
+        "version": "1.0.0"
+      },
+      "connector": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "--from",
+          "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot@7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+          "earshot",
+          "mcp"
+        ],
+        "env": {
+          "EARSHOT_THREADS": "${user_config.EARSHOT_THREADS}"
+        },
+        "user_config": {
+          "EARSHOT_THREADS": {
+            "type": "number",
+            "title": {
+              "zh": "用几个 CPU 线程",
+              "en": "CPU threads"
+            },
+            "description": {
+              "zh": "不填用 earshot 自己的缺省（4）。",
+              "en": "Leave empty for earshot's default (4)."
+            },
+            "min": 1,
+            "max": 64
+          }
+        }
+      },
+      "skills": [
+        {
+          "name": "earshot",
+          "description": "earshot's own skill: make sound effects from its catalogue or build them from recorded parts, and listen to audio to judge, trim, compare or check it.",
+          "source": "https://github.com/Leonxlnx/earshot.git#7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+          "path": "skills/earshot",
+          "license": "MIT",
+          "verified": {
+            "date": "2026-12-13",
+            "with": [
+              "piev dev (2026-12-13)"
+            ],
+            "commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97"
+          }
+        },
+        {
+          "name": "real-sound",
+          "description": "earshot's companion skill: build realistic soundtracks for code-made videos and animations from licensed real recordings (sound design, music edits, licence checks, mixing, mastering, credits).",
+          "source": "https://github.com/Leonxlnx/earshot.git#7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+          "path": "skills/real-sound",
+          "license": "MIT",
+          "verified": {
+            "date": "2026-12-13",
+            "with": [
+              "piev dev (2026-12-13)"
+            ],
+            "commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97"
+          }
+        }
+      ],
+      "notes": "Leonxlnx/earshot v1.0.0 (MIT), installed from its GitHub repository at the pinned v1.0.0 commit with the mcp extra: the PyPI package called earshot is a different project. 20 tools to listen to, measure, rank, compare and critique sounds and to render sound effects, all on the CPU. EARSHOT_THREADS is not declared by earshot itself; this entry declares it from its README. Needs uv (Python 3.10+). Not listed in the official MCP registry (checked 2026-12-13); named after its repository or domain."
     }
   ]
 }
