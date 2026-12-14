@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "note": "PiEv 维护的 logo 表（T-0351，审查席 12-14 09:3x）：市场条目自己不带图标、按名字也配不上品牌的，在这里写用谁的图。键＝条目名（连接器用目录里的 name，技能、插件用它们的 name）。brand＝随包 Simple Icons 里的那一个（web/src/lib/brandIcons.generated.js，图形 CC0，商标归品牌方，只用来标明是哪家）；avatar＝代码托管上那个组织／作者的头像（宿主下载、存数据目录，不直接拉外网图）。source 写这张图从哪来，license 写许可或商标说明。",
+  "logos": {
+    "org.blender.lab/mcp": { "brand": "blender", "source": "Simple Icons «blender»（https://simpleicons.org/?q=blender）", "license": "图形 CC0-1.0；Blender 标志是 Blender Foundation 的商标" },
+    "io.github.modelcontextprotocol/git": { "brand": "git", "source": "Simple Icons «git»（https://simpleicons.org/?q=git）", "license": "图形 CC0-1.0；Git 标志 Jason Long，CC BY 3.0" },
+    "io.github.Comfy-Org/comfy-mcp": { "avatar": { "host": "github.com", "owner": "Comfy-Org" }, "source": "GitHub 组织 Comfy-Org 的头像（https://github.com/Comfy-Org）", "license": "ComfyUI 标志归 Comfy Org；只用来标明是哪家" },
+    "org.comfy/cloud": { "avatar": { "host": "github.com", "owner": "Comfy-Org" }, "source": "GitHub 组织 Comfy-Org 的头像（https://github.com/Comfy-Org）", "license": "ComfyUI 标志归 Comfy Org；只用来标明是哪家" },
+    "com.microsoft/microsoft-learn-mcp": { "avatar": { "host": "github.com", "owner": "MicrosoftDocs" }, "source": "GitHub 组织 MicrosoftDocs 的头像（https://github.com/MicrosoftDocs，Microsoft Learn MCP 的仓库主人）", "license": "Microsoft 标志是 Microsoft 的商标；只用来标明是哪家" },
+    "com.browser-use/browser-use": { "avatar": { "host": "github.com", "owner": "browser-use" }, "source": "GitHub 组织 browser-use 的头像（https://github.com/browser-use）", "license": "browser-use 标志归 browser-use；只用来标明是哪家" },
+    "io.github.debpalash/VoiceStudio": { "avatar": { "host": "github.com", "owner": "debpalash" }, "source": "仓库主人 debpalash 的 GitHub 头像（https://github.com/debpalash）", "license": "作者头像；只用来标明是谁的" },
+    "io.github.Leonxlnx/earshot": { "avatar": { "host": "github.com", "owner": "Leonxlnx" }, "source": "仓库主人 Leonxlnx 的 GitHub 头像（https://github.com/Leonxlnx）", "license": "作者头像；只用来标明是谁的" }
+  }
+}
