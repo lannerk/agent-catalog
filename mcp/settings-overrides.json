@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "about": "官方目录登记里没写、它自己的说明或源码里写了的设置项（MCPB user_config 写法）。PiEv 设置窗把它和目录条目、官方登记合起来，一项不丢；每一项 source 写出处（钉版本）。",
+  "about": "官方目录登记里没写、它自己的说明或源码里写了的设置项（MCPB user_config 写法）。PiEv 设置窗把它和目录条目、官方登记合起来，一项不丢；每一项 source 写出处（钉版本）。 T-0366 起每台还可以写 prerequisites（用之前要先做好的几步：要的程序找不找得到、要连的端口有没有程序在听；blocking＝没做好就不给选）；每一项可以写 help（? 里那段详细说明，照它自己的文档）和 required_when（什么时候必填）。",
   "servers": {
     "io.github.Comfy-Org/comfy-mcp": {
       "checked": {
@@ -19,7 +19,15 @@
             "zh": "不填就用 PATH 里的 comfy。ComfyUI 装在虚拟环境或别的地方时，填 comfy 程序的完整路径。",
             "en": "Leave empty to use comfy from PATH. If ComfyUI lives in a virtualenv or elsewhere, give the full path to the comfy program."
           },
-          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/src/comfy_mcp/server.py#L262"
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/src/comfy_mcp/server.py#L262",
+          "required_when": {
+            "zh": "PATH 里没找到 comfy 时必填",
+            "en": "Required when comfy is not on PATH"
+          },
+          "help": {
+            "zh": "它的工具都经 comfy 程序（comfy-cli）去连 ComfyUI；不填就找 PATH 里的 comfy。ComfyUI 装在虚拟环境或别的地方时，填那个 comfy 程序的完整路径（点「选…」挑）。",
+            "en": "Its tools reach ComfyUI through the comfy program (comfy-cli); empty means comfy from PATH. If ComfyUI lives in a virtualenv or elsewhere, give the full path to that comfy program (use “Browse…”)."
+          }
         },
         "COMFY_API_KEY": {
           "type": "string",
@@ -45,7 +53,11 @@
             "en": "Set it when the ComfyUI on this computer is not on 127.0.0.1:8188, e.g. http://127.0.0.1:8189. Read by comfy-cli; every tool follows it."
           },
           "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
-          "placeholder": "http://127.0.0.1:8188"
+          "placeholder": "http://127.0.0.1:8188",
+          "help": {
+            "zh": "本机的 ComfyUI 不在 127.0.0.1:8188 时填它的地址，比如 http://127.0.0.1:8189；由 comfy-cli 读，所有工具都改连这里。改了以后点上面的「检查」，看这个端口有没有程序在听。",
+            "en": "Give the address when the ComfyUI on this computer is not on 127.0.0.1:8188, e.g. http://127.0.0.1:8189; comfy-cli reads it and every tool follows it. After changing it, click “Check” above to see whether anything listens on that port."
+          }
         },
         "COMFYUI_URL": {
           "type": "string",
@@ -183,7 +195,45 @@
         "COMFY_T2I_CHECKPOINT_SLOT": "${user_config.COMFY_T2I_CHECKPOINT_SLOT}",
         "COMFY_MCP_DEBUG_LOG": "${user_config.COMFY_MCP_DEBUG_LOG}",
         "COMFY_CLI_MIN_VERSION": "${user_config.COMFY_CLI_MIN_VERSION}"
-      }
+      },
+      "prerequisites": [
+        {
+          "id": "comfy",
+          "kind": "program",
+          "blocking": true,
+          "program": "comfy",
+          "path_key": "COMFY_BIN",
+          "title": {
+            "zh": "这台电脑上找得到 comfy 程序（comfy-cli）",
+            "en": "The comfy program (comfy-cli) can be found on this computer"
+          },
+          "help": {
+            "zh": "它的工具都经 comfy 程序（comfy-cli）去连 ComfyUI；不填就找 PATH 里的 comfy。ComfyUI 装在虚拟环境或别的地方时，填那个 comfy 程序的完整路径（点「选…」挑）。",
+            "en": "Its tools reach ComfyUI through the comfy program (comfy-cli); empty means comfy from PATH. If ComfyUI lives in a virtualenv or elsewhere, give the full path to that comfy program (use “Browse…”)."
+          },
+          "source": [
+            "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/src/comfy_mcp/server.py#L262"
+          ]
+        },
+        {
+          "id": "comfyui",
+          "kind": "port",
+          "blocking": true,
+          "url_key": "COMFY_LOCAL_URL",
+          "default_port": 8188,
+          "title": {
+            "zh": "开着本机的 ComfyUI",
+            "en": "Have ComfyUI running on this computer"
+          },
+          "help": {
+            "zh": "先把 ComfyUI 开起来。它连的是「本机 ComfyUI 的地址」（不填是 127.0.0.1:8188）；PiEv 查的是本机那个端口有没有程序在听。",
+            "en": "Start ComfyUI first. It connects to “Local ComfyUI address” (127.0.0.1:8188 when empty); PiEv checks whether anything listens on that local port."
+          },
+          "source": [
+            "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables"
+          ]
+        }
+      ]
     },
     "org.blender.lab/mcp": {
       "checked": {
@@ -203,7 +253,11 @@
             "en": "Where Blender runs; must match the host set in Blender’s MCP add-on."
           },
           "source": "https://projects.blender.org/lab/blender_mcp/src/commit/2cea8d566dde07fbac28a61d698909d69724e853/mcp/blmcp/tools_helpers/connection.py#L20-L29",
-          "default": "localhost"
+          "default": "localhost",
+          "help": {
+            "zh": "Blender 和 PiEv 不在同一台电脑时，填 Blender 那台的地址；不填是 localhost。PiEv 只查得了本机的端口，填了别的机器时「检查」不查端口这一步。",
+            "en": "If Blender runs on another computer, give that computer’s address; empty means localhost. PiEv can only check local ports, so with another host “Check” skips the port step."
+          }
         },
         "BLENDER_MCP_PORT": {
           "type": "number",
@@ -219,7 +273,11 @@
           "default": 9876,
           "min": 1,
           "max": 65535,
-          "statusPort": true
+          "statusPort": true,
+          "help": {
+            "zh": "Blender 里的 MCP 插件在这个端口听，它连的就是这个端口；两边要一样。不填是 9876。改了以后点上面的「检查」，看本机这个端口有没有程序在听。",
+            "en": "Blender’s MCP add-on listens on this port and the server connects to it; both must match. Empty means 9876. After changing it, click “Check” above to see whether anything listens on this local port."
+          }
         },
         "BLENDER_PATH": {
           "type": "file",
@@ -231,14 +289,62 @@
             "zh": "不填就用 PATH 里的 blender。读 .blend 文件的那几个工具会在后台起一个 Blender。",
             "en": "Empty: blender from PATH. The tools that read .blend files start Blender in the background."
           },
-          "source": "https://projects.blender.org/lab/blender_mcp/src/commit/2cea8d566dde07fbac28a61d698909d69724e853/mcp/blmcp/tools_helpers/blender_cli.py#L31-L32"
+          "source": "https://projects.blender.org/lab/blender_mcp/src/commit/2cea8d566dde07fbac28a61d698909d69724e853/mcp/blmcp/tools_helpers/blender_cli.py#L31-L32",
+          "required_when": {
+            "zh": "PATH 里没找到 blender 时必填（读 .blend 文件的那几个工具要用）",
+            "en": "Required when blender is not on PATH (the tools that read .blend files need it)"
+          },
+          "help": {
+            "zh": "它读 .blend 文件的那几个工具会在后台起一个 Blender，用的是这里填的程序；不填就找 PATH 里的 blender。PATH 里没有时，填 blender 程序的完整路径（点「选…」挑那个程序）。",
+            "en": "The tools that read .blend files start Blender in the background with the program given here; empty means blender from PATH. If it is not on PATH, give the full path to the blender program (use “Browse…”)."
+          }
         }
       },
       "env": {
         "BLENDER_MCP_HOST": "${user_config.BLENDER_MCP_HOST}",
         "BLENDER_MCP_PORT": "${user_config.BLENDER_MCP_PORT}",
         "BLENDER_PATH": "${user_config.BLENDER_PATH}"
-      }
+      },
+      "prerequisites": [
+        {
+          "id": "addon",
+          "kind": "port",
+          "blocking": true,
+          "port_key": "BLENDER_MCP_PORT",
+          "host_key": "BLENDER_MCP_HOST",
+          "default_port": 9876,
+          "title": {
+            "zh": "在 Blender 里装好并开着它的 MCP 插件",
+            "en": "Install and turn on its MCP add-on in Blender"
+          },
+          "help": {
+            "zh": "要 Blender 5.1 或更新。装插件：把它拖进 Blender 两次——第一次加上 Blender Lab 的插件仓库，第二次装插件本身（这样出新版会提醒）；也可以下载下来「从磁盘安装」。插件开着时在本机 9876 端口（或你在插件里改的端口）听，下面「端口」要和插件里的一样。PiEv 查的是：本机这个端口有没有程序在听。",
+            "en": "Needs Blender 5.1 or newer. Install the add-on by dragging it into Blender twice — first to add the Blender Lab repository, then to install the add-on itself (you then get update notices) — or download it and “Install from Disk”. While on, the add-on listens on local port 9876 (or the port you set in it); “Port” below must match. PiEv checks whether anything listens on that local port."
+          },
+          "source": [
+            "https://www.blender.org/?p=96198",
+            "https://projects.blender.org/lab/blender_mcp/src/commit/2cea8d566dde07fbac28a61d698909d69724e853/mcp/blmcp/tools_helpers/connection.py#L20-L29"
+          ]
+        },
+        {
+          "id": "blender",
+          "kind": "program",
+          "blocking": false,
+          "program": "blender",
+          "path_key": "BLENDER_PATH",
+          "title": {
+            "zh": "这台电脑上找得到 blender 程序（读 .blend 文件的那几个工具要用）",
+            "en": "The blender program can be found on this computer (the tools that read .blend files need it)"
+          },
+          "help": {
+            "zh": "它读 .blend 文件的那几个工具会在后台起一个 Blender，用的是这里填的程序；不填就找 PATH 里的 blender。PATH 里没有时，填 blender 程序的完整路径（点「选…」挑那个程序）。",
+            "en": "The tools that read .blend files start Blender in the background with the program given here; empty means blender from PATH. If it is not on PATH, give the full path to the blender program (use “Browse…”)."
+          },
+          "source": [
+            "https://projects.blender.org/lab/blender_mcp/src/commit/2cea8d566dde07fbac28a61d698909d69724e853/mcp/blmcp/tools_helpers/blender_cli.py#L31-L32"
+          ]
+        }
+      ]
     }
   }
 }
