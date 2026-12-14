@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "about": "官方目录登记里没写、它自己的说明或源码里写了的设置项（MCPB user_config 写法）。PiEv 设置窗把它和目录条目、官方登记合起来，一项不丢；每一项 source 写出处（钉版本）。",
+  "servers": {
+    "io.github.Comfy-Org/comfy-mcp": {
+      "checked": {
+        "date": "2026-12-14",
+        "version": "0.12.0",
+        "commit": "3859d10874dcfd6512cf55a1d6b3b1ea18177444"
+      },
+      "user_config": {
+        "COMFY_BIN": {
+          "type": "file",
+          "title": {
+            "zh": "comfy 程序在哪",
+            "en": "Where comfy is"
+          },
+          "description": {
+            "zh": "不填就用 PATH 里的 comfy。ComfyUI 装在虚拟环境或别的地方时，填 comfy 程序的完整路径。",
+            "en": "Leave empty to use comfy from PATH. If ComfyUI lives in a virtualenv or elsewhere, give the full path to the comfy program."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/src/comfy_mcp/server.py#L262"
+        },
+        "COMFY_API_KEY": {
+          "type": "string",
+          "title": {
+            "zh": "Comfy API 密钥",
+            "en": "Comfy API key"
+          },
+          "description": {
+            "zh": "只有用合作方模型节点（Seedream、Veo、Kling、Gemini…）才要；以 comfyui- 开头，在 platform.comfy.org 建。",
+            "en": "Only for partner-API nodes (Seedream, Veo, Kling, Gemini…); starts with comfyui-, created at platform.comfy.org."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
+          "sensitive": true
+        },
+        "COMFY_LOCAL_URL": {
+          "type": "string",
+          "title": {
+            "zh": "本机 ComfyUI 的地址",
+            "en": "Local ComfyUI address"
+          },
+          "description": {
+            "zh": "本机的 ComfyUI 不在 127.0.0.1:8188 时填，比如 http://127.0.0.1:8189。由 comfy-cli 读，所有工具都改连这里。",
+            "en": "Set it when the ComfyUI on this computer is not on 127.0.0.1:8188, e.g. http://127.0.0.1:8189. Read by comfy-cli; every tool follows it."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
+          "placeholder": "http://127.0.0.1:8188"
+        },
+        "COMFYUI_URL": {
+          "type": "string",
+          "title": {
+            "zh": "另一台机器上的 ComfyUI",
+            "en": "ComfyUI on another machine"
+          },
+          "description": {
+            "zh": "让出图、排队这些工具连别的机器，比如 http://gpu-box:8188。和下面「主机名＋端口」二选一。",
+            "en": "Points the submit/job tools at a ComfyUI elsewhere, e.g. http://gpu-box:8188. Use this or the host + port pair below."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
+          "group": "more"
+        },
+        "COMFYUI_HOST": {
+          "type": "string",
+          "title": {
+            "zh": "另一台机器的主机名",
+            "en": "Other machine: host"
+          },
+          "description": {
+            "zh": "不填网址时，用主机名＋端口指过去。",
+            "en": "Instead of a URL, point at another machine by host (and port)."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
+          "group": "more"
+        },
+        "COMFYUI_PORT": {
+          "type": "number",
+          "title": {
+            "zh": "另一台机器的端口",
+            "en": "Other machine: port"
+          },
+          "description": {
+            "zh": "不填是 8188；只填端口、不填主机名会被拒绝。",
+            "en": "8188 if empty; a port without a host is refused."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
+          "group": "more",
+          "min": 1,
+          "max": 65535,
+          "placeholder": "8188"
+        },
+        "COMFY_MCP_REMOTE_SHARED_MODELS": {
+          "type": "string",
+          "title": {
+            "zh": "模型目录和那台机器共用",
+            "en": "Models folder is shared with the remote"
+          },
+          "description": {
+            "zh": "填 1：这台机器的模型目录就是那台的（共享存储），下载模型照常下。只在连别的机器时有用。",
+            "en": "Set to 1 when this machine’s models folder is the remote’s (shared storage) so downloads still work. Only matters with a remote."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
+          "group": "more",
+          "placeholder": "1"
+        },
+        "COMFY_T2I_TEMPLATE": {
+          "type": "string",
+          "title": {
+            "zh": "文生图换用的模板",
+            "en": "Text-to-image template"
+          },
+          "description": {
+            "zh": "让 generate_image 改用另一个本机模板（填模板名）。要和下面两个槽位一起填。",
+            "en": "Makes generate_image use another local template (by name). Set it with the two slots below."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
+          "group": "more"
+        },
+        "COMFY_T2I_PROMPT_SLOT": {
+          "type": "string",
+          "title": {
+            "zh": "模板里接提示词的槽位",
+            "en": "Prompt slot in that template"
+          },
+          "description": {
+            "zh": "缺省 6.text。",
+            "en": "Default 6.text."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
+          "group": "more",
+          "placeholder": "6.text"
+        },
+        "COMFY_T2I_CHECKPOINT_SLOT": {
+          "type": "string",
+          "title": {
+            "zh": "模板里接模型的槽位",
+            "en": "Checkpoint slot in that template"
+          },
+          "description": {
+            "zh": "缺省是 ckpt_name 那一格。",
+            "en": "Default: the ckpt_name slot."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
+          "group": "more"
+        },
+        "COMFY_MCP_DEBUG_LOG": {
+          "type": "file",
+          "title": {
+            "zh": "出错记录写到哪",
+            "en": "Failure log file"
+          },
+          "description": {
+            "zh": "填了就把每次出错记成一份本机文件（JSONL，会轮换）。",
+            "en": "When set, failures are kept in a local rotating JSONL file."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/src/comfy_mcp/failure_log.py#L34-L44",
+          "group": "more"
+        },
+        "COMFY_CLI_MIN_VERSION": {
+          "type": "string",
+          "title": {
+            "zh": "comfy-cli 最低版本",
+            "en": "Minimum comfy-cli version"
+          },
+          "description": {
+            "zh": "填了以后 comfy-cli 比这个旧就不用（比如 1.5.0）。不填不查。",
+            "en": "When set, an older comfy-cli is refused (e.g. 1.5.0). Unset: no check."
+          },
+          "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/src/comfy_mcp/server.py#L271-L278",
+          "group": "more"
+        }
+      },
+      "env": {
+        "COMFY_BIN": "${user_config.COMFY_BIN}",
+        "COMFY_API_KEY": "${user_config.COMFY_API_KEY}",
+        "COMFY_LOCAL_URL": "${user_config.COMFY_LOCAL_URL}",
+        "COMFYUI_URL": "${user_config.COMFYUI_URL}",
+        "COMFYUI_HOST": "${user_config.COMFYUI_HOST}",
+        "COMFYUI_PORT": "${user_config.COMFYUI_PORT}",
+        "COMFY_MCP_REMOTE_SHARED_MODELS": "${user_config.COMFY_MCP_REMOTE_SHARED_MODELS}",
+        "COMFY_T2I_TEMPLATE": "${user_config.COMFY_T2I_TEMPLATE}",
+        "COMFY_T2I_PROMPT_SLOT": "${user_config.COMFY_T2I_PROMPT_SLOT}",
+        "COMFY_T2I_CHECKPOINT_SLOT": "${user_config.COMFY_T2I_CHECKPOINT_SLOT}",
+        "COMFY_MCP_DEBUG_LOG": "${user_config.COMFY_MCP_DEBUG_LOG}",
+        "COMFY_CLI_MIN_VERSION": "${user_config.COMFY_CLI_MIN_VERSION}"
+      }
+    },
+    "org.blender.lab/mcp": {
+      "checked": {
+        "date": "2026-12-14",
+        "version": "1.0.3",
+        "commit": "2cea8d566dde07fbac28a61d698909d69724e853"
+      },
+      "user_config": {
+        "BLENDER_MCP_HOST": {
+          "type": "string",
+          "title": {
+            "zh": "Blender 在哪台机器",
+            "en": "Blender host"
+          },
+          "description": {
+            "zh": "Blender 在别的机器上时填它的地址；要和 Blender 里 MCP 插件设的主机一样。",
+            "en": "Where Blender runs; must match the host set in Blender’s MCP add-on."
+          },
+          "source": "https://projects.blender.org/lab/blender_mcp/src/commit/2cea8d566dde07fbac28a61d698909d69724e853/mcp/blmcp/tools_helpers/connection.py#L20-L29",
+          "default": "localhost"
+        },
+        "BLENDER_MCP_PORT": {
+          "type": "number",
+          "title": {
+            "zh": "端口",
+            "en": "Port"
+          },
+          "description": {
+            "zh": "要和 Blender 里 MCP 插件（编辑 › 偏好设置 › 插件 › MCP）设的端口一样。",
+            "en": "Must match the port in Blender’s MCP add-on (Edit › Preferences › Add-ons › MCP)."
+          },
+          "source": "https://projects.blender.org/lab/blender_mcp/src/commit/2cea8d566dde07fbac28a61d698909d69724e853/mcp/blmcp/tools_helpers/connection.py#L20-L29",
+          "default": 9876,
+          "min": 1,
+          "max": 65535,
+          "statusPort": true
+        },
+        "BLENDER_PATH": {
+          "type": "file",
+          "title": {
+            "zh": "blender 程序在哪",
+            "en": "Where blender is"
+          },
+          "description": {
+            "zh": "不填就用 PATH 里的 blender。读 .blend 文件的那几个工具会在后台起一个 Blender。",
+            "en": "Empty: blender from PATH. The tools that read .blend files start Blender in the background."
+          },
+          "source": "https://projects.blender.org/lab/blender_mcp/src/commit/2cea8d566dde07fbac28a61d698909d69724e853/mcp/blmcp/tools_helpers/blender_cli.py#L31-L32"
+        }
+      },
+      "env": {
+        "BLENDER_MCP_HOST": "${user_config.BLENDER_MCP_HOST}",
+        "BLENDER_MCP_PORT": "${user_config.BLENDER_MCP_PORT}",
+        "BLENDER_PATH": "${user_config.BLENDER_PATH}"
+      }
+    }
+  }
+}
