@@ -1,6 +1,6 @@
 {
  "format": 1,
- "note": "外部 Agent 自家的模型和思考档（按 Agent＋模型写，不写整个 Agent 一份）。PiEv 随包一份，打开单子／设置时来这里取一次新的；开会话以后以 Agent 真报的 configOptions 为准。字段照 models-facts.json：thinking_levels、limit.context；每个模型写 source（来源网址）和 checked（核对日期）。T-0366 退回 7 从 PiEv 的 web/src/catalog/agent-options.json 搬来，数据原样（原来整个 Agent 一份的 efforts 落到它每个模型上）。",
+ "note": "外部 Agent 自家的模型和思考档（按 Agent＋模型写，不写整个 Agent 一份）。PiEv 随包一份，打开单子／设置时来这里取一次新的；开会话以后以 Agent 真报的 configOptions 为准。字段照 models-facts.json：thinking_levels、limit.context；每个模型写 source（来源网址）和 checked（核对日期）。T-0366 退回 7 从 PiEv 的 web/src/catalog/agent-options.json 搬来，数据原样（原来整个 Agent 一份的 efforts 落到它每个模型上）。 T-0366 退回 9：每个模型可写 models_dev（「models.dev 的服务商 id/模型 id」，对得上才写，不按名字猜；能力卡的看图、推理、调工具、上下文、花费按 catalog/models-dev.json 那一条填）；Agent 可写 web_search（它自带联网搜索工具，带来源网址）。",
  "updated": "2026-12-15",
  "agents": {
   "claude-acp": {
@@ -10,6 +10,11 @@
     "https://code.claude.com/docs/en/model-config",
     "https://platform.claude.com/docs/en/build-with-claude/effort"
    ],
+   "web_search": {
+    "value": true,
+    "source": "https://code.claude.com/docs/en/tools-reference",
+    "checked": "2026-12-15"
+   },
    "models": [
     {
      "value": "default",
@@ -31,6 +36,7 @@
     {
      "value": "opus",
      "name": "Opus 5.5",
+     "models_dev": "anthropic/claude-opus-5-5",
      "thinking_levels": [
       "low",
       "medium",
@@ -48,6 +54,7 @@
     {
      "value": "sonnet",
      "name": "Sonnet 5.5",
+     "models_dev": "anthropic/claude-sonnet-5-5",
      "thinking_levels": [
       "low",
       "medium",
@@ -65,6 +72,7 @@
     {
      "value": "haiku",
      "name": "Haiku 5.5",
+     "models_dev": "anthropic/claude-haiku-5-5",
      "thinking_levels": [
       "low",
       "medium",
@@ -82,6 +90,7 @@
     {
      "value": "fable",
      "name": "Fable 5.2",
+     "models_dev": "anthropic/claude-fable-5-2",
      "thinking_levels": [
       "low",
       "medium",
@@ -105,10 +114,16 @@
     "https://learn.chatgpt.com/docs/models",
     "https://developers.openai.com/codex/config-sample"
    ],
+   "web_search": {
+    "value": true,
+    "source": "https://developers.openai.com/codex/config-basic",
+    "checked": "2026-12-15"
+   },
    "models": [
     {
      "value": "gpt-6.3-astra",
      "name": "GPT-6.3 Astra",
+     "models_dev": "openai/gpt-6.3-astra",
      "thinking_levels": [
       "low",
       "medium",
@@ -127,6 +142,7 @@
     {
      "value": "gpt-6.2-sol",
      "name": "GPT-6.2 Sol",
+     "models_dev": "openai/gpt-6.2-sol",
      "thinking_levels": [],
      "limit": {
       "context": 500000
@@ -137,6 +153,7 @@
     {
      "value": "gpt-6.1-terra",
      "name": "GPT-6.1 Terra",
+     "models_dev": "openai/gpt-6.1-terra",
      "thinking_levels": [],
      "source": "https://learn.chatgpt.com/docs/models",
      "checked": "2026-12-12"
@@ -144,6 +161,7 @@
     {
      "value": "gpt-6-luna",
      "name": "GPT-6 Luna",
+     "models_dev": "openai/gpt-6-luna",
      "thinking_levels": [
       "low",
       "medium",
@@ -167,6 +185,7 @@
     {
      "value": "gemini-4-neon",
      "name": "Gemini 4 Neon",
+     "models_dev": "google/gemini-4-neon",
      "thinking_levels": [
       "low",
       "medium",
@@ -183,6 +202,7 @@
     {
      "value": "gemini-4-hydrogen",
      "name": "Gemini 4 Hydrogen",
+     "models_dev": "google/gemini-4-hydrogen",
      "thinking_levels": [
       "low",
       "medium",
