@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "about": "官方目录登记里没写、它自己的说明或源码里写了的设置项（MCPB user_config 写法）。PiEv 设置窗把它和目录条目、官方登记合起来，一项不丢；每一项 source 写出处（钉版本）。 T-0366 起每台还可以写 prerequisites（用之前要先做好的几步：要的程序找不找得到、要连的端口有没有程序在听；blocking＝没做好就不给选）；每一项可以写 help（? 里那段详细说明，照它自己的文档）和 required_when（什么时候必填）。",
+  "about": "官方目录登记里没写、它自己的说明或源码里写了的设置项（MCPB user_config 写法）。PiEv 设置窗把它和目录条目、官方登记合起来，一项不丢；每一项 source 写出处（钉版本）。 T-0366 起每台还可以写 prerequisites（用之前要先做好的几步：要的程序找不找得到、要连的端口有没有程序在听；blocking＝没做好就不给选）；每一项可以写 help（? 里那段详细说明，照它自己的文档）和 required_when（什么时候必填）。 T-0365 退回 6 起每台还可以写 where（它能连这台电脑也能连别的电脑时：两组地址各写进哪一项、互斥要清掉哪几项、连别的电脑时怎么查、哪些工具用不了），界面照它出「在哪」两段按钮。",
   "servers": {
     "io.github.Comfy-Org/comfy-mcp": {
       "checked": {
@@ -45,8 +45,8 @@
         "COMFY_LOCAL_URL": {
           "type": "string",
           "title": {
-            "zh": "本机 ComfyUI 的地址",
-            "en": "Local ComfyUI address"
+            "zh": "地址（这台电脑）",
+            "en": "Address (this computer)"
           },
           "description": {
             "zh": "本机的 ComfyUI 不在 127.0.0.1:8188 时填，比如 http://127.0.0.1:8189。由 comfy-cli 读，所有工具都改连这里。",
@@ -62,15 +62,19 @@
         "COMFYUI_URL": {
           "type": "string",
           "title": {
-            "zh": "另一台机器上的 ComfyUI",
-            "en": "ComfyUI on another machine"
+            "zh": "地址（别的电脑）",
+            "en": "Address (another computer)"
           },
           "description": {
             "zh": "让出图、排队这些工具连别的机器，比如 http://gpu-box:8188。和下面「主机名＋端口」二选一。",
             "en": "Points the submit/job tools at a ComfyUI elsewhere, e.g. http://gpu-box:8188. Use this or the host + port pair below."
           },
           "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
-          "group": "more"
+          "group": "more",
+          "help": {
+            "zh": "那台电脑上 ComfyUI 的地址，只收 http://主机:端口（例如 http://192.168.1.20:8188）；https、带路径、带问号的它都不认。那台的 ComfyUI 要不要密码就能连（它不做认证），走明文，只在自己的局域网里用。",
+            "en": "The address of ComfyUI on that computer, http://host:port only (e.g. http://192.168.1.20:8188); https, paths and query strings are refused. That ComfyUI must be reachable without a password (it does no authentication) over plain http — use it only on your own LAN."
+          }
         },
         "COMFYUI_HOST": {
           "type": "string",
@@ -108,8 +112,8 @@
             "en": "Models folder is shared with the remote"
           },
           "description": {
-            "zh": "填 1：这台机器的模型目录就是那台的（共享存储），下载模型照常下。只在连别的机器时有用。",
-            "en": "Set to 1 when this machine’s models folder is the remote’s (shared storage) so downloads still work. Only matters with a remote."
+            "zh": "两台电脑共用同一个模型目录时才开（填 1），开了才能在这里下载模型。只在连别的电脑时有用。",
+            "en": "Set to 1 only when both computers share the same models folder; only then can models be downloaded from here. Only matters with another computer."
           },
           "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables",
           "group": "more",
@@ -204,16 +208,18 @@
           "program": "comfy",
           "path_key": "COMFY_BIN",
           "title": {
-            "zh": "这台电脑上找得到 comfy 程序（comfy-cli）",
-            "en": "The comfy program (comfy-cli) can be found on this computer"
+            "zh": "这台电脑上找得到 comfy 程序（comfy-cli 1.14.0 以上）",
+            "en": "The comfy program (comfy-cli 1.14.0 or newer) can be found on this computer"
           },
           "help": {
-            "zh": "它的工具都经 comfy 程序（comfy-cli）去连 ComfyUI；不填就找 PATH 里的 comfy。ComfyUI 装在虚拟环境或别的地方时，填那个 comfy 程序的完整路径（点「选…」挑）。",
-            "en": "Its tools reach ComfyUI through the comfy program (comfy-cli); empty means comfy from PATH. If ComfyUI lives in a virtualenv or elsewhere, give the full path to that comfy program (use “Browse…”)."
+            "zh": "它的工具都经这台电脑上的 comfy 程序（comfy-cli）去连 ComfyUI——连别的电脑时也一样，只是多带那台的地址。不填就找 PATH 里的 comfy；ComfyUI 装在虚拟环境或别的地方时，在下面「comfy 程序在哪」填完整路径。PiEv 检查时跑一次 comfy --version，低于 1.14.0 要先升级（pip install -U comfy-cli）。",
+            "en": "Its tools reach ComfyUI through the comfy program (comfy-cli) on this computer — also when ComfyUI runs elsewhere; then it just passes that address. Empty means comfy from PATH; if ComfyUI lives in a virtualenv or elsewhere, give the full path under “Where comfy is”. PiEv runs comfy --version when checking; below 1.14.0, upgrade first (pip install -U comfy-cli)."
           },
           "source": [
-            "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/src/comfy_mcp/server.py#L262"
-          ]
+            "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/src/comfy_mcp/server.py#L262",
+            "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#requirements"
+          ],
+          "min_version": "1.14.0"
         },
         {
           "id": "comfyui",
@@ -222,7 +228,7 @@
           "url_key": "COMFY_LOCAL_URL",
           "default_port": 8188,
           "title": {
-            "zh": "开着本机的 ComfyUI",
+            "zh": "开着这台电脑上的 ComfyUI",
             "en": "Have ComfyUI running on this computer"
           },
           "help": {
@@ -233,7 +239,90 @@
             "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#optional-environment-variables"
           ]
         }
-      ]
+      ],
+      "where": {
+        "default": "local",
+        "source": [
+          "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#remote-comfyui"
+        ],
+        "title": {
+          "zh": "ComfyUI 在哪",
+          "en": "Where ComfyUI runs"
+        },
+        "local": {
+          "label": {
+            "zh": "这台电脑",
+            "en": "This computer"
+          },
+          "url_key": "COMFY_LOCAL_URL",
+          "placeholder": "http://127.0.0.1:8188",
+          "prereq": "comfyui",
+          "state": {
+            "zh": "要你自己开着这台电脑上的 ComfyUI（{url}）。点「检查」看连不连得上。",
+            "en": "Needs ComfyUI running on this computer ({url}). Click “Check”."
+          }
+        },
+        "remote": {
+          "label": {
+            "zh": "别的电脑",
+            "en": "Another computer"
+          },
+          "url_key": "COMFYUI_URL",
+          "placeholder": {
+            "zh": "http://那台电脑的地址:8188",
+            "en": "http://that-computer:8188"
+          },
+          "clear": [
+            "COMFY_LOCAL_URL",
+            "COMFYUI_HOST",
+            "COMFYUI_PORT"
+          ],
+          "check_path": "/system_stats",
+          "step": {
+            "id": "comfyui-remote",
+            "title": {
+              "zh": "连得上 {url}（点「检查」，PiEv 去 GET 那台的 /system_stats）",
+              "en": "{url} is reachable (click “Check”; PiEv GETs /system_stats there)"
+            },
+            "help": {
+              "zh": "那台电脑要开着 ComfyUI，并且对局域网开放（启动时带 --listen）。PiEv 只 GET 一次那台的 /system_stats，回得来就算连得上。",
+              "en": "That computer must run ComfyUI open to the LAN (started with --listen). PiEv GETs /system_stats there once; an answer means reachable."
+            }
+          },
+          "state": {
+            "zh": "要那台电脑开着 ComfyUI（{url}）。点「检查」看连不连得上。",
+            "en": "Needs ComfyUI running on that computer ({url}). Click “Check”."
+          },
+          "note": {
+            "zh": "那台的 ComfyUI 不要密码就能连、走明文，只在自己的局域网里用。",
+            "en": "That ComfyUI is reached without a password over plain http; use it only on your own LAN."
+          },
+          "tools_off": [
+            "launch_comfyui",
+            "stop_comfyui",
+            "restart_comfyui",
+            "update_comfyui",
+            "switch_comfyui_version",
+            "install_node",
+            "get_logs",
+            "download_model",
+            "search_templates",
+            "check_template",
+            "partner_generate",
+            "system_stats",
+            "free_memory",
+            "nodes",
+            "validate_workflow",
+            "preview_media"
+          ],
+          "tools_on_when": {
+            "download_model": {
+              "key": "COMFY_MCP_REMOTE_SHARED_MODELS",
+              "value": "1"
+            }
+          }
+        }
+      }
     },
     "org.blender.lab/mcp": {
       "checked": {
