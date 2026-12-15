@@ -10,6 +10,28 @@
   "description": "PiEv plugins (Agent Plugins 1.0 packages; the entries use what Claude Code and Codex marketplaces share, so either can read this file too).",
   "plugins": [
     {
+      "name": "git",
+      "title": "Git",
+      "source": {
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/lannerk/agent-catalog/main/apps/git/git-1.0.0.pievpkg",
+        "sha256": "77a95f1af2501ef460e20a33668be61c5e59ebfe0e0ea779a7ac02126770aaa4",
+        "size": 104838
+      },
+      "description": "Git 应用：一整页看提交历史、分支、改动和远程；装上后左边竖条多一个入口，卸掉就没有。Official PiEv app (app-view package git@1.0.0); PiEv installs its bundled copy, checked against this sha256.",
+      "version": "1.0.0",
+      "category": "app",
+      "tags": [
+        "recommended",
+        "app"
+      ],
+      "homepage": "https://github.com/lannerk/agent-catalog/tree/main/apps/git",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      }
+    },
+    {
       "name": "style-texture",
       "title": "PiEv 风格 · 质感",
       "source": {

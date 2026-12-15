@@ -8,6 +8,7 @@ Frey 与 PiEv 共用的目录仓：插件市场、精选 skills、MCP 服务器�
 |---|---|---|
 | `frey/marketplace.json` | Frey 的插件市场（Agent Plugins 1.0 插件；条目只用 Claude Code 与 Codex 市场共有的字段，所以两家也能读） | 人手工 |
 | `piev/marketplace.json` | PiEv 的插件市场（同一格式） | 人手工 |
+| `apps/<id>/<id>-<版本>.pievpkg` | PiEv 官方应用的包（T-0371 第 10 条：市场里的应用真装真卸）；`piev/marketplace.json` 里 `category:"app"` 那一条的 `source.archive` 指过来，带 sha256。PiEv 先装随包那份（同一个 sha256），随包没有才按这里取 | 构建脚本产出后人手工放 |
 | `skills/index.json` | 在 Frey 里试过的 skills（Agent Skills 格式），每条带 `frey skills add` / `npx skills add` 认的来源 | 人手工 |
 | `mcp/servers.json` ＋ `mcp/servers/<0-f>.json` | 官方 MCP 注册表的镜像：每个没被删除的服务器的最新版本，按 `sha256(名字)` 的首位分成 16 份，一行一个 | `sync.yml` 每天 |
 | `mcp/curated.json` | 在 Frey 里跑通、核过的服务器，带连接器配置模板（不含凭据）；**只有这里的标「已验证」**，装镜像里的其他服务器要确认「来源未经验证」 | 人手工 |
