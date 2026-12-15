@@ -1,0 +1,6896 @@
+{
+ "format": 1,
+ "updated": "2026-12-15",
+ "source": "https://www.npmjs.com/search?q=keywords:pi-package",
+ "count_seen": 2000,
+ "items": [
+  {
+   "name": "billion-context",
+   "version": "0.1.219",
+   "description": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compression quality — for all agents: pi, OpenCode, Codex, Claude Code, and more. billion-context is all",
+   "keywords": [
+    "context",
+    "compression",
+    "proxy",
+    "acp",
+    "ai",
+    "agent",
+    "claude-code",
+    "cursor",
+    "codex",
+    "aider",
+    "anthropic",
+    "openai"
+   ],
+   "monthly": 3647612,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "ranxianglei",
+   "repository": "https://github.com/ranxianglei/billion-context",
+   "homepage": "https://github.com/ranxianglei/billion-context#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-mcp-adapter",
+   "version": "7.0.1",
+   "description": "MCP (Model Context Protocol) adapter extension for Pi coding agent",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "coding-agent",
+    "extension",
+    "claude",
+    "llm"
+   ],
+   "monthly": 2370889,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "nicopreme",
+   "repository": "https://github.com/nicobailon/pi-mcp-adapter",
+   "homepage": "https://github.com/nicobailon/pi-mcp-adapter#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "modern-web-guidance",
+   "version": "1.0.5",
+   "description": "Keep your agent up to date on the latest web best practices.",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 1821318,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/GoogleChrome/modern-web-guidance-src",
+   "homepage": "https://developer.chrome.com/docs/modern-web-guidance",
+   "license": "Apache-2.0",
+   "kind": "skill",
+   "category": "research"
+  },
+  {
+   "name": "pi-sleep-agent",
+   "version": "0.8.29",
+   "description": "A reviewable sleep and dream cycle for Pi agent memory.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "agent-skill",
+    "memory",
+    "sleep",
+    "replay"
+   ],
+   "monthly": 1094528,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "aydinnyunus",
+   "repository": "https://github.com/aydinnyunus/sleep",
+   "homepage": "https://github.com/aydinnyunus/sleep#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "pi-web-access",
+   "version": "0.48.0",
+   "description": "Web search, URL fetching, GitHub repo cloning, PDF extraction, YouTube video understanding, and local video analysis for Pi coding agent. Supports OpenAI, Brave, Parallel, TinyFish, Search1API, Searchinfinity, Querit, Tavily, Firecrawl, Crawl4AI, Jina, SE",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "web-search",
+    "tinyfish",
+    "search1api",
+    "searchinfinity",
+    "querit",
+    "tabstack",
+    "degoog",
+    "perplexity"
+   ],
+   "monthly": 785990,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "nicopreme",
+   "repository": "https://github.com/nicobailon/pi-web-access",
+   "homepage": "https://github.com/nicobailon/pi-web-access#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-subagents",
+   "version": "0.90.0",
+   "description": "Pi extension for single-agent delegation and scripted multi-agent workflows",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "subagents",
+    "ai",
+    "agents",
+    "cli"
+   ],
+   "monthly": 771187,
+   "carries": [
+    "extensions",
+    "skills",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/nicobailon/pi-subagents",
+   "homepage": "https://github.com/nicobailon/pi-subagents#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "openwiki",
+   "version": "0.9.0",
+   "description": "A CLI that uses a DeepAgents documentation agent to generate and maintain an OpenWiki for a codebase.",
+   "keywords": [
+    "pi-package",
+    "ai",
+    "agents",
+    "documentation",
+    "wiki",
+    "deepagents",
+    "langchain",
+    "cli"
+   ],
+   "monthly": 345069,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/langchain-ai/openwiki",
+   "homepage": "https://github.com/langchain-ai/openwiki#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-claude-bridge",
+   "version": "0.13.3",
+   "description": "Pi extension that uses Claude Code (via Agent SDK) as a model provider.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "extension",
+    "claude-code",
+    "claude-agent-sdk"
+   ],
+   "monthly": 316341,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "elidickinson",
+   "repository": "https://github.com/elidickinson/pi-claude-bridge",
+   "homepage": "https://github.com/elidickinson/pi-claude-bridge#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "context-mode",
+   "version": "2.2.20",
+   "description": "Context window saver for 11 coding agents. Local and free: sandboxed code execution, FTS5 search, session continuity.",
+   "keywords": [
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "qwen-code",
+    "copilot-cli",
+    "vscode",
+    "opencode",
+    "pi",
+    "kiro",
+    "zcode",
+    "omp",
+    "mcp"
+   ],
+   "monthly": 310378,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/mksglu/context-mode",
+   "homepage": "https://github.com/mksglu/context-mode#readme",
+   "license": "Elastic-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@dietrichgebert/ponytail",
+   "version": "5.4.0",
+   "description": "Lazy senior dev mode for AI agents. The best code is the code you never wrote.",
+   "keywords": [
+    "opencode-plugin",
+    "opencode",
+    "ponytail",
+    "pi-package",
+    "pi",
+    "skills",
+    "qoder"
+   ],
+   "monthly": 281572,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/DietrichGebert/ponytail",
+   "homepage": "https://github.com/DietrichGebert/ponytail",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-deltabox",
+   "version": "0.1.7",
+   "description": "Pi extension: agent-native sandbox sessions with diff/commit/abort, powered by deltabox-lite",
+   "keywords": [
+    "pi",
+    "pi-package",
+    "sandbox",
+    "deltabox"
+   ],
+   "monthly": 221771,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "xeonliu",
+   "repository": "",
+   "homepage": "",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@juicesharp/rpiv-ask-user-question",
+   "version": "2.16.0",
+   "description": "Pi extension. A structured questionnaire the model can put to you when it would otherwise guess, with typed options instead of free-form replies.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "rpiv"
+   ],
+   "monthly": 221474,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "juicesharp",
+   "repository": "https://github.com/juicesharp/rpiv-mono",
+   "homepage": "https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-ask-user-question#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "cc-safety-net",
+   "version": "2.9.6",
+   "description": "A coding agent CLI hook - block destructive commands and secret file access",
+   "keywords": [
+    "amp",
+    "claude-code",
+    "cursor",
+    "deepseek-harness",
+    "devin",
+    "devin-cli",
+    "droid",
+    "factory-droid",
+    "grok",
+    "grok-build",
+    "opencode",
+    "pi-package"
+   ],
+   "monthly": 215303,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/kenryu42/cc-safety-net",
+   "homepage": "https://ccsafetynet.com",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-mcp-extension",
+   "version": "1.16.16",
+   "description": "Full-featured, lightweight MCP extension for the Pi coding agent: stdio, SSE & Streamable HTTP transports, OAuth 2.1 (PKCE + DCR), lazy/eager lifecycles — minimal dependencies, zero bloat.",
+   "keywords": [
+    "pi-package",
+    "mcp",
+    "model-context-protocol",
+    "pi",
+    "pi-extension",
+    "ai-agent",
+    "tool-bridge"
+   ],
+   "monthly": 209851,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/irahardianto/pi-mcp-extension",
+   "homepage": "https://github.com/irahardianto/pi-mcp-extension",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "glimpseui",
+   "version": "0.8.1",
+   "description": "Native micro-UI for scripts and agents — cross-platform WebView windows with bidirectional JSON communication",
+   "keywords": [
+    "macos",
+    "linux",
+    "windows",
+    "webview",
+    "native",
+    "ui",
+    "webkit",
+    "wkwebview",
+    "webview2",
+    "gtk",
+    "swift",
+    "gui"
+   ],
+   "monthly": 186265,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "haza",
+   "repository": "https://github.com/hazat/glimpse",
+   "homepage": "https://github.com/hazat/glimpse#readme",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "design"
+  },
+  {
+   "name": "@tintinweb/pi-subagents",
+   "version": "0.27.0",
+   "description": "Claude Code-like subagents and workflow orchestration for the pi coding agent — parallel execution, live widget, fleet view, custom agent types, mid-run steering, dynamic workflows, Claude Code compatibility, look and feel.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "subagent",
+    "agent",
+    "autonomous"
+   ],
+   "monthly": 166142,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "tintinweb",
+   "repository": "https://github.com/tintinweb/pi-subagents",
+   "homepage": "https://github.com/tintinweb/pi-subagents#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@onkernel/browser-loop",
+   "version": "0.12.1",
+   "description": "Browser tools for your agent: framework-neutral tool catalog, per-model compilation, Kernel-browser execution, and a pi binding + extension",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "computer-use",
+    "kernel"
+   ],
+   "monthly": 163669,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/kernel/browser-loop",
+   "homepage": "https://github.com/kernel/browser-loop/tree/main/packages/browser-loop#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "pi-rtk-optimizer",
+   "version": "0.9.0",
+   "description": "Pi extension that optimizes RTK command rewriting and tool output compaction for the coding agent.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "pi-coding-agent",
+    "coding-agent",
+    "rtk",
+    "token-optimization",
+    "tool-compaction",
+    "output-compaction",
+    "command-rewrite",
+    "optimization"
+   ],
+   "monthly": 131900,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "masurii",
+   "repository": "https://github.com/MasuRii/pi-rtk-optimizer",
+   "homepage": "https://github.com/MasuRii/pi-rtk-optimizer#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-intercom",
+   "version": "0.19.0",
+   "description": "<p>   <img src=\"banner.png\" alt=\"pi-intercom\" width=\"1100\"> </p>",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 123260,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "nicopreme",
+   "repository": "",
+   "homepage": "",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-advisor-flow",
+   "version": "0.18.3",
+   "description": "Advanced Executor/Advisor flow for Pi, fully configurable and extendable.",
+   "keywords": [
+    "advisor",
+    "herdr",
+    "jev",
+    "pi-advisor",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package"
+   ],
+   "monthly": 116477,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/philipbrembeck/pi-advisor",
+   "homepage": "https://github.com/philipbrembeck/pi-advisor",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-lens",
+   "version": "4.6.2",
+   "description": "Real-time code feedback for pi — LSP, linters, formatters, type-checking, structural analysis & booboo",
+   "keywords": [
+    "pi",
+    "pi-extension",
+    "pi-package",
+    "linter",
+    "biome",
+    "ast-grep",
+    "ruff",
+    "typescript",
+    "code-quality",
+    "feedback",
+    "type-coverage",
+    "jscpd"
+   ],
+   "monthly": 114220,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/apmantza/pi-lens",
+   "homepage": "https://github.com/apmantza/pi-lens#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@getpipher/vision",
+   "version": "0.5.3",
+   "description": "Capability-aware vision + paste extension for the pi coding agent. Delegates image analysis to a vision model only when the active primary model is text-only; passes images through natively for multimodal models (zero delegation).",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "vision",
+    "multimodal",
+    "image-analysis",
+    "capability-aware"
+   ],
+   "monthly": 105291,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "rz1989",
+   "repository": "https://github.com/getpipher/vision",
+   "homepage": "https://github.com/getpipher/vision",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "design"
+  },
+  {
+   "name": "@juicesharp/rpiv-todo",
+   "version": "2.16.0",
+   "description": "Pi extension. A todo list for the model, rendered as a live overlay that survives /reload and conversation compaction.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "rpiv",
+    "todo"
+   ],
+   "monthly": 104929,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "juicesharp",
+   "repository": "https://github.com/juicesharp/rpiv-mono",
+   "homepage": "https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-todo#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@langchain/langsmith-pi-extension",
+   "version": "0.2.1",
+   "description": "LangSmith extension for Pi Coding Agent",
+   "keywords": [
+    "coding-agent",
+    "langsmith",
+    "pi",
+    "pi-package"
+   ],
+   "monthly": 102671,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/langchain-ai/langsmith-pi-extension",
+   "homepage": "https://github.com/langchain-ai/langsmith-pi-extension#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@datadog/pi-plugin",
+   "version": "0.7.23",
+   "description": "Use Datadog directly in the Pi coding agent through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation.",
+   "keywords": [
+    "datadog",
+    "infrastructure",
+    "mcp",
+    "observability",
+    "productivity",
+    "pi",
+    "pi-package"
+   ],
+   "monthly": 102485,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/datadog-labs/pi-plugin",
+   "homepage": "https://github.com/datadog-labs/pi-plugin#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@opengsd/gsd-core",
+   "version": "1.25.0",
+   "description": "GSD Core is a meta-prompting, context engineering, and spec-driven development system for AI coding agents.",
+   "keywords": [
+    "claude",
+    "claude-code",
+    "ai",
+    "meta-prompting",
+    "context-engineering",
+    "spec-driven-development",
+    "codex",
+    "codex-cli",
+    "pi-package"
+   ],
+   "monthly": 100671,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/open-gsd/gsd-core",
+   "homepage": "https://github.com/open-gsd/gsd-core",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@plannotator/pi-extension",
+   "version": "0.29.33",
+   "description": "Plannotator Pi extension - interactive plan review with annotations, annotate agent messages, and review code/PRs",
+   "keywords": [
+    "pi-package",
+    "plannotator",
+    "plan-review",
+    "ai-agent",
+    "coding-agent"
+   ],
+   "monthly": 98134,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/backnotprop/plannotator",
+   "homepage": "https://github.com/backnotprop/plannotator",
+   "license": "MIT OR Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "confluence-cli",
+   "version": "2.31.6",
+   "description": "A command-line interface for Atlassian Confluence with page creation and editing capabilities",
+   "keywords": [
+    "pi-package",
+    "confluence",
+    "atlassian",
+    "cli",
+    "wiki",
+    "documentation"
+   ],
+   "monthly": 96130,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/pchuri/confluence-cli",
+   "homepage": "https://github.com/pchuri/confluence-cli#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-memory",
+   "version": "0.4.2",
+   "description": "Pi coding agent extension for memory with qmd-powered semantic search across daily logs, long-term memory, and scratchpad",
+   "keywords": [
+    "pi",
+    "pi-coding-agent",
+    "pi-package",
+    "memory",
+    "search",
+    "qmd",
+    "scratchpad",
+    "daily-log"
+   ],
+   "monthly": 85523,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "jayzeng",
+   "repository": "https://github.com/jayzeng/pi-memory",
+   "homepage": "https://github.com/jayzeng/pi-memory#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-core",
+   "version": "0.0.0-alpha.262",
+   "description": "Po runtime systems and reusable core services.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi",
+    "pi-coding-agent",
+    "pi-package",
+    "po"
+   ],
+   "monthly": 83952,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@gotgenes/pi-permission-system",
+   "version": "52.1.0",
+   "description": "Permission enforcement extension for the Pi coding agent.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "pi-coding-agent",
+    "coding-agent",
+    "permissions",
+    "policy",
+    "access-control",
+    "authorization",
+    "security"
+   ],
+   "monthly": 80588,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/gotgenes/pi-packages",
+   "homepage": "https://github.com/gotgenes/pi-packages/tree/main/packages/pi-permission-system#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-logsink",
+   "version": "0.0.1-alpha.244",
+   "description": "Log sink MCP server with HTTP ingestion and AI analysis",
+   "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pi-package",
+    "telemetry",
+    "typescript"
+   ],
+   "monthly": 80082,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-web-security",
+   "version": "0.0.0-alpha.262",
+   "description": "Shared security primitives for the Po web cockpit: sealed channels and signed bundle manifests for independently trusted verifiers.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "cryptography",
+    "developer-tools",
+    "pi-package",
+    "po",
+    "security",
+    "typescript",
+    "web"
+   ],
+   "monthly": 77823,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-background-tasks",
+   "version": "2.6.10",
+   "description": "Pi extension for durable background shell tasks, read-only delegated agents, local attested Pi runs, and fixed-purpose Fusion workflows through child Pi processes.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "background-tasks",
+    "coding-agent",
+    "shell",
+    "tasks",
+    "delegate",
+    "attestation",
+    "fusion",
+    "reason",
+    "investigate"
+   ],
+   "monthly": 77175,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "ismailsaleekh",
+   "repository": "https://github.com/ismailsaleekh/pi-background-tasks",
+   "homepage": "https://github.com/ismailsaleekh/pi-background-tasks#readme",
+   "license": "ISC",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-simplify",
+   "version": "0.2.3",
+   "description": "A Pi extension that reviews recently changed code for clarity, consistency, and maintainability.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "code-review",
+    "simplify",
+    "refactor",
+    "ai",
+    "llm",
+    "ai-agent",
+    "coding-assistant",
+    "developer-tools"
+   ],
+   "monthly": 76291,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/MattDevy/pi-extensions",
+   "homepage": "https://github.com/MattDevy/pi-extensions/tree/main/packages/pi-simplify#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-web-components",
+   "version": "0.0.0-alpha.262",
+   "description": "Shared web components and theme tokens for the Po cockpit and its web plugins: shadcn-style primitives on Radix, tuned to the Po palette, with runtime theme configs.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "components",
+    "design-system",
+    "developer-tools",
+    "pi-package",
+    "po",
+    "react",
+    "shadcn",
+    "tailwind",
+    "theme",
+    "web"
+   ],
+   "monthly": 69670,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "design"
+  },
+  {
+   "name": "@juicesharp/rpiv-i18n",
+   "version": "2.16.0",
+   "description": "Pi extension. The localization foundation for rpiv-* skills: locale detection, the /languages command, the --locale flag, and a cross-package locale registry.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "rpiv",
+    "i18n",
+    "localization"
+   ],
+   "monthly": 65968,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "juicesharp",
+   "repository": "https://github.com/juicesharp/rpiv-mono",
+   "homepage": "https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-i18n#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-context-view",
+   "version": "0.10.0",
+   "description": "Pi extension to visualize context usage and inspect the hidden parts: base prompt, tools defs, and extension injections",
+   "keywords": [
+    "pi",
+    "pi-extension",
+    "pi-package",
+    "coding-agent",
+    "context",
+    "tokens",
+    "tui"
+   ],
+   "monthly": 65954,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "dimk90",
+   "repository": "https://github.com/dimk90/pi-context-view",
+   "homepage": "https://github.com/dimk90/pi-context-view#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@quintinshaw/pi-dynamic-workflows",
+   "version": "3.17.0",
+   "description": "Claude-Code-style dynamic workflows for Pi — fan a task out across 100s of subagents with real model routing, token/cost accounting, resume, git-worktree isolation, an interactive /workflows TUI, and a real /deep-research.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "workflow",
+    "workflows",
+    "dynamic-workflows",
+    "orchestration",
+    "subagents",
+    "multi-agent",
+    "agents",
+    "ai-agents",
+    "parallel"
+   ],
+   "monthly": 63475,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/QuintinShaw/pi-dynamic-workflows",
+   "homepage": "https://github.com/QuintinShaw/pi-dynamic-workflows#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-agent-browser-native",
+   "version": "0.9.83",
+   "description": "Fast, thin Pi extension exposing native agent-browser with persistent shared auth and Exa/Brave web search",
+   "keywords": [
+    "agent-browser",
+    "browser-automation",
+    "extension",
+    "npm-package",
+    "pi",
+    "pi-extension",
+    "pi-package",
+    "typescript"
+   ],
+   "monthly": 60658,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/fitchmultz/pi-agent-browser-native",
+   "homepage": "https://github.com/fitchmultz/pi-agent-browser-native#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "pi-optchat",
+   "version": "0.12.13",
+   "description": "OptChat memory for Pi: persistent profiles, zoomable history, background agents, and conversation imports.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "optchat",
+    "uniichat",
+    "memory",
+    "subagents"
+   ],
+   "monthly": 55282,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/jonaslsaa/pi-optchat",
+   "homepage": "https://github.com/jonaslsaa/pi-optchat#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@agimon-ai/po-config",
+   "version": "0.0.0-alpha.262",
+   "description": "Typed configuration loading, validation, and host services for composing Po sessions.",
+   "keywords": [
+    "agent-configuration",
+    "ai",
+    "coding-agent",
+    "configuration",
+    "dependency-injection",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-package",
+    "po",
+    "typescript",
+    "yaml"
+   ],
+   "monthly": 55205,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@braintrust/pi-extension",
+   "version": "2.4.1",
+   "description": "Braintrust extension for pi. Includes automatic tracing for pi sessions, turns, LLM calls, and tool executions to Braintrust.",
+   "keywords": [
+    "braintrust",
+    "llm",
+    "observability",
+    "pi",
+    "pi-package",
+    "tracing"
+   ],
+   "monthly": 55125,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/braintrustdata/braintrust-coding-agent-plugins",
+   "homepage": "https://github.com/braintrustdata/braintrust-pi-extension#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-goal-x",
+   "version": "0.36.4",
+   "description": "Adds /goal to pi: conversational goal planning, flexible or ordered goals, persistent progress, and an independent completion auditor.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "goal",
+    "sisyphus",
+    "autoresearch",
+    "agent-loop",
+    "long-running"
+   ],
+   "monthly": 53928,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/tmonk/pi-goal-x",
+   "homepage": "https://github.com/tmonk/pi-goal-x#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-farm",
+   "version": "0.86.13",
+   "description": "tmux session manager for pi agents — YAML config, reboot autostart, cron, todo panel, and sessions on other machines over ssh",
+   "keywords": [
+    "pi",
+    "pi-coding-agent",
+    "tmux",
+    "tmux-session-manager",
+    "remote-pi",
+    "cli",
+    "autostart",
+    "systemd",
+    "launchd",
+    "pi-package"
+   ],
+   "monthly": 52994,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "doouxiaoyu",
+   "repository": "https://github.com/HardyDou/pi-plus",
+   "homepage": "https://github.com/HardyDou/pi-plus#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@narumitw/pi-plan-mode",
+   "version": "0.66.2",
+   "description": "Pi extension that adds a Codex-like read-only /plan collaboration mode.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "plan-mode",
+    "planning"
+   ],
+   "monthly": 51046,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/narumiruna/pi-extensions",
+   "homepage": "https://github.com/narumiruna/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "gentle-pi",
+   "version": "5.3.0",
+   "description": "Turn Pi into el Gentleman: an ODD development harness with focused subagents, configured TDD evidence, native review, and skill discovery.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "gentle-pi",
+    "gentle-ai",
+    "odd",
+    "subagents",
+    "tdd",
+    "code-review",
+    "ai-coding-agent",
+    "agent-harness"
+   ],
+   "monthly": 48431,
+   "carries": [
+    "extensions",
+    "skills",
+    "themes",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/Gentleman-Programming/gentle-shell",
+   "homepage": "https://github.com/Gentleman-Programming/gentle-shell#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-hermes-memory",
+   "version": "0.13.0",
+   "description": "🧠 Persistent memory + 🔍 session search + 🛡️ secret scanning for Pi. Token-aware policy-only memory by default, SQLite FTS5 search, auto-consolidation, procedural skills. 732 tests. Ported from Hermes agent.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "memory",
+    "persistent-memory",
+    "session-search",
+    "sqlite",
+    "fts5",
+    "skills",
+    "learning-loop",
+    "agent",
+    "hermes",
+    "secret-scanning"
+   ],
+   "monthly": 45277,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/chandra447/pi-hermes-memory",
+   "homepage": "https://github.com/chandra447/pi-hermes-memory#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@howaboua/pi-cache-hit-predictor",
+   "version": "0.0.1",
+   "description": "Predicts reusable prompt-cache prefixes when Pi switches model or reasoning lanes.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "prompt-cache",
+    "cache-prediction",
+    "model-switching"
+   ],
+   "monthly": 43667,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "howaboua",
+   "repository": "https://github.com/IgorWarzocha/howaboua-pi-stuff",
+   "homepage": "https://github.com/IgorWarzocha/howaboua-pi-stuff/tree/main/packages/pi-cache-hit-predictor#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@piewf/pi-ext-roles",
+   "version": "0.2.1",
+   "description": "Independent Pi role resolution options, contributions and native startup launcher",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 43616,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/vekexasia/pi-ext-roles",
+   "homepage": "https://github.com/vekexasia/pi-ext-roles#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-schedule-prompt",
+   "version": "0.5.1",
+   "description": "Pi's Heartbeat - A pi extension for scheduling recurring and one-shot main agent or background prompts with cron-like functionality",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "scheduler",
+    "prompt",
+    "automation",
+    "cron",
+    "heartbeat",
+    "defer",
+    "remind"
+   ],
+   "monthly": 43367,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "tintinweb",
+   "repository": "https://github.com/tintinweb/pi-schedule-prompt",
+   "homepage": "https://github.com/tintinweb/pi-schedule-prompt#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "pi-btw",
+   "version": "0.10.1",
+   "description": "A pi extension for parallel side conversations with /btw",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "agent",
+    "tui"
+   ],
+   "monthly": 43108,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/dbachelder/pi-btw",
+   "homepage": "https://github.com/dbachelder/pi-btw#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-extensible-workflows",
+   "version": "6.4.0",
+   "description": "Deterministic multi-agent workflow orchestration and codemode scripts for Pi",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "workflow",
+    "multi-agent",
+    "orchestration",
+    "automation",
+    "codemode"
+   ],
+   "monthly": 42887,
+   "carries": [
+    "extensions",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/vekexasia/pi-extensible-workflows",
+   "homepage": "https://vekexasia.github.io/pi-extensible-workflows/",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "betterwright",
+   "version": "2.9.1",
+   "description": "A persistent, policy-guarded Playwright browser for AI agents with network controls, trusted credential filling, proof screenshots, and CAPTCHA helpers.",
+   "keywords": [
+    "playwright",
+    "browser",
+    "automation",
+    "agent",
+    "llm",
+    "ai",
+    "captcha",
+    "browser-use",
+    "web-agent",
+    "pi-package"
+   ],
+   "monthly": 42005,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/BetterWright/betterwright",
+   "homepage": "https://github.com/BetterWright/betterwright#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "@howaboua/pi-better-skills-tool",
+   "version": "0.0.18",
+   "description": "Progressive skill discovery for Pi, Code Mode and Notebook Mode.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "skills",
+    "code-mode"
+   ],
+   "monthly": 41783,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/IgorWarzocha/howaboua-agent-stuff",
+   "homepage": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/packages/pi-better-skills-tool#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@howaboua/pi-unicode-charts",
+   "version": "0.1.6",
+   "description": "Terminal-native Unicode charts for Pi Markdown",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "pi",
+    "unicode",
+    "charts",
+    "terminal",
+    "markdown",
+    "sparkline",
+    "heatmap",
+    "data-visualization"
+   ],
+   "monthly": 40585,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "howaboua",
+   "repository": "https://github.com/IgorWarzocha/howaboua-pi-stuff",
+   "homepage": "https://github.com/IgorWarzocha/howaboua-pi-stuff/tree/main/packages/pi-unicode-charts#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@cratis/pi",
+   "version": "8.42.2",
+   "description": "Configuration-aware Cratis AI integration for Pi",
+   "keywords": [
+    "cratis",
+    "pi-package",
+    "ai",
+    "skills"
+   ],
+   "monthly": 40559,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/Cratis/AI",
+   "homepage": "https://www.cratis.io/ai/",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-web-search",
+   "version": "1.7.0",
+   "description": "Provider-native web search for pi: Gemini + URL Context, xAI Grok, OpenAI Responses (Azure/Codex/Copilot), Anthropic, DeepSeek, and OpenCode Zen/Go",
+   "keywords": [
+    "pi",
+    "pi-extension",
+    "pi-package",
+    "web-search",
+    "gemini",
+    "google",
+    "xai",
+    "grok",
+    "openai",
+    "anthropic",
+    "deepseek",
+    "opencode"
+   ],
+   "monthly": 40225,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "ttttmr",
+   "repository": "https://github.com/ttttmr/pi-web-search",
+   "homepage": "https://github.com/ttttmr/pi-web-search#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "@narumitw/pi-goal",
+   "version": "0.58.1",
+   "description": "Pi extension for autonomous single-objective /goal completion.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "goal",
+    "automation"
+   ],
+   "monthly": 39965,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/narumiruna/pi-extensions",
+   "homepage": "https://github.com/narumiruna/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "pi-straw-boss",
+   "version": "0.179.0",
+   "description": "Straw Boss coordination for pi in Herdr: sessions join a tab's net by choice, the first joiner is its main agent, a workspace tower opens on demand with a live monitoring dashboard, and boss_broadcast reaches the rest",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "herdr",
+    "intercom",
+    "orchestration"
+   ],
+   "monthly": 39824,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/wayne930242/pi-straw-boss",
+   "homepage": "https://github.com/wayne930242/pi-straw-boss#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-otel",
+   "version": "0.3.0",
+   "description": "OpenTelemetry traces for pi-coding-agent — per-prompt span tree (interaction → llm_request, tool.<name>) exported via OTLP. Aspire-dashboard ready.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "opentelemetry",
+    "otel",
+    "observability",
+    "tracing",
+    "gen_ai"
+   ],
+   "monthly": 37044,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "nikiforovall",
+   "repository": "https://github.com/nikiforovall/pi-otel",
+   "homepage": "https://github.com/nikiforovall/pi-otel#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "latchkey",
+   "version": "3.33.2",
+   "description": "A CLI tool that injects API credentials into curl requests to third-party services",
+   "keywords": [
+    "cli",
+    "curl",
+    "api",
+    "credentials",
+    "authentication",
+    "agents",
+    "imbue",
+    "pi-package"
+   ],
+   "monthly": 36878,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/imbue-ai/latchkey",
+   "homepage": "https://github.com/imbue-ai/latchkey#readme",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "dev"
+  },
+  {
+   "name": "@gotgenes/pi-anthropic-auth",
+   "version": "3.9.0",
+   "description": "Pi extension package for Anthropic OAuth compatibility",
+   "keywords": [
+    "pi",
+    "pi-package",
+    "anthropic",
+    "oauth"
+   ],
+   "monthly": 35973,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/gotgenes/pi-anthropic-auth",
+   "homepage": "https://github.com/gotgenes/pi-anthropic-auth#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@agimon-ai/po-hashline",
+   "version": "0.0.0-alpha.262",
+   "description": "Shared snapshot-bound file tags and line anchors for Po tools.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "hashline",
+    "pi-package",
+    "po",
+    "protocol",
+    "typescript"
+   ],
+   "monthly": 35587,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-ui",
+   "version": "0.0.0-alpha.262",
+   "description": "Leader-key contracts, themes, and the /tools inventory command for Po.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "leader-key",
+    "pi-extension",
+    "pi-package",
+    "pi-tui",
+    "po",
+    "terminal-ui",
+    "tui"
+   ],
+   "monthly": 35295,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-voluntary-compaction",
+   "version": "1.0.17",
+   "description": "Voluntary agent-driven context compaction suite for Pi harness",
+   "keywords": [
+    "pi-agent",
+    "pi-package",
+    "context-management",
+    "context-compact",
+    "checkpoint"
+   ],
+   "monthly": 34672,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "nik3r",
+   "repository": "https://github.com/niker/pi-voluntary-compaction",
+   "homepage": "https://github.com/niker/pi-voluntary-compaction#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@czottmann/pi-automode",
+   "version": "1.18.0",
+   "description": "Claude Code-style auto mode guardrail for pi.",
+   "keywords": [
+    "pi",
+    "pi-extension",
+    "pi-package",
+    "auto-mode",
+    "llm",
+    "coding-agent"
+   ],
+   "monthly": 34179,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/czottmann/pi-automode",
+   "homepage": "https://github.com/czottmann/pi-automode#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-token-speed",
+   "version": "0.14.0",
+   "description": "Pi extension to measure tokens per second via sliding window.",
+   "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension"
+   ],
+   "monthly": 33501,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "gsanhueza",
+   "repository": "https://github.com/gsanhueza/pi-token-speed",
+   "homepage": "https://github.com/gsanhueza/pi-token-speed#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@gotgenes/pi-subagents",
+   "version": "27.0.0",
+   "description": "A focused, in-process sub-agent core for pi — autonomous agents plus a typed API and lifecycle events other extensions build on. Friendly fork of @tintinweb/pi-subagents.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "subagent",
+    "agent",
+    "autonomous"
+   ],
+   "monthly": 33130,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/gotgenes/pi-packages",
+   "homepage": "https://github.com/gotgenes/pi-packages/tree/main/packages/pi-subagents#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@heyhuynhgiabuu/pi-pretty",
+   "version": "0.10.3",
+   "description": "Pretty terminal output for pi — syntax-highlighted file reads, colored bash output, tree-view directory listings, and more.",
+   "keywords": [
+    "pi",
+    "pi-extension",
+    "pi-package",
+    "pretty-print",
+    "shiki",
+    "syntax-highlighting",
+    "terminal"
+   ],
+   "monthly": 31449,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "killerkidbo",
+   "repository": "https://github.com/heyhuynhgiabuu/pi-pretty",
+   "homepage": "https://github.com/heyhuynhgiabuu/pi-pretty#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-harness-runtime",
+   "version": "1.1.562",
+   "description": "[BETA] Codex-style /usage status + autonomous coding harness for pi. Not production ready — expect breaking changes.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "usage",
+    "tokens",
+    "cost",
+    "codex"
+   ],
+   "monthly": 30783,
+   "carries": [
+    "extensions",
+    "skills",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/ManotLuijiu/pi-harness-runtime",
+   "homepage": "https://github.com/ManotLuijiu/pi-harness-runtime#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@remnic/plugin-pi",
+   "version": "9.69.56",
+   "description": "Remnic memory extension for Pi Coding Agent",
+   "keywords": [
+    "remnic",
+    "pi-package",
+    "pi",
+    "memory",
+    "ai-agent",
+    "coding-agent"
+   ],
+   "monthly": 29614,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/joshuaswarren/remnic",
+   "homepage": "https://github.com/joshuaswarren/remnic#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@mutmutco/pi-plugin",
+   "version": "4.7.160",
+   "description": "MMI workflow skills and org gates delivery.",
+   "keywords": [
+    "mmi",
+    "mutmutco",
+    "pi-package",
+    "jervcode"
+   ],
+   "monthly": 29243,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "",
+   "homepage": "https://github.com/mutmutco/MMI-Hub",
+   "license": "",
+   "kind": "skill",
+   "category": "productivity"
+  },
+  {
+   "name": "pi-open-tui",
+   "version": "0.4.10",
+   "description": "A polished TUI for Pi coding agent: branded header, responsive footer, framed editor, thinking preview, and compact tool views.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "pi-extension",
+    "tui",
+    "starship",
+    "theme"
+   ],
+   "monthly": 29230,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "oldsuns",
+   "repository": "https://github.com/OldSuns/pi-open-tui",
+   "homepage": "https://github.com/OldSuns/pi-open-tui#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@d3ara1n/pi-context-include",
+   "version": "3.0.0",
+   "description": "@path syntax for AGENTS.md — include files by reference with recursive resolution",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension"
+   ],
+   "monthly": 29159,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/d3ara1n/pi-extensions",
+   "homepage": "https://github.com/d3ara1n/pi-extensions/tree/main/packages/pi-context-include#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@agntn/web",
+   "version": "0.9.2",
+   "description": "Unified web search and read provider for agents and CLI.",
+   "keywords": [
+    "agents",
+    "cli",
+    "pi-extension",
+    "pi-package",
+    "provider",
+    "search",
+    "typescript",
+    "unified",
+    "web-search"
+   ],
+   "monthly": 29114,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/agntn/web",
+   "homepage": "https://web.agntn.dev",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@oqtopus-team/pi-qcaleval",
+   "version": "1.11.0",
+   "description": "pi extension that sends calibration plots to a calibration-evaluation VLM such as NVIDIA Ising-Calibration and returns a structured diagnosis",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "calibration",
+    "qdash"
+   ],
+   "monthly": 29039,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/oqtopus-team/qdash",
+   "homepage": "https://github.com/oqtopus-team/qdash/tree/develop/packages/pi-qcaleval#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@agimon-ai/po-autostop",
+   "version": "0.0.0-alpha.262",
+   "description": "Shuts a Po session down once the agent settles and stays idle.",
+   "keywords": [
+    "ai",
+    "auto-stop",
+    "coding-agent",
+    "developer-tools",
+    "idle-timeout",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "session-shutdown"
+   ],
+   "monthly": 29017,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@oqtopus-team/pi-qdash",
+   "version": "1.11.0",
+   "description": "Pi extension for querying QDash via @oqtopus-team/qdash-sdk",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "qdash"
+   ],
+   "monthly": 28893,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/oqtopus-team/qdash",
+   "homepage": "https://github.com/oqtopus-team/qdash/tree/develop/packages/pi-qdash#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-web-dashboard",
+   "version": "0.0.0-alpha.262",
+   "description": "Shared browser state, actions and optional views for Po dashboard templates.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi-package",
+    "po",
+    "web"
+   ],
+   "monthly": 28868,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-domain",
+   "version": "0.0.0-alpha.262",
+   "description": "Domain selection, resource staging, and MCP scoping for Po sessions.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "domains",
+    "mcp",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "plugins",
+    "po",
+    "session-reload",
+    "skills"
+   ],
+   "monthly": 28476,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-profile",
+   "version": "0.0.0-alpha.262",
+   "description": "Persona and environment profile switching for Po sessions.",
+   "keywords": [
+    "agent-persona",
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "profile-switching",
+    "system-prompt"
+   ],
+   "monthly": 28378,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-build",
+   "version": "0.0.0-alpha.262",
+   "description": "Folder-convention scanner and build presets for Po extensions.",
+   "keywords": [
+    "ai",
+    "build",
+    "coding-agent",
+    "developer-tools",
+    "file-based-routing",
+    "pi-package",
+    "po",
+    "tsdown",
+    "typescript"
+   ],
+   "monthly": 28357,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-cache",
+   "version": "0.0.0-alpha.262",
+   "description": "Provider prompt cache policy and deterministic routing for Po",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "prompt-cache",
+    "typescript"
+   ],
+   "monthly": 28262,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-sandbox",
+   "version": "0.0.0-alpha.262",
+   "description": "Per-workspace sandboxes for Po: the system, unkernel and container providers, the shared image, the container lifecycle, and a host credential broker",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "container-sandbox",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "typescript"
+   ],
+   "monthly": 28246,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-notification",
+   "version": "0.0.0-alpha.262",
+   "description": "Desktop notifications and an animated shell-tab title for Po sessions.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "desktop-notifications",
+    "developer-tools",
+    "notifications",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "shell-title",
+    "terminal-title"
+   ],
+   "monthly": 28057,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@xynogen/pix-runtime",
+   "version": "0.26.1",
+   "description": "Pix shared runtime — versioned pix.json config, atomic persistence, typed change events",
+   "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "config",
+    "runtime"
+   ],
+   "monthly": 27966,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/xynogen/pix-mono",
+   "homepage": "https://github.com/xynogen/pix-mono/tree/main/packages/pix-runtime#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-coding-agent-test",
+   "version": "0.1.10",
+   "description": "Deterministic end-to-end testing for Pi Coding Agent extensions, tools, sessions, and TUI output.",
+   "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "testing",
+    "end-to-end",
+    "integration-testing",
+    "test-runner",
+    "terminal",
+    "tui"
+   ],
+   "monthly": 27805,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/alexshpunt/pi-coding-agent-test",
+   "homepage": "https://github.com/alexshpunt/pi-coding-agent-test#readme",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-author",
+   "version": "0.0.0-alpha.262",
+   "description": "Visual steering workspace for focused document review and bounded authoring",
+   "keywords": [
+    "ai",
+    "authoring",
+    "coding-agent",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "typescript"
+   ],
+   "monthly": 27628,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po",
+   "version": "0.0.0-alpha.263",
+   "description": "Opinionated, composable agent harness for scoped tools, skills, MCP servers, and developer workflows.",
+   "keywords": [
+    "agent-harness",
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi",
+    "pi-coding-agent",
+    "pi-package",
+    "po"
+   ],
+   "monthly": 27616,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-fabric",
+   "version": "0.150.1",
+   "description": "A programmable tool and agent runtime for Pi",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "codemode",
+    "mcp",
+    "agents",
+    "actors",
+    "steering",
+    "mesh",
+    "swarm",
+    "workflows",
+    "rlm",
+    "orchestration"
+   ],
+   "monthly": 27460,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/fabric-runtime/pi-fabric",
+   "homepage": "https://github.com/fabric-runtime/pi-fabric#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@opencode/console",
+   "version": "0.1.18",
+   "description": "Connect Claude Code, Pi, Codex, DeepSeek Harness and Hermes Agent to an OpenCode Console workspace and enforce its policies",
+   "keywords": [
+    "opencode",
+    "claude-code",
+    "codex",
+    "pi-package",
+    "deepseek-harness",
+    "hermes-agent",
+    "coding-agent",
+    "policy"
+   ],
+   "monthly": 27191,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/anomalyco/opencode-console-cli",
+   "homepage": "https://opencode.ai/console/integrations/claude-code",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-mcp",
+   "version": "0.0.0-alpha.262",
+   "description": "Domain-aware MCP server selection and access boundaries for Pi sessions composed with Po.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "mcp",
+    "model-context-protocol",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "server-selection"
+   ],
+   "monthly": 26231,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-skill",
+   "version": "0.0.0-alpha.262",
+   "description": "Session skill catalogue, deferred skill discovery, and the skill browser for Po.",
+   "keywords": [
+    "agent-skills",
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "skill-catalog",
+    "skill-discovery"
+   ],
+   "monthly": 26216,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-template-advanced",
+   "version": "0.0.0-alpha.262",
+   "description": "Advanced multi-panel template for the Po web client.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi-package",
+    "po",
+    "template",
+    "web"
+   ],
+   "monthly": 26160,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-provider-litellm",
+   "version": "5.0.0",
+   "description": "LiteLLM proxy provider extension for Pi",
+   "keywords": [
+    "pi-mono",
+    "pi-package",
+    "litellm",
+    "llm",
+    "extension",
+    "provider",
+    "proxy"
+   ],
+   "monthly": 25716,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/balcsida/pi-provider-litellm",
+   "homepage": "https://github.com/balcsida/pi-provider-litellm",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@agimon-ai/po-runner",
+   "version": "0.0.0-alpha.261",
+   "description": "Supervised shell execution, background process control, and run logs for Pi coding agents.",
+   "keywords": [
+    "ai",
+    "background-process",
+    "coding-agent",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-package",
+    "po",
+    "po-runner",
+    "process-supervision",
+    "shell"
+   ],
+   "monthly": 25696,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@workit-dev/pi",
+   "version": "2.45.0",
+   "description": "Workit native extension for Pi — tools, method skills, and session continuity",
+   "keywords": [
+    "agentic-coding",
+    "ai-agents",
+    "coding-agent",
+    "extension",
+    "pi",
+    "pi-package",
+    "workflow"
+   ],
+   "monthly": 25604,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/BrainerVirus/workit",
+   "homepage": "https://github.com/BrainerVirus/workit#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@undefineds.co/models",
+   "version": "0.2.65",
+   "description": "`@undefineds.co/models` is the shared Solid Pod data model contract for LinX apps, desktop, CLI, sidecars, and future workers.",
+   "keywords": [
+    "pi-package",
+    "solid",
+    "rdf",
+    "pod",
+    "drizzle-solid",
+    "models"
+   ],
+   "monthly": 25544,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "yersinia_herb",
+   "repository": "https://github.com/undefinedsco/models",
+   "homepage": "https://github.com/undefinedsco/models#readme",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-identity",
+   "version": "0.0.2-alpha.209",
+   "description": "Po account client: sign-in, device trust and Team for the phone, Desktop and web",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "identity",
+    "pi-package",
+    "po",
+    "typescript"
+   ],
+   "monthly": 25441,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-voice",
+   "version": "0.0.0-alpha.262",
+   "description": "Client audio capture, host transcription, and autonomous narration for Pi agents.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "macos",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "speech-to-text",
+    "text-to-speech",
+    "voice"
+   ],
+   "monthly": 25421,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "content"
+  },
+  {
+   "name": "@agimon-ai/po-template-elegant",
+   "version": "0.0.0-alpha.262",
+   "description": "Elegant chat-first template for the Po web client.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi-package",
+    "po",
+    "template",
+    "web"
+   ],
+   "monthly": 25372,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@bopstack/pi-codegraph",
+   "version": "0.2.0",
+   "description": "CodeGraph code understanding extension for Pi and Oh My Pi",
+   "keywords": [
+    "pi-package",
+    "codegraph",
+    "pi",
+    "omp"
+   ],
+   "monthly": 25119,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/BopStack/pi-codegraph",
+   "homepage": "https://github.com/BopStack/pi-codegraph#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-network",
+   "version": "0.0.2-alpha.209",
+   "description": "Agent communication extension for Po.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "session"
+   ],
+   "monthly": 25047,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-runner-rmux-linux-x64",
+   "version": "0.0.0-alpha.262",
+   "description": "Prebuilt RMUX runtime for Po Runner on Linux x64.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "linux",
+    "native-runtime",
+    "pi-package",
+    "po",
+    "po-runner",
+    "process-supervision",
+    "rmux",
+    "x64"
+   ],
+   "monthly": 24986,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT OR Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@fro.bot/systematic",
+   "version": "3.43.2",
+   "description": "Compound-engineering loops for OpenCode, Pi, and Claude Code",
+   "keywords": [
+    "opencode",
+    "plugin",
+    "ai",
+    "workflow",
+    "engineering",
+    "pi-package"
+   ],
+   "monthly": 24922,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/marcusrbrown/systematic",
+   "homepage": "https://fro.bot/systematic",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-workflow",
+   "version": "0.0.0-alpha.262",
+   "description": "GitHub Actions-style workflow graphs, artifacts, recovery, and asynchronous runs for Po.",
+   "keywords": [
+    "ai",
+    "automation",
+    "coding-agent",
+    "developer-tools",
+    "github-actions",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "workflow",
+    "workflow-orchestration"
+   ],
+   "monthly": 24861,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-plan",
+   "version": "0.0.0-alpha.262",
+   "description": "Reviewable Pi planning mode that removes file-editing tools and persists implementation plans.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "implementation-planning",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "planMode",
+    "po",
+    "tool-restrictions"
+   ],
+   "monthly": 24809,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-runner-rmux-linux-arm64",
+   "version": "0.0.0-alpha.262",
+   "description": "Prebuilt RMUX runtime for Po Runner on Linux arm64.",
+   "keywords": [
+    "ai",
+    "arm64",
+    "coding-agent",
+    "developer-tools",
+    "linux",
+    "native-runtime",
+    "pi-package",
+    "po",
+    "po-runner",
+    "process-supervision",
+    "rmux"
+   ],
+   "monthly": 24790,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT OR Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-team",
+   "version": "0.0.0-alpha.262",
+   "description": "Asynchronous named subagents, team runs, intercom, and model policy for Pi coding agents.",
+   "keywords": [
+    "agent-team",
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "inter-agent-communication",
+    "multi-agent",
+    "pi-coding-agent",
+    "pi-package",
+    "po",
+    "subagents"
+   ],
+   "monthly": 24636,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-runner-rtk-linux-x64",
+   "version": "0.0.0-alpha.262",
+   "description": "Prebuilt RTK v0.45.0 log processor for Po Runner on Linux x64.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "linux",
+    "log-processing",
+    "native-runtime",
+    "pi-package",
+    "po",
+    "po-runner",
+    "rtk",
+    "x64"
+   ],
+   "monthly": 24598,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-runner-rtk-darwin-arm64",
+   "version": "0.0.0-alpha.262",
+   "description": "Prebuilt RTK v0.45.0 log processor for Po Runner on macOS arm64.",
+   "keywords": [
+    "ai",
+    "arm64",
+    "coding-agent",
+    "darwin",
+    "developer-tools",
+    "log-processing",
+    "macos",
+    "native-runtime",
+    "pi-package",
+    "po",
+    "po-runner",
+    "rtk"
+   ],
+   "monthly": 24494,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-task",
+   "version": "0.0.0-alpha.262",
+   "description": "Persistent, dependency-aware task graphs and subagent delegation for Pi coding sessions.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "delegation",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-package",
+    "po",
+    "subagents",
+    "task-graph",
+    "task-management"
+   ],
+   "monthly": 24458,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-style-system",
+   "version": "0.0.0-alpha.262",
+   "description": "Optional Po story preview integration for the style-system package.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi-package",
+    "po",
+    "storybook",
+    "style-system",
+    "ui-preview"
+   ],
+   "monthly": 24359,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-computer-use",
+   "version": "0.0.0-alpha.262",
+   "description": "Session scoped semantic computer control through the Po Desktop capability.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "computer-use",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "typescript"
+   ],
+   "monthly": 24343,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-git",
+   "version": "0.0.0-alpha.262",
+   "description": "Git worktree sessions for Po: spawn an isolated worktree with its own session and manage it from the parent",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "git-worktree",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "typescript"
+   ],
+   "monthly": 24296,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "holyagent",
+   "version": "0.5.0",
+   "description": "HolyAgent for Pi: its skills, its 18 specialists and an extension, built from the shared holyagent runtime.",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 24235,
+   "carries": [
+    "extensions",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/davidbasilefilho/holyagent",
+   "homepage": "https://github.com/davidbasilefilho/holyagent#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@agimon-ai/po-goal",
+   "version": "0.0.0-alpha.262",
+   "description": "Pi mode for persistent agent goals, token budgets, and goal history.",
+   "keywords": [
+    "agent-goals",
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "goal-management",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "token-budget"
+   ],
+   "monthly": 24185,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@llblab/pi-telegram",
+   "version": "0.64.3",
+   "description": "Telegram runtime adapter for Pi",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "telegram",
+    "bot",
+    "extension"
+   ],
+   "monthly": 24166,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/llblab/pi-telegram",
+   "homepage": "https://github.com/llblab/pi-telegram",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@agimon-ai/po-prompt",
+   "version": "0.0.0-alpha.262",
+   "description": "Staged recent prompts and saved prompt templates for Po",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "prompt-library",
+    "typescript"
+   ],
+   "monthly": 24150,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-grep",
+   "version": "0.0.0-alpha.262",
+   "description": "Snapshot-bound hashline grep for Pi and Po.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "grep",
+    "hashline",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po"
+   ],
+   "monthly": 24147,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-log",
+   "version": "0.0.0-alpha.262",
+   "description": "Session metrics, findings, and sink status for headless agent observability.",
+   "keywords": [
+    "agent-observability",
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "log-sink",
+    "logging",
+    "metrics",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "telemetry"
+   ],
+   "monthly": 24081,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-file-edit",
+   "version": "0.0.0-alpha.262",
+   "description": "Native Po session-scoped file-change timelines, review APIs, and cross-agent edit presence.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "external-editor",
+    "file-editing",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "session-timeline"
+   ],
+   "monthly": 24043,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-help",
+   "version": "0.0.0-alpha.262",
+   "description": "Activation-gated package guidance and help skills for Po and Pi extensions.",
+   "keywords": [
+    "agent-documentation",
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "help-system",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "skills"
+   ],
+   "monthly": 24007,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-rewind",
+   "version": "0.5.0",
+   "description": "Checkpoint/rewind extension for the Pi coding agent — per-tool snapshots, /rewind command, Esc+Esc shortcut, safe restore, redo stack",
+   "keywords": [
+    "pi",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "checkpoint",
+    "rewind",
+    "undo",
+    "git"
+   ],
+   "monthly": 23981,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/arpagon/pi-rewind",
+   "homepage": "https://arpagon.github.io/pi-rewind",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-model-guidance",
+   "version": "0.0.0-alpha.262",
+   "description": "Per-model system prompt guidance for Pi agents, layered across global and repository scope.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "model-guidance",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "system-prompt",
+    "typescript"
+   ],
+   "monthly": 23897,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-runner-rtk-linux-arm64",
+   "version": "0.0.0-alpha.262",
+   "description": "Prebuilt RTK v0.45.0 log processor for Po Runner on Linux arm64.",
+   "keywords": [
+    "ai",
+    "arm64",
+    "coding-agent",
+    "developer-tools",
+    "linux",
+    "log-processing",
+    "native-runtime",
+    "pi-package",
+    "po",
+    "po-runner",
+    "rtk"
+   ],
+   "monthly": 23860,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-user-feedback",
+   "version": "0.0.0-alpha.262",
+   "description": "Structured user questions with interactive and autonomous Voice handoff for Pi agents.",
+   "keywords": [
+    "ai",
+    "ask-user-question",
+    "coding-agent",
+    "developer-tools",
+    "human-in-the-loop",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "user-feedback"
+   ],
+   "monthly": 23818,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-edit",
+   "version": "0.0.0-alpha.262",
+   "description": "Snapshot-bound hashline edit tool for Pi and Po.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "hashline",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po"
+   ],
+   "monthly": 23729,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-runner-rmux-darwin-arm64",
+   "version": "0.0.0-alpha.262",
+   "description": "Prebuilt RMUX runtime for Po Runner on macOS arm64.",
+   "keywords": [
+    "ai",
+    "arm64",
+    "coding-agent",
+    "darwin",
+    "developer-tools",
+    "macos",
+    "native-runtime",
+    "pi-package",
+    "po",
+    "po-runner",
+    "rmux"
+   ],
+   "monthly": 23729,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT OR Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-fireworks-quota",
+   "version": "0.1.4",
+   "description": "Pi commands /fireworks:quota and /fireworks:test-key — Fireworks AI balance, spend, tokens, and limits",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "fireworks"
+   ],
+   "monthly": 23722,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "zer020",
+   "repository": "https://github.com/ZeR020/pi-fireworks-quota",
+   "homepage": "https://github.com/ZeR020/pi-fireworks-quota#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-runner-rmux-darwin-x64",
+   "version": "0.0.0-alpha.262",
+   "description": "Prebuilt RMUX runtime for Po Runner on macOS x64.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "darwin",
+    "developer-tools",
+    "macos",
+    "native-runtime",
+    "pi-package",
+    "po",
+    "po-runner",
+    "rmux",
+    "x64"
+   ],
+   "monthly": 23662,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT OR Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-read",
+   "version": "0.0.0-alpha.262",
+   "description": "Snapshot-bound hashline read tool for Pi and Po.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "hashline",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "read"
+   ],
+   "monthly": 23540,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-template-desktop",
+   "version": "0.0.0-alpha.261",
+   "description": "Windowed desktop template for the Po web client.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "pi-package",
+    "po",
+    "template",
+    "web"
+   ],
+   "monthly": 23420,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "agent-ste",
+   "version": "0.5.4",
+   "description": "Simplified Technical English (ASD-STE100) enforcement for a coding agent. It gates a write, a commit message and a reply in pi and in Claude Code.",
+   "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "ste",
+    "asd-ste100",
+    "simplified-technical-english",
+    "technical-writing",
+    "claude-code",
+    "claude-code-plugin",
+    "lint",
+    "linter",
+    "prose"
+   ],
+   "monthly": 23261,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/ctotheameron/agent-ste",
+   "homepage": "https://github.com/ctotheameron/agent-ste#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-cache-optimizer",
+   "version": "2.10.13",
+   "description": "Improve Pi prompt/KV cache hit rates with stable prompts, OpenAI-compatible cache keys, proxy compat warnings, and footer cache stats.",
+   "keywords": [
+    "pi-package",
+    "deepseek",
+    "openai",
+    "claude",
+    "gemini",
+    "cache",
+    "kv-cache",
+    "prompt-cache",
+    "optimizer"
+   ],
+   "monthly": 23208,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/jiangge/pi-cache-optimizer",
+   "homepage": "https://github.com/jiangge/pi-cache-optimizer#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@agimon-ai/po-runner-rtk-darwin-x64",
+   "version": "0.0.0-alpha.262",
+   "description": "Prebuilt RTK v0.45.0 log processor for Po Runner on macOS x64.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "darwin",
+    "developer-tools",
+    "log-processing",
+    "macos",
+    "native-runtime",
+    "pi-package",
+    "po",
+    "po-runner",
+    "rtk",
+    "x64"
+   ],
+   "monthly": 23064,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-observational-memory",
+   "version": "3.1.4",
+   "description": "Observational memory extension for pi — cache-friendly tiered compaction with observations and reflections.",
+   "keywords": [
+    "pi",
+    "pi-agent",
+    "pi-package",
+    "extension",
+    "observational-memory",
+    "memory",
+    "compaction"
+   ],
+   "monthly": 22795,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/elpapi42/pi-observational-memory",
+   "homepage": "https://github.com/elpapi42/pi-observational-memory#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@narumitw/pi-usage",
+   "version": "0.71.3",
+   "description": "Pi extension for provider usage, limits, reset times, API balances, and Codex Fast mode.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "usage",
+    "quota",
+    "balance",
+    "deepseek",
+    "fireworks",
+    "baseten",
+    "vercel-ai-gateway",
+    "codex",
+    "command-code"
+   ],
+   "monthly": 22632,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/narumiruna/pi-extensions",
+   "homepage": "https://github.com/narumiruna/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-dent-agent",
+   "version": "0.3.43",
+   "description": "A generic coding agent as a pi extension: Bash, Task, Agent, Fleet, Script, Search, Markdown and more tools, with billing and terms extensions bundled",
+   "keywords": [
+    "coding-agent",
+    "pi-extension",
+    "pi-package"
+   ],
+   "monthly": 22382,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/dralban68/pi-dent-agent",
+   "homepage": "https://github.com/dralban68/pi-dent-agent#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agentskit/doc-bridge",
+   "version": "2.6.0",
+   "description": "Human↔agent documentation bridge — deterministic handoffs, doc-site links, memory→docs, optional AgentsKit RAG/chat.",
+   "keywords": [
+    "agentskit",
+    "documentation",
+    "mcp",
+    "pi-package",
+    "for-agents",
+    "llms-txt",
+    "agent-handoff",
+    "rag",
+    "human-agent-bridge"
+   ],
+   "monthly": 22330,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/AgentsKit-io/doc-bridge",
+   "homepage": "https://doc-bridge.agentskit.io/",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "research"
+  },
+  {
+   "name": "pi-antigravity",
+   "version": "0.17.0",
+   "description": "Antigravity ACP provider for Pi Coding Agent (via official agy CLI)",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "antigravity",
+    "google",
+    "oauth",
+    "provider"
+   ],
+   "monthly": 22131,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/Rahularya01/pi-antigravity",
+   "homepage": "https://github.com/Rahularya01/pi-antigravity#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-fireworks",
+   "version": "0.1.2",
+   "description": "Fireworks AI provider extension package for pi",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "fireworks",
+    "provider"
+   ],
+   "monthly": 22041,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "denniseijpe",
+   "repository": "https://github.com/denniseijpe/pi-fireworks",
+   "homepage": "https://github.com/denniseijpe/pi-fireworks#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-gauntlet",
+   "version": "9.6.4",
+   "description": "Opinionated, gated workflow skills, subagent personas, and runtime extensions for the pi coding agent.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "skills",
+    "agents",
+    "subagents",
+    "workflow",
+    "tdd",
+    "code-review"
+   ],
+   "monthly": 21737,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/jjuraszek/pi-gauntlet",
+   "homepage": "https://github.com/jjuraszek/pi-gauntlet#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-backdrop-bamboo",
+   "version": "0.0.0-alpha.122",
+   "description": "Po's default background: Po the panda in the bamboo, painted in ink on silk, on the active theme's own surface.",
+   "keywords": [
+    "backdrop",
+    "pi-package",
+    "po",
+    "template",
+    "web"
+   ],
+   "monthly": 21523,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "design"
+  },
+  {
+   "name": "@agimon-ai/po-preset",
+   "version": "0.0.0-alpha.262",
+   "description": "Named preset selection and layer composition switching for Po sessions.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "layer-composition",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "preset",
+    "session-reload"
+   ],
+   "monthly": 21232,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@amaster.ai/pi-image-gen",
+   "version": "0.1.47",
+   "description": "Pi extension for image generation via OpenAI gpt-image, Google Nano Banana (Gemini), Alibaba Qwen-Image, OpenRouter, and custom providers.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "extension",
+    "image-generation",
+    "nano-banana",
+    "gpt-image",
+    "qwen-image",
+    "openrouter"
+   ],
+   "monthly": 21058,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "2betop",
+   "repository": "https://github.com/TGYD-helige/pi",
+   "homepage": "https://github.com/TGYD-helige/pi#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "design"
+  },
+  {
+   "name": "@abelxiaoxing/cadence",
+   "version": "2.5.3",
+   "description": "Conversation-driven Pi workspace: persistent native and WebUI workflows, explicit plan approval, checks and local delivery.",
+   "keywords": [
+    "pi-package",
+    "abel",
+    "workflow",
+    "cadence"
+   ],
+   "monthly": 20926,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/abelxiaoxing/cadence",
+   "homepage": "https://github.com/abelxiaoxing/cadence",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@ff-labs/pi-fff",
+   "version": "0.12.1",
+   "description": "pi extension: FFF-powered fuzzy file and content search",
+   "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "fff",
+    "search",
+    "grep",
+    "fuzzy-search",
+    "ai-agent"
+   ],
+   "monthly": 20847,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/dmtrKovalenko/fff",
+   "homepage": "https://github.com/dmtrKovalenko/fff/tree/main/packages/pi-fff",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "@agimon-ai/po-federation",
+   "version": "0.0.0-alpha.262",
+   "description": "Federation grant, replay, feed and home-access stores shared by the Po remote gateway and Cloud.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "federation",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "typescript"
+   ],
+   "monthly": 20675,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-auth-server",
+   "version": "0.0.2-alpha.104",
+   "description": "Po auth server: sign-in, teams, device trust, recovery, rosters and delegated tokens for Node and Cloudflare hosts",
+   "keywords": [
+    "ai",
+    "auth",
+    "coding-agent",
+    "developer-tools",
+    "identity",
+    "pi-package",
+    "po",
+    "typescript"
+   ],
+   "monthly": 20589,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "FSL-1.1-MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "thoth-agents",
+   "version": "0.20.3",
+   "description": "Adaptive multi-harness orchestration with five roles, runtime-autonomous AI-first execution routes, and external provider boundaries.",
+   "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "ai",
+    "agents",
+    "orchestration",
+    "llm",
+    "claude",
+    "gpt",
+    "sdd",
+    "pi-package"
+   ],
+   "monthly": 20542,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/EremesNG/thoth-agents",
+   "homepage": "https://github.com/EremesNG/thoth-agents#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@selesai/code",
+   "version": "1.17.27",
+   "description": "Maintained, extension-first Pi coding agent with built-in workflows, subagents, web research, questions, skills, and an enhanced terminal UI.",
+   "keywords": [
+    "pi-package",
+    "coding-agent",
+    "ai-agent",
+    "terminal",
+    "typescript",
+    "llm",
+    "subagents",
+    "workflow",
+    "web-research",
+    "tui"
+   ],
+   "monthly": 20462,
+   "carries": [],
+   "publisher": "selesai",
+   "repository": "https://github.com/SelesaiInTech/selesai-code",
+   "homepage": "https://github.com/SelesaiInTech/selesai-code#readme",
+   "license": "",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-deferred-context-engine",
+   "version": "0.6.2",
+   "description": "Run-scoped deferred tools, skills, blocked deny-list, and duplicate prompt context for Pi/OMP.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "omp",
+    "oh-my-pi",
+    "pi-coding-agent",
+    "pi-extension",
+    "extension",
+    "deferred",
+    "blocked-tools",
+    "context",
+    "tools",
+    "setActiveTools"
+   ],
+   "monthly": 20430,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "adityavg13",
+   "repository": "https://github.com/AdityaVG13/pi-stack",
+   "homepage": "https://github.com/AdityaVG13/pi-stack/tree/main/packages/pi-deferred-context-engine#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@howaboua/pi-codex-conversion",
+   "version": "5.4.3",
+   "description": "Codex-oriented tools and prompts for Pi",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "codex",
+    "adapter",
+    "apply-patch"
+   ],
+   "monthly": 20289,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/IgorWarzocha/howaboua-agent-stuff",
+   "homepage": "https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/packages/pi-codex-conversion#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-session-mcp",
+   "version": "0.0.0-alpha.262",
+   "description": "Session MCP for Po: outside MCP clients use the tools of one session through OAuth clients, grants and conversation setups",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "mcp",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "session-mcp",
+    "typescript"
+   ],
+   "monthly": 20227,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-remote",
+   "version": "0.0.0-alpha.262",
+   "description": "Remote access gateway for a Po host: the tunnel, pairing, device trust, passkey step-up, the dev proxy and host federation.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "passkeys",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "remote-access",
+    "tunnel",
+    "typescript"
+   ],
+   "monthly": 19934,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "gentle-engram",
+   "version": "0.8.0",
+   "description": "Persistent memory for Pi agents — one local-or-cloud brain shared across sessions, compactions, and MCP agents",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "engram",
+    "memory",
+    "persistent-memory",
+    "project-memory",
+    "compaction-recovery",
+    "agent-memory",
+    "ai-memory",
+    "engram-cloud",
+    "token-saving",
+    "mcp"
+   ],
+   "monthly": 19923,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/Gentleman-Programming/engram",
+   "homepage": "https://github.com/Gentleman-Programming/engram",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-browser-harness",
+   "version": "0.19.2",
+   "description": "Browser control extension for pi — navigate, click, type, screenshot, and extract data from real Chrome via CDP",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "browser",
+    "cdp",
+    "chrome",
+    "web-automation",
+    "screenshot",
+    "scraping"
+   ],
+   "monthly": 19898,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/amankumarsingh77/pi-browser-harness",
+   "homepage": "https://github.com/amankumarsingh77/pi-browser-harness#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "@sting8k/pi-vcc",
+   "version": "0.13.1",
+   "description": "Algorithmic conversation compactor for pi - transcript-preserving structured summaries, no LLM calls",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "vcc",
+    "compact",
+    "compaction"
+   ],
+   "monthly": 19669,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "sting8k",
+   "repository": "https://github.com/sting8k/pi-vcc",
+   "homepage": "https://github.com/sting8k/pi-vcc#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-cursor-sdk",
+   "version": "0.5.62",
+   "description": "pi provider extension backed by @cursor/sdk local and cloud agents",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "cursor",
+    "cursor-sdk",
+    "ai",
+    "extension"
+   ],
+   "monthly": 19359,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/fitchmultz/pi-cursor-sdk",
+   "homepage": "https://github.com/fitchmultz/pi-cursor-sdk#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@tmustier/pi-usage-extension",
+   "version": "0.10.2",
+   "description": "Usage statistics dashboard for Pi sessions.",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 19245,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "tmustier",
+   "repository": "https://github.com/tmustier/pi-extensions",
+   "homepage": "https://github.com/tmustier/pi-extensions/tree/main/usage-extension",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "@explyt/ai-agent",
+   "version": "0.8.1",
+   "description": "Explyt AI Agent: a complete AI coding toolkit in a polished terminal UI, with ACP support",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 19041,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "",
+   "homepage": "",
+   "license": "SEE LICENSE IN LICENSE",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@maxiaochao/pi-toolkit",
+   "version": "0.17.32",
+   "description": "Batteries-included Pi coding agent toolkit: visible Herdr subagents, background shells, apply_patch, cache diagnostics, /btw side chat, worktrees, Night Owl theme, and 7 skills.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-skill",
+    "pi-theme",
+    "pi-coding-agent",
+    "subagents",
+    "background-tasks",
+    "apply-patch",
+    "worktree",
+    "cache",
+    "btw",
+    "night-owl"
+   ],
+   "monthly": 18703,
+   "carries": [
+    "extensions",
+    "skills",
+    "themes"
+   ],
+   "publisher": "maxiaochao",
+   "repository": "https://github.com/chaochaoxiaochao/pi-toolkit",
+   "homepage": "https://github.com/chaochaoxiaochao/pi-toolkit#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-minor-mode",
+   "version": "0.0.0-alpha.162",
+   "description": "Minor-mode ownership, catalog, commands, and session lifecycle.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "layer-composition",
+    "major-mode",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "session-reload"
+   ],
+   "monthly": 18689,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "BUSL-1.1",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@narumitw/pi-btw",
+   "version": "0.67.2",
+   "description": "Pi extension that adds a /btw side-question command.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "btw",
+    "side-question"
+   ],
+   "monthly": 18583,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/narumiruna/pi-extensions",
+   "homepage": "https://github.com/narumiruna/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@estebanforge/pi-antigravity-bridge",
+   "version": "1.23.3",
+   "description": "Gemini provider for Pi on the Antigravity ACP server (official Google ACP) or the stream-json agy CLI. Use antigravity/* models in Pi. Full /model picker support. Models runs Pi's tools. ToS safe to use.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "antigravity",
+    "antigravity-acp",
+    "agy",
+    "gemini",
+    "google",
+    "google-acp",
+    "acp",
+    "agent-client-protocol",
+    "mcp",
+    "mcp-server"
+   ],
+   "monthly": 18254,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "estebanforge",
+   "repository": "https://github.com/EstebanForge/pi-extensions",
+   "homepage": "https://github.com/EstebanForge/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@langfuse/pi-observability-plugin",
+   "version": "0.1.2",
+   "description": "Langfuse observability extension for the pi coding agent — traces prompts, agent turns, model generations, and tool calls to Langfuse.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "langfuse",
+    "observability",
+    "tracing",
+    "opentelemetry"
+   ],
+   "monthly": 18231,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/langfuse/pi-observability-plugin",
+   "homepage": "https://github.com/langfuse/pi-observability-plugin#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "projectops",
+   "version": "4.140.1",
+   "description": "One npx install for GitHub release automation: semantic versioning, changelogs, release PRs, CI/CD workflows and AI agent skills",
+   "keywords": [
+    "github-actions",
+    "release-automation",
+    "semantic-versioning",
+    "semver",
+    "changelog",
+    "release-notes",
+    "ci-cd",
+    "devops",
+    "automation",
+    "github-template",
+    "template",
+    "cli"
+   ],
+   "monthly": 18156,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/Cassiiopeia/projectops",
+   "homepage": "https://cassiiopeia.github.io/projectops/",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "dev"
+  },
+  {
+   "name": "@capdiem/pi-todo",
+   "version": "0.3.2",
+   "description": "A lightweight atomic todo tool for the Pi coding agent: one-call snapshot plans, three states, stale-write guard, plus a TUI widget and a pi-agent-desktop sidebar panel",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "coding-agent",
+    "todo",
+    "task-planning",
+    "lightweight",
+    "widget",
+    "sidebar",
+    "desktop"
+   ],
+   "monthly": 17826,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/capdiem/pi-extensions",
+   "homepage": "https://github.com/capdiem/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "pi-prompt-template-model",
+   "version": "0.12.3",
+   "description": "Prompt template model selector extension for pi coding agent",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "prompt-template",
+    "model-selector",
+    "extension"
+   ],
+   "monthly": 17763,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "nicopreme",
+   "repository": "https://github.com/nicobailon/pi-prompt-template-model",
+   "homepage": "https://github.com/nicobailon/pi-prompt-template-model#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "herdr-orchestra",
+   "version": "6.63.9",
+   "description": "Orchestrate AI coding agents (Claude Code, Codex, OpenCode, Amp, Pi) as one team: a lead plans, coders build, a reviewer checks, you get one PR. Runs in Herdr panes, or in one Pi window with subagents.",
+   "keywords": [
+    "herdr",
+    "herdr-orchestra",
+    "orchestration",
+    "agent-orchestration",
+    "ai-agents",
+    "multi-agent",
+    "agentic-workflow",
+    "agent-workflow",
+    "coding-agents",
+    "ai-coding",
+    "claude-code",
+    "codex"
+   ],
+   "monthly": 17620,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "arunnarangali",
+   "repository": "https://github.com/arunnarangali/herdr-orchestra",
+   "homepage": "https://herdr-orchestra.vercel.app/",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-better-harness",
+   "version": "0.78.0",
+   "description": "Make Pi a reliable coding agent. Run background tasks, delegate code reviews to subagents, and track work with Goals and Todo. Includes an opt-in write sandbox and SSH tools.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-better-harness",
+    "coding-agent",
+    "sandbox",
+    "write-sandbox",
+    "subagents",
+    "background-tasks",
+    "ssh",
+    "remote-bash",
+    "goal-tracking",
+    "todo-tracking"
+   ],
+   "monthly": 17596,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/1aboveio/pi-better-harness",
+   "homepage": "https://github.com/1aboveio/pi-better-harness/tree/main/packages/pi-better-harness#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@jmfederico/pi-web",
+   "version": "1.202612.4",
+   "description": "Web UI for persistent Pi Coding Agent sessions in real workspaces.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-web",
+    "pi-web-ui",
+    "pi-webui",
+    "pi-coding-agent",
+    "pi-coding-agent-web-ui",
+    "coding-agent",
+    "ai-coding-agent",
+    "agentic-development",
+    "developer-tools",
+    "web-ui"
+   ],
+   "monthly": 17399,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/jmfederico/pi-web",
+   "homepage": "https://pi-web.dev/",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-ollama-cloud",
+   "version": "0.13.1",
+   "description": "An [Ollama Cloud](https://ollama.com) provider extension for the [Pi](https://pi.dev) coding agent. It connects directly to Ollama Cloud, so no local Ollama server is required.",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 17217,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/fgrehm/pi-ollama-cloud",
+   "homepage": "https://github.com/fgrehm/pi-ollama-cloud#readme",
+   "license": "",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@fitchmultz/pi-mcp-adapter",
+   "version": "9.0.21",
+   "description": "Token-efficient MCP adapter for the Pi coding agent",
+   "keywords": [
+    "ai",
+    "claude",
+    "coding-agent",
+    "extension",
+    "llm",
+    "mcp",
+    "model-context-protocol",
+    "pi",
+    "pi-package"
+   ],
+   "monthly": 16690,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/fitchmultz/pi-mcp-adapter",
+   "homepage": "https://github.com/fitchmultz/pi-mcp-adapter",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-code",
+   "version": "1.10.3",
+   "description": "Claude Code experience for the pi coding agent: reads your .claude config (rules, commands, skills, hooks, output styles, MCP servers, agents) and adds todo, checkpoints, memory, web, subagents, and goals",
+   "keywords": [
+    "pi",
+    "pi-package",
+    "pi-coding-agent",
+    "pi-extension",
+    "extension",
+    "claude",
+    "claude-code",
+    "coding-agent",
+    "ai",
+    "mcp",
+    "hooks",
+    "skills"
+   ],
+   "monthly": 16606,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/ilovepixelart/pi-code",
+   "homepage": "https://github.com/ilovepixelart/pi-code#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@companion-ai/feynman",
+   "version": "0.5.84",
+   "description": "The open source AI research agent.",
+   "keywords": [
+    "pi-package",
+    "research-agent",
+    "literature-review",
+    "experiments"
+   ],
+   "monthly": 16552,
+   "carries": [
+    "extensions",
+    "skills",
+    "themes",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/Companion-Inc/feynman",
+   "homepage": "https://github.com/Companion-Inc/feynman#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@xynogen/pix-pretty",
+   "version": "3.6.3",
+   "description": "Enhanced tool output rendering with syntax highlighting, file icons, tree views, diff rendering, and FFF search",
+   "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "syntax-highlighting",
+    "fff",
+    "paste-chips",
+    "tool-rendering"
+   ],
+   "monthly": 16487,
+   "carries": [],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/xynogen/pix-mono",
+   "homepage": "https://github.com/xynogen/pix-mono/tree/main/packages/pix-pretty#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "design"
+  },
+  {
+   "name": "@fitchmultz/pi-subagents",
+   "version": "0.52.119",
+   "description": "Unified Pi extension for subagent delegation and peer-to-peer Intercom messaging",
+   "keywords": [
+    "agents",
+    "ai",
+    "cli",
+    "coordination",
+    "intercom",
+    "pi",
+    "pi-coding-agent",
+    "pi-package",
+    "subagents"
+   ],
+   "monthly": 16055,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/fitchmultz/pi-subagents",
+   "homepage": "https://github.com/fitchmultz/pi-subagents#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "bigpowers",
+   "version": "2.96.11",
+   "description": "80 agent skills synthesizing 17 years of software engineering discipline into a prescriptive methodology for solo developers",
+   "keywords": [
+    "skills",
+    "agents",
+    "claude",
+    "development",
+    "spec-driven",
+    "test-first",
+    "pi-package"
+   ],
+   "monthly": 15997,
+   "carries": [
+    "extensions",
+    "skills",
+    "prompts"
+   ],
+   "publisher": "danielvm",
+   "repository": "https://github.com/danielvm-git/bigpowers",
+   "homepage": "https://github.com/danielvm-git/bigpowers#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "agent-comms",
+   "version": "11.1.1",
+   "description": "Cross-harness communication mesh for LLM agents — rooms, DMs, presence, and real-time push delivery over TCP",
+   "keywords": [
+    "agent",
+    "communication",
+    "cross-harness",
+    "dm",
+    "llm",
+    "mcp",
+    "mesh",
+    "pi-package",
+    "presence",
+    "rooms"
+   ],
+   "monthly": 15957,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/ExaDev/agent-comms",
+   "homepage": "https://github.com/ExaDev/agent-comms#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@outputty/pi",
+   "version": "0.44.0",
+   "description": "outputty for pi: the plan, build, init and herdr skills that build tickets inline, fan out parallel specialist reviewers directly, and load shared rules from ~/.pi/agent/AGENTS.md.",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 15879,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/outputty/pi",
+   "homepage": "https://github.com/outputty/pi#readme",
+   "license": "Unlicense",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-ask-user",
+   "version": "0.17.2",
+   "description": "Interactive ask_user tool for pi-coding-agent with searchable split-pane selection UI, multi-select, and freeform input",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "ask",
+    "ask_user",
+    "interactive"
+   ],
+   "monthly": 15804,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/edlsh/pi-ask-user",
+   "homepage": "https://github.com/edlsh/pi-ask-user#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "donsetch",
+   "version": "5.7.14",
+   "description": "MCP server that gives AI agents the web: fetch, search, crawl and screenshot from one local Rust binary. Zero API keys, zero accounts, Chrome-true TLS.",
+   "keywords": [
+    "pi-package",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agent",
+    "agent-tools",
+    "web-fetch",
+    "web-search",
+    "web-scraping",
+    "web-crawler",
+    "web-research",
+    "screenshot"
+   ],
+   "monthly": 15760,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "dondai1234",
+   "repository": "https://github.com/dondai44423/donsetch",
+   "homepage": "https://github.com/dondai44423/donsetch#readme",
+   "license": "AGPL-3.0-only",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "@trim21/personal-pi-extensions",
+   "version": "0.1.20261215151745",
+   "description": "Custom pi coding-agent extensions: bwrap sandbox, workspace guard, opencode edit, and more",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 15754,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/trim21/pi-extensions",
+   "homepage": "https://github.com/trim21/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@smallwebco/tinypivot-mcp",
+   "version": "0.9.37",
+   "description": "Local data analysis MCP server & Studio for AI agents (Claude Code, Cursor, Antigravity, Codex, pi) — DuckDB SQL, Excel (.xlsx), direct read-only BigQuery/Snowflake/Databricks/ClickHouse/MySQL/Postgres, SQL guardrails, interactive charts, pivot tables, te",
+   "keywords": [
+    "mcp",
+    "mcp-app",
+    "model-context-protocol",
+    "claude-plugin",
+    "claude-code",
+    "tinypivot",
+    "pivot-table",
+    "data-grid",
+    "analytics",
+    "charts",
+    "tui",
+    "csv"
+   ],
+   "monthly": 15683,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/Small-Web-Co/tinypivot",
+   "homepage": "https://tiny-pivot.com",
+   "license": "SEE LICENSE IN LICENSE.md",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-smart-compact",
+   "version": "11.0.0",
+   "description": "Smart Compact — stateful compaction for Pi Coding Agent. Track decisions and open work across long sessions and recover archived tool output on demand.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "pi-coding-agent",
+    "pi-smart-compact",
+    "smart-compact",
+    "context-hygiene",
+    "session-continuity",
+    "context-recovery",
+    "smart-compaction",
+    "context-compression",
+    "conversation-summarization"
+   ],
+   "monthly": 15312,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/alpertarhan/pi-smart-compact",
+   "homepage": "https://github.com/alpertarhan/pi-smart-compact#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-until-loop",
+   "version": "0.2.9",
+   "description": "Spend your time on the engineering trade-offs that matter. Let the Until Loop make sure your agents deliver what you want, how you want it.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "opencode",
+    "coding-agent",
+    "until",
+    "plan-first",
+    "peer-review"
+   ],
+   "monthly": 15268,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/until-dev/plugins",
+   "homepage": "https://until.dev",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-odd-worktree",
+   "version": "5.27.3",
+   "description": "Pi package for odd-worktree: the Git worktree tools a Pi session uses (create and list the checkouts the agent works in), the /warp worktree panel, the /odd ODD viewer, the /issues GitHub issue reader, one image tool that uses the ChatGPT subscription log",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "worktree",
+    "odd",
+    "codegraph",
+    "github-issues",
+    "image-generation",
+    "video-generation",
+    "agent-harness"
+   ],
+   "monthly": 15016,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/jonasotoaguilar/odd-worktree",
+   "homepage": "https://github.com/jonasotoaguilar/odd-worktree#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-infinite-canvas",
+   "version": "0.0.0-alpha.262",
+   "description": "Infinite canvas boards that connect artifacts, stories, and frames with labeled edges",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "infinite-canvas",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "typescript"
+   ],
+   "monthly": 14996,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@nitra/cursor",
+   "version": "14.33.0",
+   "description": "CLI для завантаження cursor-правил (префікс n-) у локальний репозиторій",
+   "keywords": [
+    "cli",
+    "cursor",
+    "cursor-rules",
+    "mdc",
+    "n",
+    "pi-package"
+   ],
+   "monthly": 14891,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/n/cursor",
+   "homepage": "https://github.com/n/cursor#readme",
+   "license": "ISC",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-cc-extensions",
+   "version": "1.0.27",
+   "description": "Claude Code-style TUI output with some personal touches and handy utilities.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "claude-code"
+   ],
+   "monthly": 14885,
+   "carries": [
+    "extensions",
+    "themes"
+   ],
+   "publisher": "minuque",
+   "repository": "https://github.com/minuque/pi-cc-extensions",
+   "homepage": "https://github.com/minuque/pi-cc-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@nicknisi/pi-shared",
+   "version": "0.16.0",
+   "description": "Shared helpers for Nick's pi extensions (one-off LLM provider access, TUI utilities)",
+   "keywords": [
+    "pi",
+    "pi-coding-agent",
+    "pi-package"
+   ],
+   "monthly": 14807,
+   "carries": [],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/nicknisi/pi-extensions",
+   "homepage": "https://github.com/nicknisi/pi-extensions/tree/main/packages/shared#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-powerline-footer",
+   "version": "0.22.0",
+   "description": "Powerline-style status bar extension for pi coding agent",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "coding-agent",
+    "powerline",
+    "status-bar",
+    "extension"
+   ],
+   "monthly": 14661,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "nicopreme",
+   "repository": "https://github.com/nicobailon/pi-powerline-footer",
+   "homepage": "https://github.com/nicobailon/pi-powerline-footer#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-better-server",
+   "version": "0.18.2",
+   "description": "Daemon that hosts Pi agent sessions behind a local Unix socket with session-addressed Pi RPC.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "daemon",
+    "rpc"
+   ],
+   "monthly": 14626,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/1aboveio/pi-better-harness",
+   "homepage": "https://github.com/1aboveio/pi-better-harness/tree/main/packages/pi-better-server#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@juicesharp/rpiv-advisor",
+   "version": "2.16.0",
+   "description": "Pi extension. A second opinion the model can request from a stronger reviewer model before it acts.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "rpiv",
+    "advisor"
+   ],
+   "monthly": 14492,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "juicesharp",
+   "repository": "https://github.com/juicesharp/rpiv-mono",
+   "homepage": "https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-advisor#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-extensions",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: the page of extensions, where the user makes one by saying what it should do, and hands extensions on or takes them in as one file",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 14401,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-share",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: share a conversation, a page or a file by a link, public, with a password or for yourself, end to end through the relay; open and import what others share",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 14285,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-computer-use",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: the desktop apps of this computer, used in the background through Cua Driver, which starts only when the agent first needs it",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 14278,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-agents",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: other coding agents (CodeBuddy Code, Claude Code, Codex and any agent that speaks ACP) as models to pick, each running a conversation on its own harness",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 14207,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@celljs/ta-channels",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: agents with roles of their own and channels where the user, Ta and the agents talk; Ta builds the team for what the user wants",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 14168,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-notify",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: tells the user when a conversation needs them, failed or answered, while they look elsewhere, and lets Ta ask them to decide with answers to pick",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 14168,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-web-ui",
+   "version": "0.122.0",
+   "description": "Just open your browser to get all your work done — browser cockpit for AI coding agents (chat, code, files, terminal, Git in one tab)",
+   "keywords": [
+    "pi",
+    "pi-package",
+    "coding-agent",
+    "ai",
+    "chat",
+    "web-ui",
+    "terminal",
+    "llm"
+   ],
+   "monthly": 14144,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "xingshuyin",
+   "repository": "https://github.com/xing-shuyin/pi-web-ui",
+   "homepage": "https://github.com/xing-shuyin/pi-web-ui#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@celljs/ta-rooms",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: rooms shared with other Ta through the relay, end to end: who asks to join and the owner's answer, your rooms and their members, your Ta friends, and links that invite",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 14103,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-bots",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: bots of WeChat (ClawBot), WeCom, Feishu, DingTalk and Telegram connected to the double, an agent or a conversation, messages and files both ways",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 14098,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@celljs/ta-cron",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: prompts that run on a schedule, once, every so often or by a cron expression, each run in a conversation of its own in the Ta service",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 14060,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@celljs/ta-games",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: games and game-like extensions on Phaser and Three.js, the game engines of Ta's web page, with the ta-game skill and the Games page",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 14038,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "research"
+  },
+  {
+   "name": "@celljs/ta-glance",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: replies lead with the answer, short, and show results as cards (key numbers, files, steps, comparisons, choices) rather than paragraphs",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 13976,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@celljs/ta-recall",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: asks earlier conversations what was done, offers to keep a request asked again as an extension (steps, a card, a page), and writes a daily brief of what got done and what waits for the user",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 13956,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-permission-gate",
+   "version": "4.67.0",
+   "description": "A pi package: allow, ask or deny tool calls by rules. Works in Ta and in pi.",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 13894,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-moments",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: Moments, what friends made with Ta that one can take and use. Ta drafts a post of what you made and you post it; your Ta friends see it, like it and take it, their Ta reading the code first",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 13878,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@celljs/ta-manual",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: the user manual, a page of short illustrated guides to what Ta does, and the ta-manual skill that answers how to use Ta from it",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 13850,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "other"
+  },
+  {
+   "name": "@pontia/pi-client-plugin",
+   "version": "0.12.0",
+   "description": "Pi extension that connects coding-agent sessions to Pontia.",
+   "keywords": [
+    "ai-agent",
+    "coding-agent",
+    "pi",
+    "pi-package",
+    "pontia",
+    "pontia-client-plugin",
+    "remote-control"
+   ],
+   "monthly": 13831,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/anthod0/pontia",
+   "homepage": "https://pontia.dev/",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@celljs/ta-changes",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: the files each reply changed, with their diffs, and a button that takes the changes of a reply back",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 13735,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@celljs/ta-nearby",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: the other Ta around on the same network while you let them see you, known to Ta in your conversations, and rooms of those present made in a tap",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 13557,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-team",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: people let into your Ta by a link, each with a role (admin, collaborator, viewer, guest, or one of your own), what they may do checked by the Ta service for every call and every tool, asking for more and the answers, and a record",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 13484,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-initiative",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: what Ta does on its own and how far, by kind and by the user's trust; proposals other packages offer, the user's suggestions to decide or undo, and a weekly review that keeps the scheduled tasks and learns the user",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 13435,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "bestony-pi-preset",
+   "version": "0.0.138",
+   "description": "Bestony's personal Pi coding agent preset — skills, extensions, prompts, and themes.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-agent",
+    "preset",
+    "skills",
+    "extensions",
+    "prompts",
+    "themes"
+   ],
+   "monthly": 13204,
+   "carries": [
+    "extensions",
+    "skills",
+    "themes",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/bestony/bestony-pi",
+   "homepage": "https://github.com/bestony/bestony-pi#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-orchestrator-config",
+   "version": "8.6.0",
+   "description": "Orchestrator pattern for pi: specialist subagents, enforcement, code review loop, workflow commands",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 13185,
+   "carries": [
+    "extensions",
+    "skills",
+    "prompts"
+   ],
+   "publisher": "myakove",
+   "repository": "",
+   "homepage": "",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@iiiokojiadbi/shift",
+   "version": "0.60.0",
+   "description": "Persistent project memory for coding agents. Before context runs out, your agent writes a letter to its future self. It picks up with your decisions, what it verified and what comes next.",
+   "keywords": [
+    "pi-package",
+    "opencode-plugin",
+    "pi",
+    "opencode",
+    "agent",
+    "context",
+    "memory",
+    "handoff"
+   ],
+   "monthly": 13151,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "iiiokojiadbi",
+   "repository": "https://github.com/iiiokojiadbi/shift",
+   "homepage": "https://github.com/iiiokojiadbi/shift#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-tuck",
+   "version": "1.19.3",
+   "description": "Deterministic compaction for Pi with no model call, plus exact recall of earlier history.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "compaction",
+    "context",
+    "recall",
+    "pi-coding-agent",
+    "coding-agent",
+    "context-window",
+    "deterministic"
+   ],
+   "monthly": 13020,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/galyavin/pi-tuck",
+   "homepage": "https://github.com/galyavin/pi-tuck#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@cortexkit/pi-openai-auth",
+   "version": "1.28.1",
+   "description": "The Pi package of [CortexKit OpenAI Auth](https://github.com/cortexkit/openai-auth). It overrides Pi's built-in `openai-codex` provider so Pi can use a ChatGPT Plus or Pro subscription through the OpenAI Codex backend, with several accounts and sticky rou",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 12918,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/cortexkit/openai-auth",
+   "homepage": "https://github.com/cortexkit/openai-auth#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-better-background-tasks",
+   "version": "0.24.9",
+   "description": "Pi extension for durable background shell tasks, watchers, logs, and status inspection.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "background-tasks",
+    "watchers"
+   ],
+   "monthly": 12877,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/1aboveio/pi-better-harness",
+   "homepage": "https://github.com/1aboveio/pi-better-harness/tree/main/packages/pi-better-background-tasks#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@celljs/ta-plot",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: functions and curves of replies drawn as animated plots, with params to drag",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 12787,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "atlas-project-harness",
+   "version": "0.5.0-beta.12",
+   "description": "Project Harness: a full-lifecycle workflow governance engine for AI-assisted coding.",
+   "keywords": [
+    "project-harness",
+    "agent-harness",
+    "harness-engineering",
+    "ai-coding-governance",
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "pi",
+    "atlas",
+    "vibecoding",
+    "workflow",
+    "spec-driven"
+   ],
+   "monthly": 12784,
+   "carries": [],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/sunwenzhe-git/atlas",
+   "homepage": "https://github.com/sunwenzhe-git/atlas#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "openlore",
+   "version": "3.10.1",
+   "description": "Persistent architectural memory and structural cognition for AI coding agents.",
+   "keywords": [
+    "architectural-memory",
+    "structural-analysis",
+    "code-analysis",
+    "call-graph",
+    "static-analysis",
+    "ai-coding-agents",
+    "mcp",
+    "cli",
+    "pi-package"
+   ],
+   "monthly": 12689,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/clay-good/openlore",
+   "homepage": "https://github.com/clay-good/openlore#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@celljs/ta-3d",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: 3D scenes and models of replies, drawn by the 3D engine of the page and turned by dragging",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 12655,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "design"
+  },
+  {
+   "name": "@chankov/agent-fleet",
+   "version": "2.3.2",
+   "description": "Subagent orchestration for the pi coding agent — a thin dispatcher runs parallel subagents under a verification contract, keeping their output out of its context window. Multi-agent fleets, 15 personas, skills, herdr panes, peer coms, Hermes desktop.",
+   "keywords": [
+    "subagents",
+    "subagent",
+    "subagent-orchestration",
+    "multi-agent",
+    "agent-orchestration",
+    "orchestrator",
+    "dispatcher",
+    "delegation",
+    "workflows",
+    "code-review",
+    "teams",
+    "parallel-agents"
+   ],
+   "monthly": 12573,
+   "carries": [
+    "extensions",
+    "skills",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/chankov/agent-fleet",
+   "homepage": "https://github.com/chankov/agent-fleet",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@lwlee2608/pi-notify",
+   "version": "0.5.0",
+   "description": "Phone notifications when Pi finishes, fails, or needs you, via Telegram or any shell command (ntfy, Slack, Discord, Pushover). Optional: answer Pi's questions from Telegram with one tap, with pi-ask-user.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "notify",
+    "notifications",
+    "push-notifications",
+    "phone",
+    "telegram",
+    "ntfy",
+    "slack",
+    "discord",
+    "pushover",
+    "ask-user"
+   ],
+   "monthly": 12540,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/lwlee2608/pi-extensions",
+   "homepage": "https://github.com/lwlee2608/pi-extensions/tree/main/packages/notify#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@astrofoundry/pi-astro",
+   "version": "0.40.123",
+   "description": "Personal pi customizations (extensions, subagents, skills, prompts, themes) for the pi coding agent.",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 12485,
+   "carries": [
+    "extensions",
+    "skills",
+    "themes",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/astrofoundry/pi-astro",
+   "homepage": "https://github.com/astrofoundry/pi-astro#readme",
+   "license": "ISC",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@neralabs/rerail",
+   "version": "0.2.7",
+   "description": "Checks the code your coding agent writes against your rules while it works, and steers it back in the same session",
+   "keywords": [
+    "pi-package",
+    "coding-agent",
+    "rules",
+    "linter",
+    "guardrails",
+    "claude-code",
+    "codex",
+    "cursor",
+    "omp",
+    "pi"
+   ],
+   "monthly": 12485,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/neralabs/rerail",
+   "homepage": "https://github.com/neralabs/rerail#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-blackhole",
+   "version": "0.6.0",
+   "description": "Unified compaction + observational memory extension for Pi — compresses conversation context while preserving durable observations and reflections",
+   "keywords": [
+    "agents",
+    "ai",
+    "blackhole",
+    "cli",
+    "compact",
+    "compaction",
+    "observational-memory",
+    "pi",
+    "pi-agent",
+    "pi-blackhole",
+    "pi-coding-agent",
+    "pi-extension"
+   ],
+   "monthly": 12472,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/k0valik/pi-blackhole",
+   "homepage": "https://github.com/k0valik/pi-blackhole#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@geohar/pi-acp",
+   "version": "0.5.0",
+   "description": "ACP adapter for pi coding agent (fork), with a bundled pi extension for subagent→plan",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "pi-coding-agent",
+    "acp",
+    "agent-client-protocol",
+    "adapter",
+    "subagent"
+   ],
+   "monthly": 12391,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/georgeharker/pi-acp",
+   "homepage": "https://github.com/georgeharker/pi-acp#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-better-subagents",
+   "version": "0.46.2",
+   "description": "Pi extension for detached, sandboxed subagent runs that keep the foreground session free.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "subagents",
+    "sandboxed-agents"
+   ],
+   "monthly": 12374,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/1aboveio/pi-better-harness",
+   "homepage": "https://github.com/1aboveio/pi-better-harness/tree/main/packages/pi-better-subagents#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-secrets",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: a vault of secrets kept in the keychain, which Ta uses in commands by name without the model ever seeing them",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 12367,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-call",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: in a call, a front that talks at once, whatever the work does, hands the work to the conversation and looks up any detail of it when asked",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 12264,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-dashscope",
+   "version": "1.0.5",
+   "description": "Alibaba DashScope (ModelStudio) provider for oh my pi — Qwen3, GLM-5, MiniMax M2.5, Kimi K2.5 via OpenAI-compatible coding API",
+   "keywords": [
+    "pi-package",
+    "dashscope",
+    "alibaba",
+    "qwen",
+    "glm",
+    "kimi",
+    "minimax",
+    "modelscope"
+   ],
+   "monthly": 12218,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "mkurman",
+   "repository": "",
+   "homepage": "",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-dev-flow",
+   "version": "0.119.2",
+   "description": "Enforced feature workflow for Pi: plan → implement → pre-release → release, gated checkpoints, self-improvement reflections, one git worktree per feature, changelog + publish as part of the release",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "workflow",
+    "dev-flow",
+    "spec",
+    "plan",
+    "release",
+    "semver",
+    "changelog",
+    "git-worktree"
+   ],
+   "monthly": 12214,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/dmarchevsky/pi-dev-flow",
+   "homepage": "https://github.com/dmarchevsky/pi-dev-flow#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@celljs/ta-feedback",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: feedback in a room, sorted into reports, each fixed in a worktree of its own, put out once the owner approves, and those who reported it told",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 12088,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@celljs/ta-app-use",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: agents do to Ta what the user does with its pages, through the catalog of actions of ta serve (settings, conversations, extensions, what waits for the user) with a notice and an Undo, or on a screen of Ta's own with a cursor, as the u",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 12045,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@ollama/pi-web-search",
+   "version": "0.0.5",
+   "description": "Web search and fetch tools for Pi agent - uses Ollama's web search and fetch APIs",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "web-search",
+    "ollama"
+   ],
+   "monthly": 12005,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "parthollama",
+   "repository": "",
+   "homepage": "",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "@agimon-ai/po-major-mode",
+   "version": "0.0.0-alpha.162",
+   "description": "Named major-mode selection and layer composition switching for Po sessions.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "layer-composition",
+    "major-mode",
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "po",
+    "session-reload"
+   ],
+   "monthly": 11996,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "BUSL-1.1",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-webapp",
+   "version": "0.1.65",
+   "description": "One workspace for your Pi coding agent: live chat, files, real terminals, and Git review side by side, plus optional Excalidraw diagrams and OpenPencil UI design, in your browser or on desktop",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "coding-agent",
+    "ai-agent",
+    "workbench",
+    "web-ui",
+    "terminal",
+    "git",
+    "excalidraw",
+    "openpencil",
+    "ui-design"
+   ],
+   "monthly": 11803,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/chengzhiyi/pi-webapp",
+   "homepage": "https://github.com/chengzhiyi/pi-webapp#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-caveman",
+   "version": "1.0.12",
+   "description": "Why use many token when few do trick. Caveman mode for pi — cuts ~75% output tokens while keeping full technical accuracy.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "caveman",
+    "token-saving"
+   ],
+   "monthly": 11781,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/jonjonrankin/pi-caveman",
+   "homepage": "https://github.com/jonjonrankin/pi-caveman",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-interactive-shell",
+   "version": "0.18.0",
+   "description": "Run AI coding agents in pi TUI overlays with interactive, hands-free, and dispatch supervision",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "interactive",
+    "shell",
+    "terminal",
+    "tui",
+    "subagent",
+    "claude",
+    "gemini",
+    "codex"
+   ],
+   "monthly": 11765,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "nicopreme",
+   "repository": "https://github.com/nicobailon/pi-interactive-shell",
+   "homepage": "https://github.com/nicobailon/pi-interactive-shell#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-holyagent-skills",
+   "version": "0.5.0",
+   "description": "Skills for any Pi session, with no HolyAgent extension, in these themes: design, iteration, delivery, and prompting.",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 11715,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/davidbasilefilho/holyagent",
+   "homepage": "https://github.com/davidbasilefilho/holyagent#readme",
+   "license": "Apache-2.0",
+   "kind": "skill",
+   "category": "design"
+  },
+  {
+   "name": "@agent-sh/computer-use-linux",
+   "version": "0.7.64",
+   "description": "Native Linux desktop control for AI agents (MCP server, Pi tools, and CLI): semantic AT-SPI accessibility trees, screenshots, compositor window targeting, Wayland/X11 input, and an on-screen activity indicator.",
+   "keywords": [
+    "mcp",
+    "computer-use",
+    "linux",
+    "wayland",
+    "accessibility",
+    "claude-code",
+    "hermes-agent",
+    "codex",
+    "pi-package"
+   ],
+   "monthly": 11661,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "avifenesh",
+   "repository": "https://github.com/agent-sh/computer-use-linux",
+   "homepage": "https://github.com/agent-sh/computer-use-linux#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@celljs/ta-goals",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: goals the user hands the double, pursued in a conversation of their own at a pace and within a budget, until the user accepts the result",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 11613,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-subdir-context",
+   "version": "1.1.7",
+   "description": "Automatically load AGENTS.md context from subdirectories in pi coding agent",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "agents",
+    "context"
+   ],
+   "monthly": 11537,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/default-anton/pi-subdir-context",
+   "homepage": "https://github.com/default-anton/pi-subdir-context#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-durable-bot",
+   "version": "0.9.7",
+   "description": "The open-source Grok Bot, without the app. The full personal agent, right inside the chat apps you already use, on the AI subscription you already pay for.",
+   "keywords": [
+    "ai-agent",
+    "ai-coworker",
+    "slack-bot",
+    "self-hosted",
+    "pi-durable",
+    "chat-sdk",
+    "grok-bot-alternative",
+    "pi-package"
+   ],
+   "monthly": 11475,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/Crokily/pi-durable-bot",
+   "homepage": "https://pots.sh",
+   "license": "MIT AND MPL-2.0",
+   "kind": "skill",
+   "category": "dev"
+  },
+  {
+   "name": "@raindrop-ai/pi-agent",
+   "version": "0.2.12",
+   "description": "Raindrop observability for Pi Agent — automatic tracing via subscriber or pi-coding-agent extension",
+   "keywords": [
+    "pi-package",
+    "raindrop",
+    "pi-agent",
+    "observability",
+    "tracing"
+   ],
+   "monthly": 11460,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/raindrop-ai/pi-agent",
+   "homepage": "https://www.raindrop.ai/docs/integrations/pi-agent/",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@astrofoundry/astrogate",
+   "version": "0.1.66",
+   "description": "Astrogate core: isolated agent workspaces with service agents, a foreman, and chat bridges, for the pi coding agent and Claude Code.",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 11435,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/astrofoundry/astrogate",
+   "homepage": "https://github.com/astrofoundry/astrogate#readme",
+   "license": "ISC",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@cortexkit/pi-antigravity-auth",
+   "version": "3.2.14",
+   "description": "Google Antigravity OAuth extension for pi - access Gemini and Claude models using Google credentials",
+   "keywords": [
+    "pi-package",
+    "google",
+    "antigravity",
+    "gemini",
+    "oauth",
+    "claude"
+   ],
+   "monthly": 11187,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/cortexkit/antigravity-auth",
+   "homepage": "https://github.com/cortexkit/antigravity-auth#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-coralbricks-provider",
+   "version": "1.0.51",
+   "description": "CoralBricks provider extension for pi - Access DeepSeek V4.1 Flash through the Coral Inference API",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "extension",
+    "provider",
+    "coralbricks",
+    "coral",
+    "ai",
+    "llm",
+    "glm",
+    "deepseek",
+    "deepseek"
+   ],
+   "monthly": 11142,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/Coral-Bricks-AI/pi-coralbricks-provider",
+   "homepage": "https://github.com/Coral-Bricks-AI/pi-coralbricks-provider#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@bacnh85/pi-selfskills",
+   "version": "0.4.0",
+   "description": "Pi extension for skill self-improvement — one skill_manage tool (list/read/patch/create/write/delete/restore) to patch gaps in loaded skills and create new ones, with a writable-root allowlist, SDK validation, and content-addressed backups.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "self-improvement",
+    "skills"
+   ],
+   "monthly": 11065,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "bacnh85",
+   "repository": "https://github.com/bacnh85/pi-extensions",
+   "homepage": "https://github.com/bacnh85/pi-extensions/tree/main/pi-selfskills",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "content"
+  },
+  {
+   "name": "@pi-kit/permissions",
+   "version": "0.5.0",
+   "description": "Allow/ask/deny guardrail extension for the Pi coding agent. No third-party runtime dependencies.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "pi-coding-agent",
+    "permissions",
+    "guardrails",
+    "tool-permissions",
+    "command-approval",
+    "policy"
+   ],
+   "monthly": 11001,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/j7an/pi-kit",
+   "homepage": "https://github.com/j7an/pi-kit/tree/main/packages/permissions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-markdown-preview",
+   "version": "0.29.2",
+   "description": "Rendered markdown + LaTeX preview for pi, with terminal, browser, and PDF output",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 10959,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "omacl",
+   "repository": "https://github.com/omaclaren/pi-markdown-preview",
+   "homepage": "https://github.com/omaclaren/pi-markdown-preview#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "content"
+  },
+  {
+   "name": "pi-crew",
+   "version": "0.11.59",
+   "description": "Pi extension for coordinated AI teams, workflows, worktrees, and async task orchestration",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "teams",
+    "agents",
+    "multi-agent",
+    "orchestration"
+   ],
+   "monthly": 10884,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "bom0792",
+   "repository": "https://github.com/baphuongna/pi-crew",
+   "homepage": "https://github.com/baphuongna/pi-crew#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "om-memory-system",
+   "version": "7.16.1",
+   "description": "Opinionated modular memory system for coding agents (OpenCode, Pi and Claude Code)",
+   "keywords": [
+    "omms",
+    "opencode",
+    "pi",
+    "memory",
+    "vector-database",
+    "ai",
+    "coding-agent",
+    "local",
+    "standalone",
+    "pi-package"
+   ],
+   "monthly": 10787,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/cmdaltctr/omms",
+   "homepage": "https://github.com/cmdaltctr/omms#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@narumitw/pi-firecrawl",
+   "version": "0.52.3",
+   "description": "Pi extension that exposes Firecrawl web scraping and crawling tools.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "firecrawl",
+    "scrape",
+    "crawl"
+   ],
+   "monthly": 10608,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/narumiruna/pi-extensions",
+   "homepage": "https://github.com/narumiruna/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "pi-autoresearch",
+   "version": "2.4.0",
+   "description": "Autonomous experiment loop for pi — run, measure, keep or discard. Inspired by karpathy/autoresearch.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "autoresearch",
+    "experiment",
+    "optimization",
+    "benchmark",
+    "coding-agent"
+   ],
+   "monthly": 10604,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/davebcn87/pi-autoresearch",
+   "homepage": "https://github.com/davebcn87/pi-autoresearch#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-posthorse",
+   "version": "0.10.75",
+   "description": "Posthorse: fresh context, same journey. No-summary context rollover for Pi, with sparse budget reminders, handoffs, notes, and history.",
+   "keywords": [
+    "context",
+    "pi-extension",
+    "pi-package",
+    "posthorse",
+    "rollover"
+   ],
+   "monthly": 10465,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/fitchmultz/pi-posthorse",
+   "homepage": "https://github.com/fitchmultz/pi-posthorse#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "billion-context-pi",
+   "version": "0.1.83",
+   "description": "One billion, not one million. Model-driven context management for the Pi coding agent.",
+   "keywords": [
+    "pi",
+    "acp",
+    "context",
+    "compression",
+    "context-management",
+    "llm",
+    "pi-package"
+   ],
+   "monthly": 10454,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "ranxianglei",
+   "repository": "https://github.com/ranxianglei/billion-context-pi",
+   "homepage": "https://github.com/ranxianglei/billion-context-pi",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-sandbox",
+   "version": "0.9.0",
+   "description": "OS-level sandboxing for pi with interactive permission prompts",
+   "keywords": [
+    "pi-package",
+    "pi-extension"
+   ],
+   "monthly": 10384,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/carderne/pi-sandbox",
+   "homepage": "https://github.com/carderne/pi-sandbox",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "pi-kiro-api",
+   "version": "0.3.1",
+   "description": "Kiro API-key provider for pi using KIRO_API_KEY. Vendors pi-kiro's streaming core (MIT) with no runtime dependencies.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "kiro",
+    "provider"
+   ],
+   "monthly": 10333,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "satiyap",
+   "repository": "https://github.com/satiyap/pi-kiro-api",
+   "homepage": "https://github.com/satiyap/pi-kiro-api#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@suwenguang/pi-feishu-bridge",
+   "version": "0.8.75",
+   "description": "Feishu/Lark bridge for the Pi coding agent — chat with Pi from Feishu or Lark",
+   "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "pi",
+    "feishu",
+    "lark",
+    "extension"
+   ],
+   "monthly": 10329,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/suveng/pi-feishu-bridge",
+   "homepage": "https://github.com/suveng/pi-feishu-bridge#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@srobroek/pi-beads-enforcer",
+   "version": "2.9.0",
+   "description": "Beads issue tracking: bd prime session context, shell gates on bd, git and gh commands, store pinning and the Beads skills.",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 10306,
+   "carries": [
+    "extensions",
+    "skills",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/srobroek/harness-plugins",
+   "homepage": "https://github.com/srobroek/harness-plugins#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@celljs/ta-edu",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: school education, an assistant for students, parents, teachers and class teachers, question cards with spaced review of mistakes",
+   "keywords": [
+    "pi-package",
+    "ta-industry"
+   ],
+   "monthly": 10288,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "dev"
+  },
+  {
+   "name": "oh-my-agent-pi",
+   "version": "27.1.6",
+   "description": "oh-my-agent skills for Pi",
+   "keywords": [
+    "pi-package",
+    "agent-skills",
+    "oh-my-agent"
+   ],
+   "monthly": 10254,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/first-fluke/oh-my-agent",
+   "homepage": "https://firstfluke.com/oh-my-agent",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "other"
+  },
+  {
+   "name": "@harms-haus/pi-cwd",
+   "version": "1.0.0",
+   "description": "pi-coding-agent extension: change working directory with /cwd <path>",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 10220,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "baharms",
+   "repository": "https://github.com/harms-haus/pi-cwd",
+   "homepage": "https://github.com/harms-haus/pi-cwd#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@narumitw/pi-sync",
+   "version": "0.72.2",
+   "description": "Pi extension that syncs Pi configuration through Git, WebDAV, Cloudflare R2, or S3-compatible storage.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "sync",
+    "r2",
+    "s3",
+    "webdav",
+    "nextcloud",
+    "synology",
+    "git",
+    "github",
+    "gitlab"
+   ],
+   "monthly": 10168,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/narumiruna/pi-extensions",
+   "homepage": "https://github.com/narumiruna/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@pi-stef/atlassian",
+   "version": "0.4.4",
+   "description": "Pi extension and CLI for verified Atlassian Jira and Confluence tools.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "atlassian",
+    "jira",
+    "confluence"
+   ],
+   "monthly": 10131,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "sfiorini",
+   "repository": "https://github.com/sfiorini/pi-stef",
+   "homepage": "https://sfiorini.github.io/pi-stef/packages/atlassian.html",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-cliproxyapi-provider",
+   "version": "0.16.42",
+   "description": "Pi provider package for CLIProxyAPI with automatic model discovery and models.dev enrichment.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "cliproxyapi",
+    "provider",
+    "models.dev"
+   ],
+   "monthly": 10075,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "0xrichardh",
+   "repository": "https://github.com/0xRichardH/pi-cliproxyapi-provider",
+   "homepage": "https://github.com/0xRichardH/pi-cliproxyapi-provider#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@agimon-ai/po-mesh",
+   "version": "0.0.2-alpha.208",
+   "description": "Host-neutral network election core and deterministic safety simulator.",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "developer-tools",
+    "network",
+    "pi-package",
+    "po",
+    "typescript"
+   ],
+   "monthly": 10048,
+   "carries": [],
+   "publisher": "agiflow-ai",
+   "repository": "https://github.com/AgiFlow/po",
+   "homepage": "https://agimon.ai",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@devflow-tools/claude-code-plugin",
+   "version": "0.21.1",
+   "description": "Claude Code hooks and skills for the DevFlow development intelligence runtime.",
+   "keywords": [
+    "pi-package",
+    "skills",
+    "development",
+    "context",
+    "knowledge-base"
+   ],
+   "monthly": 9845,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "shilongfei",
+   "repository": "https://github.com/shilongfeicool/dev-flow",
+   "homepage": "https://github.com/shilongfeicool/dev-flow#readme",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "dev"
+  },
+  {
+   "name": "@narumitw/pi-lsp",
+   "version": "0.49.14",
+   "description": "Pi extension that exposes configurable, language-agnostic LSP tools through a shared runner.",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "lsp",
+    "language-server-protocol",
+    "configurable",
+    "lint",
+    "diagnostics",
+    "code-action"
+   ],
+   "monthly": 9755,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/narumiruna/pi-extensions",
+   "homepage": "https://github.com/narumiruna/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-herdsman",
+   "version": "0.59.1",
+   "description": "Asynchronous Pi subagents and agent fleet orchestration for parallel coding agents with nested delegation, background work, and supervision in herdr.",
+   "keywords": [
+    "agent-fleet",
+    "agent-orchestration",
+    "agents",
+    "ai-agents",
+    "background-agents",
+    "coding-agent-orchestration",
+    "coding-agents",
+    "delegation",
+    "herdr",
+    "multi-agent",
+    "multi-agent-coding",
+    "nested-agents"
+   ],
+   "monthly": 9746,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/boadij/pi-herdsman",
+   "homepage": "https://github.com/boadij/pi-herdsman#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-background",
+   "version": "0.4.18",
+   "description": "Lets Pi run long commands in the background and wakes it when they finish, so it never blocks or hangs",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "background",
+    "jobs",
+    "timeout"
+   ],
+   "monthly": 9740,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "pringled",
+   "repository": "https://github.com/pringled/pi-extensions",
+   "homepage": "https://github.com/pringled/pi-extensions/tree/main/packages/pi-background#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "@amaster.ai/pi-video-gen",
+   "version": "0.1.47",
+   "description": "Pi extension for direct video-model clips, recoverable mixed-shot rendering, and local concat, FFmpeg timeline or editable HyperFrames (default) / Remotion composition with subtitles and QC.",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "extension",
+    "video-generation",
+    "seedance",
+    "volcengine",
+    "ark",
+    "kling",
+    "agentic-video",
+    "hyperframes",
+    "remotion"
+   ],
+   "monthly": 9722,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "2betop",
+   "repository": "https://github.com/TGYD-helige/pi",
+   "homepage": "https://github.com/TGYD-helige/pi#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "content"
+  },
+  {
+   "name": "pi-llama-cpp",
+   "version": "0.25.0",
+   "description": "Pi extension for llama.cpp integration. Supports multiple router/single/legacy/llama-swap servers.",
+   "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "llama-cpp"
+   ],
+   "monthly": 9639,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "gsanhueza",
+   "repository": "https://github.com/gsanhueza/pi-llama-cpp",
+   "homepage": "https://github.com/gsanhueza/pi-llama-cpp#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@introspection-ai/operator",
+   "version": "0.5.7",
+   "description": "The Introspection Operator: a Recipe and skills that build an agent with its owner (brainstorm, draft and review).",
+   "keywords": [
+    "agent-skills",
+    "introspection",
+    "operator",
+    "recipe",
+    "pi-package"
+   ],
+   "monthly": 9589,
+   "carries": [
+    "extensions",
+    "skills",
+    "prompts"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/introspection-org/introspection-operator",
+   "homepage": "https://github.com/introspection-org/introspection-operator#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "dev"
+  },
+  {
+   "name": "pi-aia-asf",
+   "version": "0.25.0",
+   "description": "Ai Applied Agentic Software Factory — codifies the full software development flow: intake, research, spec capture, adversarial analysis, planning with approval gates, test-first implementation, and release. Requires pi-vigilant, pi-smart-web-search, pi-sm",
+   "keywords": [
+    "pi-package",
+    "software-factory",
+    "asf",
+    "specs",
+    "planning"
+   ],
+   "monthly": 9556,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "bruno_aia",
+   "repository": "https://github.com/brunoj/pi-aia-asf",
+   "homepage": "https://github.com/brunoj/pi-aia-asf#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "research"
+  },
+  {
+   "name": "@amaster.ai/pi-computer-use",
+   "version": "0.1.47",
+   "description": "Cross-platform computer-use tools for Pi desktop automation",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "extension",
+    "computer-use",
+    "desktop",
+    "automation",
+    "cua-driver",
+    "mcp"
+   ],
+   "monthly": 9458,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "2betop",
+   "repository": "https://github.com/TGYD-helige/pi",
+   "homepage": "https://github.com/TGYD-helige/pi#readme",
+   "license": "Apache-2.0",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@celljs/ta-earth",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: Block Earth, an open world of blocks whose ground is the real earth; a place searched or where you are becomes blocks to walk, mine and build, your island kept, your Ta at work there",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 9413,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "dev"
+  },
+  {
+   "name": "@celljs/ta-creator",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: a channel of content without showing your face, hot topics of your field found three times a day, videos and posts made for each platform, reviewed on your phone and published for you once passed",
+   "keywords": [
+    "pi-package",
+    "ta-industry"
+   ],
+   "monthly": 9402,
+   "carries": [
+    "skills"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "skill",
+   "category": "content"
+  },
+  {
+   "name": "pi-note",
+   "version": "0.70.0",
+   "description": "Persistent pinote tasks, Markdown handoffs, and task status for Pi",
+   "keywords": [
+    "pi-package",
+    "tasks",
+    "notes"
+   ],
+   "monthly": 9316,
+   "carries": [
+    "extensions"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/kvidzibo/pinote",
+   "homepage": "https://github.com/kvidzibo/pinote/tree/main/pi#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@kontextmind/kxm",
+   "version": "0.7.222",
+   "description": "KXM local-first multi-agent orchestration and operator dashboard",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "agent-skills",
+    "multi-agent",
+    "webhooks",
+    "workflow-automation",
+    "claude-code-plugin",
+    "mcp"
+   ],
+   "monthly": 9241,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "onesmartguy",
+   "repository": "https://github.com/kontextmind/kxm",
+   "homepage": "https://github.com/kontextmind/kxm#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "productivity"
+  },
+  {
+   "name": "@celljs/ta-play",
+   "version": "4.67.0",
+   "description": "A pi package for Ta: games in replies, made for the one who plays, played alone or together in a group chat",
+   "keywords": [
+    "pi-package"
+   ],
+   "monthly": 9188,
+   "carries": [
+    "extensions",
+    "skills"
+   ],
+   "publisher": "muxiangqiu",
+   "repository": "https://github.com/cellbang/cell",
+   "homepage": "https://github.com/cellbang/ta",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  },
+  {
+   "name": "@herbertgao/pi-extensions",
+   "version": "2026.12.15",
+   "description": "Aggregate installer for HerbertGao-maintained Pi extensions.",
+   "keywords": [
+    "extensions",
+    "pi",
+    "pi-extension",
+    "pi-package"
+   ],
+   "monthly": 9169,
+   "carries": [
+    "extensions",
+    "skills",
+    "themes"
+   ],
+   "publisher": "GitHub Actions",
+   "repository": "https://github.com/HerbertGao/pi-extensions",
+   "homepage": "https://github.com/HerbertGao/pi-extensions#readme",
+   "license": "MIT",
+   "kind": "plugin",
+   "category": "other"
+  }
+ ]
+}

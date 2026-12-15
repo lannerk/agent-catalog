@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "updated": "2026-12-15",
+  "about": "sha256 values PiEv checked for ACP registry binaries that the registry gives no checksum for. PiEv uses a value only for exactly that agent, platform and download address, and only when the address is https on the named host. When the registry moves on to a newer version, PiEv installs the newest version pinned here. How each was checked is in `checked`.",
+  "pins": [
+    {
+      "id": "cursor",
+      "platform": "windows-x86_64",
+      "version": "2026.12.10",
+      "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/windows/x64/agent-cli-package.zip",
+      "host": "downloads.cursor.com",
+      "sha256": "08e09455787ce33d6acde2095e7ebb6f815f0c46028cb99c97c5a9a59da1e39d",
+      "checked": {
+        "date": "2026-12-15",
+        "bytes": 72704932,
+        "how": "Downloaded on the PiEv dev machine (Windows 11) with curl from the address in the ACP registry (cursor 2026.12.10); size matches the server's Content-Length; Last-Modified Thu, 10 Dec 2026 20:37:49 GMT. Unpacked: dist-package\\node.exe carries a valid OpenJS Foundation Authenticode signature; Cursor's own files carry no signature. cursor-agent.cmd acp answered ACP initialize (authMethods: cursor_login)."
+      }
+    },
+    {
+      "id": "cursor",
+      "platform": "windows-aarch64",
+      "version": "2026.12.10",
+      "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/windows/arm64/agent-cli-package.zip",
+      "host": "downloads.cursor.com",
+      "sha256": "0e29c5030c7151e4835ab76a763731d46bdebf6f3589967f13db59fe119977b6",
+      "checked": {
+        "date": "2026-12-15",
+        "bytes": 70450530,
+        "how": "Downloaded on the PiEv dev machine with curl from the address in the ACP registry (cursor 2026.12.10); size matches the server's Content-Length; Last-Modified Thu, 10 Dec 2026 20:37:50 GMT. Not run (no ARM64 machine)."
+      }
+    }
+  ]
+}

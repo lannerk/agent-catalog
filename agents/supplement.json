@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "updated": "2026-12-15",
+  "about": "PiEv supplement to the ACP registry (https://cdn.agentclientprotocol.com/registry/v1/latest/registry.json). Same agent format; an id that the official registry has is ignored here. An entry is added only when (1) the vendor's own docs describe its ACP mode, (2) it can be pinned (npm version, or a binary with a checksum in agents/checksums.json), and (3) PiEv ran its ACP initialize on a dev machine (see `checked`). `local` lists agents PiEv does not install (no package it can pin): PiEv finds the program on this computer or lets the user pick it. Format: T-0363 in the PiEv repo.",
+  "display": {
+    "qoder": {
+      "zh": "Qoder（国际版）",
+      "en": "Qoder (International)"
+    },
+    "qoder-cn": {
+      "zh": "Qoder（国内版）",
+      "en": "Qoder (China)"
+    },
+    "trae-cli": {
+      "zh": "TRAE CLI（国内版）",
+      "en": "TRAE CLI (China)"
+    }
+  },
+  "agents": [
+    {
+      "id": "qoder-cn",
+      "name": "Qoder CLI CN",
+      "version": "1.1.113",
+      "description": "Qoder's coding agent for the China site (qoder.com.cn); its account is separate from the international Qoder.",
+      "website": "https://help.aliyun.com/zh/lingma/what-is-qoder-cli-cn",
+      "authors": [
+        "Qoder AI"
+      ],
+      "license": "proprietary",
+      "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qoder.svg",
+      "distribution": {
+        "npx": {
+          "package": "@qodercn-ai/qoderclicn@1.1.113",
+          "args": [
+            "--acp"
+          ]
+        }
+      },
+      "checked": {
+        "date": "2026-12-15",
+        "how": "PiEv dev machine (Windows 11): npm install @qodercn-ai/qoderclicn@1.1.113, qoderclicn --acp, ACP initialize",
+        "agentInfo": {
+          "name": "qoder-cli-cn",
+          "title": "Qoder CLI CN",
+          "version": "1.1.113"
+        },
+        "authMethods": [
+          {
+            "id": "qoderclicn-login",
+            "name": "Use qoderclicn login"
+          }
+        ],
+        "token_env": "QODERCN_PERSONAL_ACCESS_TOKEN",
+        "docs": [
+          "https://help.aliyun.com/zh/lingma/qoder-cli-cn-get-started-quickly",
+          "https://help.aliyun.com/zh/lingma/what-is-qoder-cli-cn"
+        ]
+      }
+    }
+  ],
+  "local": [
+    {
+      "id": "trae-cli",
+      "name": "TRAE CLI",
+      "description": "TRAE's command-line coding agent (China site, trae.cn). Only TRAE Enterprise accounts can use it. PiEv does not install it; install it from TRAE's site, then PiEv finds it.",
+      "authors": [
+        "TRAE (ByteDance)"
+      ],
+      "website": "https://docs.trae.cn/cli",
+      "install_url": "https://docs.trae.cn/cli",
+      "icon": null,
+      "programs": [
+        "traecli",
+        "trae-cli"
+      ],
+      "args": [
+        "acp",
+        "serve"
+      ],
+      "paths": [
+        "%LOCALAPPDATA%\\trae-cli\\bin\\traecli.exe",
+        "%LOCALAPPDATA%\\trae-cli\\bin\\trae-cli.exe"
+      ],
+      "needs": {
+        "zh": "要 TRAE 企业版账号；装好后 PiEv 自动找到",
+        "en": "Needs a TRAE Enterprise account; PiEv finds it once installed"
+      },
+      "checked": {
+        "date": "2026-12-15",
+        "how": "ACP command `traecli acp serve` from TRAE's CLI docs (docs.trae.cn/cli) and acpx's built-in entry; default install folder read from the official install script https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae-cli/install.ps1 ($env:LOCALAPPDATA\\trae-cli\\bin, which also copies trae-cli.exe to traecli.exe). Not run: no TRAE Enterprise account on the dev machine."
+      }
+    }
+  ],
+  "not_listed": [
+    {
+      "name": "WorkBuddy",
+      "why": {
+        "zh": "还没有 ACP 接口",
+        "en": "No ACP interface yet"
+      }
+    },
+    {
+      "name": "TRAE CLI（国际版）",
+      "why": {
+        "zh": "没查到国际版的命令行",
+        "en": "No international command-line version found"
+      }
+    }
+  ]
+}

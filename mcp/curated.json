@@ -4,6 +4,10 @@
     {
       "name": "com.microsoft/microsoft-learn-mcp",
       "title": "Microsoft Learn",
+      "publisher": {
+        "name": "Microsoft",
+        "source": "https://github.com/MicrosoftDocs/mcp"
+      },
       "verified": {
         "date": "2026-10-31",
         "with": [
@@ -20,6 +24,10 @@
     {
       "name": "com.browser-use/browser-use",
       "title": "browser-use",
+      "publisher": {
+        "name": "Browser Use",
+        "source": "https://github.com/browser-use/browser-use"
+      },
       "verified": {
         "date": "2026-11-13",
         "with": [
@@ -65,6 +73,10 @@
     {
       "name": "io.github.Comfy-Org/comfy-mcp",
       "title": "ComfyUI",
+      "publisher": {
+        "name": "Comfy Org",
+        "source": "https://github.com/Comfy-Org/comfy-mcp"
+      },
       "verified": {
         "date": "2026-12-13",
         "with": [
@@ -107,6 +119,10 @@
     {
       "name": "org.comfy/cloud",
       "title": "Comfy Cloud",
+      "publisher": {
+        "name": "Comfy Org",
+        "source": "https://docs.comfy.org/agent-tools/mcp"
+      },
       "verified": {
         "date": "2026-12-13",
         "with": [
@@ -157,6 +173,10 @@
     {
       "name": "org.blender.lab/mcp",
       "title": "Blender",
+      "publisher": {
+        "name": "Blender Lab (Blender Foundation)",
+        "source": "https://projects.blender.org/lab/blender_mcp"
+      },
       "verified": {
         "date": "2026-12-13",
         "with": [

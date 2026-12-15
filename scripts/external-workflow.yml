@@ -1,0 +1,38 @@
+# Weekly snapshots of the outside catalogs the PiEv market lists (scripts/build_external.mjs; T-0364 in the PiEv repo):
+# pi/packages.json (Pi's package catalog, top 300 by last month's downloads) and mcp/registry.json (the official
+# MCP Registry, slimmed, from this repo's mirror). Commits only when they changed.
+name: external
+
+on:
+  schedule:
+    - cron: "41 20 * * 0" # Monday 04:41 Asia/Shanghai
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: external
+  cancel-in-progress: false
+
+jobs:
+  snapshots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Build
+        run: node scripts/build_external.mjs
+      - name: Commit
+        run: |
+          git add pi/packages.json mcp/registry.json
+          if git diff --cached --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git -c user.name=agent-catalog-sync -c user.email=agent-catalog-sync@users.noreply.github.com \
+            commit -q -m "external: weekly snapshots of the Pi package catalog and the MCP Registry"
+          git push -q origin HEAD:main
