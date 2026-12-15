@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "note": "服务商收哪几种协议（PiEv T-0373）：chat＝OpenAI Chat Completions，responses＝OpenAI Responses，anthropic＝Anthropic Messages。每一种写官方的根地址（宿主的模型网关按它转）和官方文档链接；tidy 是转之前要不要照这家的兼容表整理一道。没登记的服务商当作只收 chat（Pi 原本就这么接）。外部 Agent 里只发 Responses 的（Codex）只能用登记了 responses 的服务商。目录仓 catalog/provider-protocols.json 与 PiEv 随包这份逐字节相同。",
+ "checked": "2026-12-15",
+ "providers": {
+  "deepseek": {
+   "name": "DeepSeek",
+   "protocols": {
+    "chat": { "base": "https://api.deepseek.com/v1", "doc": "https://api-docs.deepseek.com/zh-cn/" },
+    "responses": { "base": "https://api.deepseek.com", "doc": "https://api-docs.deepseek.com/zh-cn/guides/responses_api", "tidy": "deepseek" },
+    "anthropic": { "base": "https://api.deepseek.com/anthropic", "doc": "https://api-docs.deepseek.com/zh-cn/guides/anthropic_api" }
+   }
+  },
+  "openai": {
+   "name": "OpenAI",
+   "protocols": {
+    "chat": { "base": "https://api.openai.com/v1", "doc": "https://platform.openai.com/docs/api-reference/chat" },
+    "responses": { "base": "https://api.openai.com/v1", "doc": "https://platform.openai.com/docs/api-reference/responses" }
+   }
+  }
+ }
+}
