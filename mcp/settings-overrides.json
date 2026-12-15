@@ -16,17 +16,17 @@
             "en": "Where comfy is"
           },
           "description": {
-            "zh": "不填就用 PATH 里的 comfy。ComfyUI 装在虚拟环境或别的地方时，填 comfy 程序的完整路径。",
-            "en": "Leave empty to use comfy from PATH. If ComfyUI lives in a virtualenv or elsewhere, give the full path to the comfy program."
+            "zh": "选填。不填就用它启动环境里的 comfy（随 PiEv 装的这条自带）；想用别处的 comfy 时填完整路径，填了就以填的为准。",
+            "en": "Optional. Empty uses the comfy in its own launch environment (bundled with the PiEv entry); give a full path to use another comfy — a filled-in path wins."
           },
           "source": "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/src/comfy_mcp/server.py#L262",
           "required_when": {
-            "zh": "PATH 里没找到 comfy 时必填",
-            "en": "Required when comfy is not on PATH"
+            "zh": "启动参数没带上 comfy-cli、PATH 里也找不到 comfy 时才要填",
+            "en": "Needed only when the launch arguments don’t bring comfy-cli and comfy is not on PATH"
           },
           "help": {
-            "zh": "它的工具都经 comfy 程序（comfy-cli）去连 ComfyUI；不填就找 PATH 里的 comfy。ComfyUI 装在虚拟环境或别的地方时，填那个 comfy 程序的完整路径（点「选…」挑）。",
-            "en": "Its tools reach ComfyUI through the comfy program (comfy-cli); empty means comfy from PATH. If ComfyUI lives in a virtualenv or elsewhere, give the full path to that comfy program (use “Browse…”)."
+            "zh": "它的工具都经 comfy 程序（comfy-cli）去连 ComfyUI。README：「server runs whichever comfy binary your PATH (or COMFY_BIN) resolves to」。随 PiEv 装的这条用 uvx 起、comfy-cli 跟它一起装好，不用填；只有想换成你自己装的 comfy（比如 ComfyUI 的虚拟环境里那个）才填它的完整路径（点「选…」挑），填了 PiEv 会查这个文件在不在、版本够不够 1.14.0。",
+            "en": "Its tools reach ComfyUI through the comfy program (comfy-cli). README: “server runs whichever comfy binary your PATH (or COMFY_BIN) resolves to”. The PiEv entry starts it through uvx with comfy-cli installed alongside, so leave it empty; fill in a full path (use “Browse…”) only to use your own comfy (e.g. the one in ComfyUI’s virtualenv) — PiEv then checks that file exists and is 1.14.0 or newer."
           }
         },
         "COMFY_API_KEY": {
@@ -212,14 +212,29 @@
             "en": "The comfy program (comfy-cli 1.14.0 or newer) can be found on this computer"
           },
           "help": {
-            "zh": "它的工具都经这台电脑上的 comfy 程序（comfy-cli）去连 ComfyUI——连别的电脑时也一样，只是多带那台的地址。不填就找 PATH 里的 comfy；ComfyUI 装在虚拟环境或别的地方时，在下面「comfy 程序在哪」填完整路径。PiEv 检查时跑一次 comfy --version，低于 1.14.0 要先升级（pip install -U comfy-cli）。",
-            "en": "Its tools reach ComfyUI through the comfy program (comfy-cli) on this computer — also when ComfyUI runs elsewhere; then it just passes that address. Empty means comfy from PATH; if ComfyUI lives in a virtualenv or elsewhere, give the full path under “Where comfy is”. PiEv runs comfy --version when checking; below 1.14.0, upgrade first (pip install -U comfy-cli)."
+            "zh": "它的工具都经 comfy 程序（comfy-cli）去连 ComfyUI——连别的电脑时也一样，只是多带那台的地址。用的是 PATH（或「comfy 程序在哪」）找到的那个；填了就以填的为准。PiEv 检查时跑一次 comfy --version，低于 1.14.0 要先升级（pip install -U comfy-cli）。",
+            "en": "Its tools reach ComfyUI through the comfy program (comfy-cli) — also when ComfyUI runs elsewhere; then it just passes that address. It uses whichever comfy PATH (or “Where comfy is”) resolves to; a filled-in path wins. PiEv runs comfy --version when checking; below 1.14.0, upgrade first (pip install -U comfy-cli)."
           },
           "source": [
             "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/src/comfy_mcp/server.py#L262",
             "https://github.com/Comfy-Org/comfy-mcp/blob/v0.12.0/README.md#requirements"
           ],
-          "min_version": "1.14.0"
+          "min_version": "1.14.0",
+          "pinned_with": "comfy-cli",
+          "title_filled": {
+            "zh": "找得到你填的 comfy 程序（1.14.0 以上）",
+            "en": "The comfy program you gave can be found (1.14.0 or newer)"
+          },
+          "pinned": {
+            "title": {
+              "zh": "装好运行环境（uv）",
+              "en": "The runtime (uv) is installed"
+            },
+            "help": {
+              "zh": "它用 uvx 起，comfy-cli 跟它一起装进 uvx 的环境（启动参数里 --with comfy-cli==… 钉了版本），用的就是那个 comfy，不用你另外装。PiEv 只查 uv 找不找得到（系统的或 PiEv 装的那份）。2026-12-15 在 Windows 上核过：PATH 里没有 comfy 时，它调到的是 uvx 环境里那个 comfy（1.31.0）。",
+              "en": "It starts through uvx, and comfy-cli is installed into the same uvx environment (pinned by --with comfy-cli==… in its launch arguments), so it uses that comfy — nothing else to install. PiEv only checks that uv can be found (the system one or PiEv's own). Verified on Windows 2026-12-15: with no comfy on PATH it calls the comfy inside the uvx environment (1.31.0)."
+            }
+          }
         },
         {
           "id": "comfyui",
