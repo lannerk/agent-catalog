@@ -1,7 +1,7 @@
 {
   "format": 1,
   "updated": "2026-12-15",
-  "about": "The eight small categories of the PiEv market (plugins, skills, connectors; T-0364, after Trae's list). A source's own category is mapped first (`from_source`), then these rules: every word in `words` found in the name, description or keywords (whole words: the text is lower-cased and split on everything but letters, digits, + and #) scores one point for that category; the highest score wins, a tie goes to the earlier category; no score is `other`. `pins` fixes single entries by their key (kind:name). The same table runs in the snapshot script and in PiEv for live search results.",
+  "about": "The eight small categories of the PiEv market (plugins, skills, connectors; after Trae's list). A source's own category is mapped first (`from_source`), then these rules: every word in `words` found in the name, description or keywords (whole words: the text is lower-cased and split on everything but letters, digits, + and #) scores one point for that category; the highest score wins, a tie goes to the earlier category; no score is `other`. `pins` fixes single entries by their key (kind:name). The same table runs in the snapshot script and in PiEv for live search results.",
   "order": [
     "dev",
     "productivity",
