@@ -8,8 +8,8 @@
     "en": "PiEv styles · Texture"
   },
   "description": {
-    "zh": "PiEv 官方风格包：质感一族 24 套，只有颜色、字体和受限规则，没有脚本。",
-    "en": "Official PiEv styles: 24 texture styles. Colors, fonts and restricted rules only, no scripts."
+    "zh": "带材质的：胶片颗粒、纸张、金属、黄铜皮革、做旧印刷——拟物化、复古印刷、颗粒噪点、金属质感、蒸汽朋克等 8 种。想让界面有手感、带点怀旧的用它；「蒸汽朋克」只有深色。",
+    "en": "With material: film grain, paper, metal, brass and leather, aged print — Skeuomorphism, Vintage print, Grain, Metallic, Steampunk and more (8 kinds). For a tactile, slightly nostalgic interface; “Steampunk” is dark only."
   },
   "hosts": {
     "piev": {

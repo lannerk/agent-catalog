@@ -8,8 +8,8 @@
     "en": "PiEv styles · Elevation"
   },
   "description": {
-    "zh": "PiEv 官方风格包：层叠一族 21 套，只有颜色、字体和受限规则，没有脚本。",
-    "en": "Official PiEv styles: 21 elevation styles. Colors, fonts and restricted rules only, no scripts."
+    "zh": "靠阴影和层次分前后：卡片、纸张、折纸、纸雕、等距 2.5D 这些。想让面板和按钮像浮在纸上、主次一眼分清的用它；和「扁平」正相反——扁平不用阴影，这一包全靠阴影。7 种各 3 套，「暗黑叙事」只有深色。",
+    "en": "Depth from shadows and layers: cards, paper, origami, papercut, isometric 2.5D. For panels and buttons that sit on the page with a clear order; the opposite of Flat, which uses no shadows. 7 kinds, 3 each; “Noir” is dark only."
   },
   "hosts": {
     "piev": {

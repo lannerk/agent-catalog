@@ -8,8 +8,8 @@
     "en": "PiEv styles · Flat"
   },
   "description": {
-    "zh": "PiEv 官方风格包：扁平一族 33 套，只有颜色、字体和受限规则，没有脚本。",
-    "en": "Official PiEv styles: 33 flat styles. Colors, fonts and restricted rules only, no scripts."
+    "zh": "二维、不用阴影，靠颜色和网格分区：扁平、极简、瑞士、包豪斯、杂志编辑、孟菲斯、多巴胺等 11 种。想要干净、信息密的界面用它；同是平面，极简和瑞士最克制，多巴胺、孟菲斯、反设计最跳。",
+    "en": "Two-dimensional, no shadows, areas split by colour and grid: Flat, Minimalism, Swiss, Bauhaus, Editorial, Memphis, Dopamine and more (11 kinds). For a clean, dense interface; Minimalism and Swiss are the quietest, Dopamine, Memphis and Anti-design the loudest."
   },
   "hosts": {
     "piev": {

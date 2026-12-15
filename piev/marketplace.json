@@ -422,7 +422,11 @@
                 "fg": "#2e2418"
               }
             }
-          ]
+          ],
+          "description": {
+            "zh": "带材质的：胶片颗粒、纸张、金属、黄铜皮革、做旧印刷——拟物化、复古印刷、颗粒噪点、金属质感、蒸汽朋克等 8 种。想让界面有手感、带点怀旧的用它；「蒸汽朋克」只有深色。",
+            "en": "With material: film grain, paper, metal, brass and leather, aged print — Skeuomorphism, Vintage print, Grain, Metallic, Steampunk and more (8 kinds). For a tactile, slightly nostalgic interface; “Steampunk” is dark only."
+          }
         }
       }
     },
@@ -993,7 +997,11 @@
                 "fg": "#000000"
               }
             }
-          ]
+          ],
+          "description": {
+            "zh": "二维、不用阴影，靠颜色和网格分区：扁平、极简、瑞士、包豪斯、杂志编辑、孟菲斯、多巴胺等 11 种。想要干净、信息密的界面用它；同是平面，极简和瑞士最克制，多巴胺、孟菲斯、反设计最跳。",
+            "en": "Two-dimensional, no shadows, areas split by colour and grid: Flat, Minimalism, Swiss, Bauhaus, Editorial, Memphis, Dopamine and more (11 kinds). For a clean, dense interface; Minimalism and Swiss are the quietest, Dopamine, Memphis and Anti-design the loudest."
+          }
         }
       }
     },
@@ -1364,7 +1372,11 @@
                 "fg": "#191c22"
               }
             }
-          ]
+          ],
+          "description": {
+            "zh": "靠阴影和层次分前后：卡片、纸张、折纸、纸雕、等距 2.5D 这些。想让面板和按钮像浮在纸上、主次一眼分清的用它；和「扁平」正相反——扁平不用阴影，这一包全靠阴影。7 种各 3 套，「暗黑叙事」只有深色。",
+            "en": "Depth from shadows and layers: cards, paper, origami, papercut, isometric 2.5D. For panels and buttons that sit on the page with a clear order; the opposite of Flat, which uses no shadows. 7 kinds, 3 each; “Noir” is dark only."
+          }
         }
       }
     },
@@ -1733,7 +1745,11 @@
                 "fg": "#2e2740"
               }
             }
-          ]
+          ],
+          "description": {
+            "zh": "大圆角和柔和的投影，看着像软的：新拟态、粘土拟态、卡哇伊、卡通 3D、软 blob、丝绸等 7 种。想要亲和、不尖锐的界面用它。",
+            "en": "Big rounded corners and soft shadows that look squishy: Neumorphism, Claymorphism, Kawaii, Cartoon 3D, Blobby, Silk and more (7 kinds). For a friendly, gentle interface."
+          }
         }
       }
     },
@@ -1952,7 +1968,11 @@
                 "fg": "#1f2a4d"
               }
             }
-          ]
+          ],
+          "description": {
+            "zh": "磨砂、半透明的面板叠在彩色底上，背后的颜色会透出来：流畅设计、玻璃拟态、液态玻璃、千禧年 4 种。喜欢界面有通透感的用它。",
+            "en": "Frosted, translucent panels over a coloured canvas that shows through: Fluent, Glassmorphism, Liquid glass, Y2K (4 kinds). For a see-through feel."
+          }
         }
       }
     },
@@ -2424,7 +2444,11 @@
                 "fg": "#111111"
               }
             }
-          ]
+          ],
+          "description": {
+            "zh": "靠线条分区：粗描边、硬阴影、手绘线、模板喷绘——粗野、新粗野、柔和粗野、线稿、单线、涂鸦、镂空剪纸等 9 种。想要边界清楚、有点手作或张扬的用它；和「柔影」相反，不靠柔和的过渡。",
+            "en": "Areas split by lines: heavy outlines, hard shadows, hand-drawn strokes, stencil — Brutalism, Neo-brutalism, Soft brutalism, Line art, Monoline, Doodle, Cutout and more (9 kinds). For crisp edges with a handmade or bold feel; the opposite of Soft shadow."
+          }
         }
       }
     },
@@ -2764,7 +2788,11 @@
                 "fg": "#fdf4ff"
               }
             }
-          ]
+          ],
+          "description": {
+            "zh": "深色画布上的彩光和发光边：极光、赛博朋克、故障艺术、酸性、蒸汽波只有深色，全息、复古未来另有浅色。晚上用、想让屏幕有点氛围的用它；是这 8 包里最偏深色的一包。",
+            "en": "Coloured glow and lit edges on a dark canvas: Aurora, Cyberpunk, Glitch, Acid and Vaporwave are dark only; Holographic and Retrofuturism also come in light. For night use and some atmosphere; the most dark-leaning of the eight packs."
+          }
         }
       }
     },
@@ -2856,7 +2884,11 @@
                 "fg": "#1a1a2e"
               }
             }
-          ]
+          ],
+          "description": {
+            "zh": "像素风一种 3 套：零圆角、阶梯阴影、有限色板。想要老游戏机那种方块感的用它。",
+            "en": "One kind, 3 styles: no rounded corners, stepped shadows, a limited palette. For the blocky look of old game consoles."
+          }
         }
       }
     }

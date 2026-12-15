@@ -8,8 +8,8 @@
     "en": "PiEv styles · Outline"
   },
   "description": {
-    "zh": "PiEv 官方风格包：描边一族 27 套，只有颜色、字体和受限规则，没有脚本。",
-    "en": "Official PiEv styles: 27 outline styles. Colors, fonts and restricted rules only, no scripts."
+    "zh": "靠线条分区：粗描边、硬阴影、手绘线、模板喷绘——粗野、新粗野、柔和粗野、线稿、单线、涂鸦、镂空剪纸等 9 种。想要边界清楚、有点手作或张扬的用它；和「柔影」相反，不靠柔和的过渡。",
+    "en": "Areas split by lines: heavy outlines, hard shadows, hand-drawn strokes, stencil — Brutalism, Neo-brutalism, Soft brutalism, Line art, Monoline, Doodle, Cutout and more (9 kinds). For crisp edges with a handmade or bold feel; the opposite of Soft shadow."
   },
   "hosts": {
     "piev": {

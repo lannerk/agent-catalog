@@ -8,8 +8,8 @@
     "en": "PiEv styles · Pixel"
   },
   "description": {
-    "zh": "PiEv 官方风格包：像素一族 3 套，只有颜色、字体和受限规则，没有脚本。",
-    "en": "Official PiEv styles: 3 pixel styles. Colors, fonts and restricted rules only, no scripts."
+    "zh": "像素风一种 3 套：零圆角、阶梯阴影、有限色板。想要老游戏机那种方块感的用它。",
+    "en": "One kind, 3 styles: no rounded corners, stepped shadows, a limited palette. For the blocky look of old game consoles."
   },
   "hosts": {
     "piev": {
