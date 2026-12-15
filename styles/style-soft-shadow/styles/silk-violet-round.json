@@ -6,10 +6,6 @@
     "en": "Silk · Violet Round"
   },
   "family": "soft-shadow",
-  "tagline": {
-    "zh": "参考做法 甲（Trae）",
-    "en": "Reference A (Trae)"
-  },
   "shared": {
     "radius-xs": "5px",
     "radius-s": "9px",

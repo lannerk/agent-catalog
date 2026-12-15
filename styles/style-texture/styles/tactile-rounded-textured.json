@@ -6,10 +6,6 @@
     "en": "Tactile · Rounded Textured"
   },
   "family": "texture",
-  "tagline": {
-    "zh": "参考做法 甲（Trae）",
-    "en": "Reference A (Trae)"
-  },
   "shared": {
     "radius-xs": "4px",
     "radius-s": "6px",

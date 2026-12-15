@@ -6,10 +6,6 @@
     "en": "Acid Graphics · Magenta Rounded"
   },
   "family": "glow",
-  "tagline": {
-    "zh": "参考做法 甲（Trae）",
-    "en": "Reference A (Trae)"
-  },
   "shared": {
     "radius-xs": "2px",
     "radius-s": "4px",

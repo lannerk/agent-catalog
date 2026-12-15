@@ -6,10 +6,6 @@
     "en": "Neumorphism · Indigo Round"
   },
   "family": "soft-shadow",
-  "tagline": {
-    "zh": "参考做法 乙（豆包 db）",
-    "en": "Reference B (豆包 db)"
-  },
   "shared": {
     "radius-xs": "7px",
     "radius-s": "12px",

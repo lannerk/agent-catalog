@@ -6,10 +6,6 @@
     "en": "Paper UI · Orange Soft"
   },
   "family": "elevation",
-  "tagline": {
-    "zh": "参考做法 乙（豆包 db）",
-    "en": "Reference B (豆包 db)"
-  },
   "shared": {
     "radius-xs": "2px",
     "radius-s": "4px",

@@ -6,10 +6,6 @@
     "en": "Neo-Vintage · Orange Rounded"
   },
   "family": "flat",
-  "tagline": {
-    "zh": "参考做法 乙（豆包 db）",
-    "en": "Reference B (豆包 db)"
-  },
   "shared": {
     "radius-xs": "5px",
     "radius-s": "8px",
