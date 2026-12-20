@@ -17,8 +17,10 @@ Frey 与 PiEv 共用的目录仓：插件市场、精选 skills、MCP 服务器�
 | `catalog/agent-models.json` | PiEv 的外部 Agent 模型表（T-0366）：Claude Agent、Codex、Antigravity、OpenCode 自家的模型和思考档，**按 Agent＋模型写**，字段照 `models-facts.json`（`thinking_levels`、`limit.context`），每个模型带来源网址和核对日期；格式 `catalog/agent-models-1.schema.json`，提交前 `python3 scripts/check_agent_models.py catalog/agent-models.json catalog/agent-models-1.schema.json`。PiEv 随包一份（`apps/desktop/web/src/catalog/agent-models.json`，逐字节相同，自测核），打开单子／设置时来这里取一次新的 | 人手工 |
 | `catalog/models-dev.json` | PiEv 能力卡用的 models.dev 快照（T-0366 退回 9）：每个模型只留看图、附件、推理、调工具、上下文、输出上限、价格（`fields` 写次序）；键是「models.dev 服务商 id/模型 id」，`agent-models.json` 的 `models_dev` 指过来。PiEv 随包一份（逐字节相同），打开单子时随目录取一次新的。重做：`curl -fsSL https://models.dev/api.json -o api.json && node scripts/build_models_dev.mjs api.json catalog/models-dev.json <日期>` | 人手工 |
 | `catalog/provider-protocols.json` | PiEv 的服务商协议登记表（T-0373）：每家收哪几种协议（`chat`＝OpenAI Chat Completions、`responses`＝OpenAI Responses、`anthropic`＝Anthropic Messages），每种写官方根地址和文档链接，`tidy` 写转之前照哪份兼容表整理。PiEv 的模型网关照它把 Codex 的 Responses 请求转过去；没登记的服务商当作只收 `chat`。PiEv 随包一份（逐字节相同，自测核），打开单子时随目录取一次新的 | 人手工 |
+| `catalog/local-models.json` | 本地模型目录（Frey T-0209；格式两边审查席 12-15 定稿，`catalog/local-models.schema.json`）：对话、向量、重排、看图、OCR、语音识别、语音合成七类（决策模型不在这里，在上一行那份），每条的 GGUF 地址（钉提交号）、SHA-256、大小、上下文、看图与语音的 `mmproj`（12-20 Frey 开发席加，待对齐）、内存与显存、许可分级；同一类里按下载量排（Hugging Face 加魔搭，出草稿时的数）。`frey models local catalog --refresh` 读它，读宽、比随包的新才用。**与 Frey 仓 `src/frey/configs/local-models.json` 逐字节相同**（测试核）；PiEv 读同一份 | `local-models.yml` 每周出草稿，人审后手工并入 |
 | `*.schema.json` | 上面各文件的 JSON Schema | 人手工 |
 | `scripts/sync_mcp.py` / `test_sync_mcp.py` | 同步脚本（只用标准库，装了 jsonschema 就按官方 schema 核每条）与它的测试 | 人手工 |
+| `scripts/local_models.py` / `test_local_models.py` | 本地模型目录的草稿、检查与并入（只用标准库）与它的测试（录下来的回答） | 人手工 |
 | `scripts/build_models_facts.sh` / `check_models_facts.py` | 生成事实表（用 fork 自己 `frey/` 下的生成器、预设、修正与 schema）与提交前的检查（合 schema、至少 10 个预设 500 个模型） | 人手工 |
 
 ## MCP 服务器镜像
@@ -40,7 +42,18 @@ Frey 与 PiEv 共用的目录仓：插件市场、精选 skills、MCP 服务器�
 - **MCP 服务器**：在 Frey 里 `frey connectors add <注册表名>` 跑通（工具列得出来、调一个工具成功）后，往 `mcp/curated.json` 加一条，`connector` 照 Frey 写进 `~/.frey/connectors.toml` 的那一段抄（凭据不写）。
 - **插件**：兼容的直接推荐，不要求先真用一次（需求方 2026-11-13，Frey AD162 ④）。兼容＝插件包过 `strict` 校验、在 Frey 里 `frey plugins add` 装得上、`frey plugins list` 里它的各部分没有「不支持」。之后往对应的 `marketplace.json` 加一条（`name`、`source`、`description`、`version`、`category`、`policy`；要置顶加 `tags: ["recommended"]`）。`frey/marketplace.json` 里的条目就是 Frey 的**精选**：装时不带「来源未验证」，`plugins.allow_third_party` 关着也能装（T-0132）。别人仓里的插件钉 `sha` 指过去（整个仓就是一个插件用 `github`，仓里的一个子目录用 `git-subdir`），不拷进本仓。
 
+- **本地模型**：每周一 `local-models.yml` 出一份草稿（Actions 的产物 `local-models-draft`：`local-models.draft.json`、`review.md`、`review.json`）；也可以本地 `python3 scripts/local_models.py draft --out draft [--repo chat=<owner>/<name> …]`。读 `review.md`：改过的副本（abliterated、uncensored 这类）、许可写成 conditional 的、文件挑得不对的，在草稿里改或不要；`recommended` 只给开放许可、自己愿意推荐的；然后 `python3 scripts/local_models.py promote draft/local-models.draft.json --pick <id> … --into catalog/local-models.json`，先在 Frey 仓改随包那份，再推到这里。语音识别一类只列不装（llama.cpp 的服务端只在 `/v1/realtime` 上转写）；语音合成要有编解码器（`mmproj`）才进可装的。
+
 改完本地跑一次 `python3 scripts/test_sync_mcp.py`（装了 jsonschema 才会核 schema）。
+
+## 跟版本
+
+钉了版本的条目不追每一次提交；要升的时候把「加一条」那几样重新过一遍，再改钉的版本：
+
+- `mattpocock-skills`（插件）：只跟它的小版本号（1.3 → 1.4 这种）；周一更新这个仓时看一眼它 `.claude-plugin/plugin.json` 的 `version`（Frey T-0237）。
+- `forma`（技能）与 `io.github.wrong-nebula/forma`（MCP）：**升之前重核许可和命令**——它开仓三天内许可从 MIT 改成了 GPL-3.0，早先文档里的 `npx -y forma-3d-mcp` 也装不上（npm 上没有这个包，只是 `forma-3d` 里的一个命令）（Frey T-0238）。
+- `org.blender/mcp-server`：跟 Blender Lab 的发布标签；它不在 PyPI 上，PyPI 上同名的 `blender-mcp` 是社区那个，别换成它（Frey T-0238）。
+- `ponytail`（技能，只取 `skills/ponytail` 一个目录）：不追每一次提交；升之前先看它改了什么，再用 Frey 的 24 题常设评测开和不开各跑一遍（`frey eval run --suite core --model deepseek-flash`，开的那遍 `--home-from` 一个只装了它的 home），通过率不掉才改钉的提交，描述里的数跟着换（Frey T-0255）。dev-win 上按 git 地址装时 `git fetch` 60 秒没动静，改用 GitHub 的 zip（`https://codeload.github.com/DietrichGebert/ponytail/zip/<提交> --skill ponytail`）装上的，两条路装的是同一个 `SKILL.md`。
 
 ## 维护
 

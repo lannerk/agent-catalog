@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-11-08",
+ "version": "2026-12-20",
  "runtimes": {
   "llama.cpp": {
    "version": "b12182",
@@ -15,6 +15,36 @@
      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/llama-b12182-bin-ubuntu-x64.tar.gz",
      "size": 23058802,
      "sha256": "c1dbfdb9cbef7ee50b6ab08142d6424184d68b242906837770439ed118c57d99",
+     "binary": "llama-b12182/llama-server"
+    },
+    "linux-x86_64-cuda13": {
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/llama-b12182-bin-ubuntu-cuda-13.5-x64.tar.gz",
+     "size": 169728079,
+     "sha256": "1adbefcf3f415de64d390a2a2fbb26d82bc7a91d3f9ae010dda877780e01efa0",
+     "binary": "llama-b12182/llama-server"
+    },
+    "linux-x86_64-cuda13+cudart": {
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/cudart-llama-b12182-bin-ubuntu-cuda-13.5-x64.tar.gz",
+     "size": 444078803,
+     "sha256": "bdf0bfea6e8686a54bd322a3b466b0f71dc92f5caeb90ee8af34751c96c66547",
+     "binary": "cudart-llama-b12182-bin-ubuntu-cuda-13.5-x64/libcudart.so.13"
+    },
+    "linux-x86_64-cuda12": {
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/llama-b12182-bin-ubuntu-cuda-12.8-x64.tar.gz",
+     "size": 188176289,
+     "sha256": "3493e2462532094eba7e5c6c06a02a66ea1c29fb43c5acea8329378e61a437ab",
+     "binary": "llama-b12182/llama-server"
+    },
+    "linux-x86_64-cuda12+cudart": {
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/cudart-llama-b12182-bin-ubuntu-cuda-12.8-x64.tar.gz",
+     "size": 594373636,
+     "sha256": "18b4e7da34cde7b87a2857dfa835c3bb7d959663135a7a70c01f77bd09827cac",
+     "binary": "cudart-llama-b12182-bin-ubuntu-cuda-12.8-x64/libcudart.so.12"
+    },
+    "linux-x86_64-vulkan": {
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/llama-b12182-bin-ubuntu-vulkan-x64.tar.gz",
+     "size": 35871160,
+     "sha256": "48e5be53921e4213991b6210727941f8a0645c75099d6e1594a126d6d5428fcf",
      "binary": "llama-b12182/llama-server"
     },
     "linux-aarch64": {
@@ -39,6 +69,36 @@
      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/llama-b12182-bin-win-cpu-x64.zip",
      "size": 24749504,
      "sha256": "e068c483e2ea97bf09121ec0bbe085bd43470bb67d9062c7c66162164aea5834",
+     "binary": "llama-server.exe"
+    },
+    "windows-x86_64-cuda13": {
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/llama-b12182-bin-win-cuda-13.5-x64.zip",
+     "size": 170769158,
+     "sha256": "e844fe053d25e33b944012214efff82034eda49563e45fe265f203b4062d5da7",
+     "binary": "llama-server.exe"
+    },
+    "windows-x86_64-cuda13+cudart": {
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/cudart-llama-bin-win-cuda-13.5-x64.zip",
+     "size": 426314199,
+     "sha256": "c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba",
+     "binary": "cudart64_13.dll"
+    },
+    "windows-x86_64-cuda12": {
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/llama-b12182-bin-win-cuda-12.4-x64.zip",
+     "size": 288724848,
+     "sha256": "c4b42361400222d3b49a2bcdcd44bebcc0f0a98ccc38e17ee4928ba93c7b2650",
+     "binary": "llama-server.exe"
+    },
+    "windows-x86_64-cuda12+cudart": {
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/cudart-llama-bin-win-cuda-12.4-x64.zip",
+     "size": 391443627,
+     "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+     "binary": "cudart64_12.dll"
+    },
+    "windows-x86_64-vulkan": {
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12182/llama-b12182-bin-win-vulkan-x64.zip",
+     "size": 37709766,
+     "sha256": "f75238d0cbd2a9e1ff66074ae368246f5bf91c8f6cd8c1f78b3bc6f6f3a1aa8f",
      "binary": "llama-server.exe"
     },
     "windows-aarch64": {
@@ -598,6 +658,17 @@
     "class": "open"
    },
    "note": "Decision Index 54.81 (flash)"
+  },
+  {
+   "id": "clef-2",
+   "name": "Clef 2 (Cloudflare, 2026-12)",
+   "how": "llama serve -hf ggml-org/Clef-2-GGUF (Q4_K_M 33.0 GB and its projector mmproj-Clef-2-Q8_0.gguf 0.61 GB), on a llama.cpp with ggml-org/llama.cpp#34533 — newer than b12182, which this catalog pins: then frey decision set <service>",
+   "license": {
+    "id": "Apache-2.0",
+    "url": "https://huggingface.co/Cloudflare/clef-2",
+    "class": "open"
+   },
+   "note": "base Qwen/Qwen4-35B-A3B (35B, 3B active), probabilities for each option, reads images; about 42 GB of memory with the Q4_K_M (some parts kept at BF16), more than a usual 35B-A3B Q4_K_M; its Python bounds input at 16,384 tokens by default (the card), the GGUF says 1,048,576; not recommended (not measured)"
   },
   {
    "id": "any",

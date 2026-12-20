@@ -24,6 +24,66 @@
         "with": ["frey 0.9.3 pre-release (2026-11-01 build)"],
         "commit": "4f6a46c6dc325d40ab268c93e25c7b96676ebccd"
       }
+    },
+    {
+      "name": "lark-shared",
+      "description": "Feishu / Lark's official CLI skills — 25 of them (calendar, docs, sheets, Base, IM, mail, tasks, approval, wiki, meetings and more), from larksuite/cli at a pinned commit; add them all with `frey skills add <source> --all`. They drive the `lark-cli` program: install it first (npm install -g @larksuite/cli) and sign in with it. The skills declare it (requires.bins), so Frey writes its path into the skill list, or says it is not installed.",
+      "source": "https://github.com/larksuite/cli.git#c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
+      "path": "skills/lark-shared",
+      "license": "MIT",
+      "verified": {
+        "date": "2026-11-27",
+        "with": ["frey 0.9.3 pre-release (T-0202: all 25 installed with frey skills add --all; lark-cli itself not signed in)"],
+        "commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2"
+      }
+    },
+    {
+      "name": "wecomcli-shared",
+      "description": "WeCom's official CLI skills — 15 of them (contacts, calendar, docs, smart sheets, meetings, messages, to-dos, mail, drive and more), from WecomTeam/wecom-cli at a pinned commit; add them all with `frey skills add <source> --all`. They drive the `wecom-cli` program (npm install -g @wecom/cli), which needs a WeCom bot's ID and secret (wecom-cli auth init).",
+      "source": "https://github.com/WecomTeam/wecom-cli.git#078e7e10c2c815734892d60b915f155d39e6687b",
+      "path": "skills/wecomcli-shared",
+      "license": "MIT",
+      "verified": {
+        "date": "2026-11-27",
+        "with": ["frey 0.9.3 pre-release (T-0204: all 15 installed with frey skills add --all; wecom-cli itself not signed in)"],
+        "commit": "078e7e10c2c815734892d60b915f155d39e6687b"
+      }
+    },
+    {
+      "name": "dws",
+      "description": "DingTalk's official workspace CLI as one skill (dws: calendar, chat, contacts, docs, drive, AI tables, to-dos, mail, minutes, wiki and more), from DingTalk-Real-AI/dingtalk-workspace-cli at a pinned commit. The source ends in @dws for this combined skill; the repository's 16 per-product dingtalk-* skills say the same in smaller parts — `--all` adds those too, which only lengthens the skill list. It drives the `dws` program (the project's releases), which needs the organisation's DingTalk administrator to authorise it.",
+      "source": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli.git#f621116eb9d4660f556bfeb6404f1a5f3130f973@dws",
+      "path": "skills/mono",
+      "license": "Apache-2.0",
+      "verified": {
+        "date": "2026-11-27",
+        "with": ["frey 0.9.3 pre-release (T-0204: installed with frey skills add, the repository's 17 skills with --all; dws itself not authorised)"],
+        "commit": "f621116eb9d4660f556bfeb6404f1a5f3130f973"
+      }
+    },
+    {
+      "name": "forma",
+      "description": "Forma (wrong-nebula/forma, GPL-3.0): a small headless 3D solid-modelling engine for agents — parts described in a short pipe language, exported as GLB, STEP, 3MF, STL or OBJ with a preview image. The skill runs it with npx (package forma-3d, Node.js 18+); its own text calls the latest forma-3d on npm, which the commit pinned here does not hold back. A new project (opened 2026-12-02, one maintainer); its speed and pass-rate figures are its author's own. Not Blender: no sculpting, animation or materials. Its MCP server is in the connectors list too (io.github.wrong-nebula/forma).",
+      "source": "https://github.com/wrong-nebula/forma.git#5cecae80d791c63d0e9524996b51a3183d6f472c",
+      "path": ".",
+      "license": "GPL-3.0",
+      "verified": {
+        "date": "2026-12-05",
+        "with": ["frey 0.9.3 pre-release (2026-12-05 build), on Windows 11: frey skills add installed it from the repository root (~/.frey/skills/forma), and a DeepSeek turn read its SKILL.md before using Forma"],
+        "commit": "5cecae80d791c63d0e9524996b51a3183d6f472c"
+      }
+    },
+    {
+      "name": "ponytail",
+      "description": "Ponytail (DietrichGebert/ponytail 5.4.0, MIT): only its core skill, skills/ponytail — 'lazy senior dev': the smallest change that fully solves a coding task, and a short reply that ends with one or two lines on what was skipped or not checked. Levels lite, full (default) and ultra: `/ponytail lite|full|ultra` or say it; 'stop ponytail' or 'normal mode' stops it. Frey has no hook to keep it on: the model reads it when a task looks like coding. Measured on Frey's 24 core eval cases with deepseek-flash (2026-12-20): read in 17 of 24 (every fix, feature and refactor, none of the find questions), still 24 of 24 passed, 241 lines changed against 284 and 281 in two runs without it (−15%), +16% tokens per case. Its own '53% less code' was measured on Opus 5.5.",
+      "source": "https://github.com/DietrichGebert/ponytail.git#c01848810e995f356b91dfcf5d1d24fa8c5dda67@ponytail",
+      "path": "skills/ponytail",
+      "license": "MIT",
+      "verified": {
+        "date": "2026-12-20",
+        "with": ["frey 1.0.0 pre-release (T-0255: frey skills add on Windows x86_64 — GitHub's zip of the pinned commit, the git fetch there stalled; core eval 24 cases, deepseek-flash)"],
+        "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+      }
     }
   ]
 }

@@ -1,0 +1,32 @@
+# Weekly: a draft of the local model catalog (Frey T-0209) — candidates from Hugging Face (GGUF, by task,
+# the most downloaded and trending), models.dev's capabilities and ModelScope's downloads for the review —
+# uploaded for a person to read. Nothing is committed: the reviewed entries go into catalog/local-models.json
+# by hand (`python3 scripts/local_models.py promote …`), in Frey's repository first (its built-in copy is
+# this file byte for byte), then here.
+name: local-models
+
+on:
+  schedule:
+    - cron: "17 4 * * 1" # Monday 12:17 Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: The script's tests and the catalog's check
+        run: |
+          python3 scripts/test_local_models.py
+          python3 scripts/local_models.py check catalog/local-models.json
+      - name: Draft
+        run: python3 scripts/local_models.py draft --out draft --date "$(date -u +%F)"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: local-models-draft
+          path: draft/
+          retention-days: 30

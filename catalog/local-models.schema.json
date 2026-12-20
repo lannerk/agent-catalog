@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/lannerk/agent-catalog/main/catalog/local-models.schema.json",
+  "title": "Local model catalog (Frey and PiEv), schema 1",
+  "description": "T-0209 (Frey), the format agreed between Frey's and PiEv's reviewers on 2026-12-15. The local models besides the decision models (those stay in decision-models.json): one entry per model, within a class the most downloaded first (Hugging Face and ModelScope when drafted). Readers read wide: an entry with a key, a class or a shape they do not know is left out (said), the others stay; https://, the SHA-256, plain file names and unique ids are strict. An entry without llama_cpp is listed, not installed. Drafted weekly by scripts/local_models.py (Hugging Face, models.dev, ModelScope), promoted by a person.",
+  "type": "object",
+  "required": ["schema", "version", "models"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": 1 },
+    "version": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "description": "The date; the newer of two good copies is the later date." },
+    "models": { "type": "array", "items": { "$ref": "#/$defs/model" } }
+  },
+  "$defs": {
+    "https": { "type": "string", "pattern": "^https://[^\\s]+$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "file": { "type": "string", "pattern": "^[^/\\\\]+$", "not": { "enum": [".", ".."] } },
+    "license": {
+      "type": "object",
+      "required": ["id", "url", "class"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "url": { "type": "string" },
+        "class": { "enum": ["open", "non_commercial", "conditional"], "description": "non_commercial and conditional are listed, never recommended." },
+        "note": { "type": "string" }
+      }
+    },
+    "model": {
+      "type": "object",
+      "required": ["id", "name", "maker", "base", "class", "memory_gb", "vram_gb", "license", "languages", "recommended", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$" },
+        "name": { "type": "string", "minLength": 1 },
+        "maker": { "type": "string" },
+        "base": { "type": "string" },
+        "class": { "enum": ["chat", "embed", "rerank", "vision", "ocr", "asr", "tts"] },
+        "llama_cpp": {
+          "type": "object",
+          "description": "The file llama.cpp runs, its address pinned to a commit. Frey installs it into its models directory as <id>/<file>, the projector beside it.",
+          "required": ["url", "file", "sha256", "size", "context"],
+          "additionalProperties": false,
+          "properties": {
+            "url": { "$ref": "#/$defs/https" },
+            "file": { "$ref": "#/$defs/file" },
+            "sha256": { "$ref": "#/$defs/sha256" },
+            "size": { "type": "integer", "minimum": 1 },
+            "context": { "type": "integer", "minimum": 1, "description": "The context it is started with." },
+            "mmproj": {
+              "type": "object",
+              "description": "Added by Frey's developer on 2026-12-20 (to align with PiEv): the projector of a vision or OCR model, the codec of a speech model. file is its name once installed and begins with mmproj (llama.cpp's router finds it so); url may name it otherwise.",
+              "required": ["url", "file", "sha256", "size"],
+              "additionalProperties": false,
+              "properties": {
+                "url": { "$ref": "#/$defs/https" },
+                "file": { "allOf": [{ "$ref": "#/$defs/file" }, { "pattern": "^mmproj" }] },
+                "sha256": { "$ref": "#/$defs/sha256" },
+                "size": { "type": "integer", "minimum": 1 }
+              }
+            }
+          }
+        },
+        "memory_gb": { "type": "integer", "minimum": 1, "description": "To run on the processor (an estimate: the file, the context, the server)." },
+        "vram_gb": { "type": "integer", "minimum": 1, "description": "To run whole on a graphics card." },
+        "license": { "$ref": "#/$defs/license" },
+        "languages": { "type": "array", "items": { "type": "string" } },
+        "recommended": { "type": "boolean", "description": "Only with an open licence and llama_cpp." },
+        "source": { "$ref": "#/$defs/https" },
+        "modelscope": { "type": "string", "minLength": 1, "description": "ModelScope's repository, only when its name is not Hugging Face's." },
+        "models_dev": { "type": "string", "minLength": 1, "description": "models.dev's id; how to choose it is not settled: not filled yet." }
+      }
+    }
+  }
+}
