@@ -15,7 +15,7 @@
         "additionalProperties": false,
         "required": ["name", "verified", "connector"],
         "properties": {
-          "name": { "type": "string", "description": "The server's name in the official registry (and so in the mirror)." },
+          "name": { "type": "string", "description": "The server's name in the official registry (and so in the mirror); for a vendor's own hosted server the registry does not list, a name of the same form on the vendor's domain (`com.qq.docs/tencent-docs`): Frey finds it from this entry alone (T-0202)." },
           "title": { "type": "string", "maxLength": 60, "description": "What to call it on a card (the registry's server.json has the same field); without it clients show the part of name after the last slash." },
           "publisher": {
             "type": "object",

@@ -308,6 +308,288 @@
         }
       ],
       "notes": "Leonxlnx/earshot v1.0.0 (MIT), installed from its GitHub repository at the pinned v1.0.0 commit with the mcp extra: the PyPI package called earshot is a different project. 20 tools to listen to, measure, rank, compare and critique sounds and to render sound effects, all on the CPU. EARSHOT_THREADS is not declared by earshot itself; this entry declares it from its README. Needs uv (Python 3.10+). Not listed in the official MCP registry (checked 2026-12-13); named after its repository or domain."
+    },
+    {
+      "name": "com.qq.docs/tencent-docs",
+      "verified": {
+        "date": "2026-11-27",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-27 build), on Windows 11: signed in by the person with frey connectors auth on 2026-11-28 (OAuth with dynamic registration and PKCE S256); frey connectors test connected and listed 251 tools; no tool called yet"
+        ],
+        "version": "1.0.0"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://docs.qq.com/openapi/mcp"
+      },
+      "notes": "Tencent Docs (腾讯文档), Tencent's own hosted MCP server: read, write and manage your documents and sheets. It is not in the MCP Registry, so only this entry has it (`frey connectors add com.qq.docs/tencent-docs`). Sign in in the browser: `frey connectors auth tencent_docs` (OAuth with dynamic registration and PKCE; the scopes are docs:read, docs:write, docs:manage). If the sign-in does not go through, an access token from https://docs.qq.com/open/auth/mcp.html works instead: add it by hand with `--header \"Authorization: ${TENCENT_DOCS_TOKEN}\"` (no Bearer prefix)."
+    },
+    {
+      "name": "com.tencent.meeting/wemeet",
+      "verified": {
+        "date": "2026-11-27",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-27 build), on Windows 11: the browser sign-in does not work for Frey — its registration endpoint refused Frey's dynamic client registration on 2026-11-28 (HTTP 400 invalid_client_metadata: client_name or redirect_uris not registered: it registers only clients it knows); the token way in the notes not tried here"
+        ],
+        "version": "1.0.0"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://mcp.meeting.tencent.com/mcp/wemeet-open/v1"
+      },
+      "notes": "Tencent Meeting (腾讯会议), Tencent's own hosted MCP server: schedule, look up and manage meetings. Not in the MCP Registry, so only this entry has it (`frey connectors add com.tencent.meeting/wemeet`). Its browser sign-in (OAuth at work.medialab.qq.com) takes only clients Tencent Meeting has registered, and Frey is not one (2026-11-28: dynamic registration refused, \"client_name or redirect_uris not registered\"), so use a token from https://meeting.tencent.com/ai-skill.html instead, added by hand: `--header \"X-Tencent-Meeting-Token: ${TENCENT_MEETING_TOKEN}\" --header \"X-Skill-Version: v1.0.1\"`. Configuration as Tencent Meeting's AI skill page said on 2026-11-28; the token route not run with Frey."
+    },
+    {
+      "name": "com.dida365/dida365",
+      "verified": {
+        "date": "2026-11-27",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-27 build), on Windows 11: signed in by the person with frey connectors auth on 2026-11-28 (OAuth with dynamic registration and PKCE S256); frey connectors test connected and listed 59 tools; no tool called yet"
+        ],
+        "version": "1.0.0"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://mcp.dida365.com"
+      },
+      "notes": "Dida365 (滴答清单, TickTick in China), the vendor's own hosted MCP server (https://help.dida365.com/articles/7438132116019216384): read and write your tasks. Not in the MCP Registry, so only this entry has it (`frey connectors add com.dida365/dida365`). Sign in in the browser: `frey connectors auth dida365` (OAuth with dynamic registration and PKCE; scopes tasks:read, tasks:write); the help page also offers an API token for an Authorization header instead."
+    },
+    {
+      "name": "com.notion/mcp",
+      "verified": {
+        "date": "2026-11-27",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-27 build), on Windows 11: signed in by the person with frey connectors auth on 2026-11-28 (OAuth with dynamic registration and PKCE S256); frey connectors test connected and listed 77 tools; no tool called yet"
+        ],
+        "version": "1.0.1"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://mcp.notion.com/mcp"
+      },
+      "notes": "Notion's own hosted MCP server: search, read and edit your pages and databases. Add it with a name of its own: `frey connectors add com.notion/mcp --as notion` (the registry name ends in mcp), then sign in in the browser: `frey connectors auth notion` (OAuth with dynamic registration and PKCE)."
+    },
+    {
+      "name": "app.linear/linear",
+      "verified": {
+        "date": "2026-11-27",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-27 build), on Windows 11: signed in by the person with frey connectors auth on 2026-11-28 (OAuth with dynamic registration and PKCE S256); frey connectors test connected and listed 70 tools; no tool called yet"
+        ],
+        "version": "1.0.2"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://mcp.linear.app/mcp"
+      },
+      "notes": "Linear's own hosted MCP server: issues, projects and comments. Sign in in the browser: `frey connectors auth linear` (OAuth with dynamic registration and PKCE; scopes read, write)."
+    },
+    {
+      "name": "com.atlassian/atlassian-mcp-server",
+      "verified": {
+        "date": "2026-11-27",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-27 build), on Windows 11: the server's sign-in found (HTTP 401 with RFC 9728 metadata, an authorization server with dynamic client registration and PKCE S256); not yet signed in and called here — the person signs in"
+        ],
+        "version": "2.0.0"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://mcp.atlassian.com/v2/mcp"
+      },
+      "notes": "Atlassian's own hosted MCP server (Rovo MCP): Jira and Confluence of your Atlassian Cloud sites. Sign in in the browser: `frey connectors auth atlassian` (OAuth at auth.atlassian.com with dynamic registration and PKCE); an admin of the site may have to allow it first. Your Atlassian account needs a Jira or Confluence Cloud site (a free one works): without one, the sign-in page offers no site and says \"Your account isn't associated with a supported site\" (seen 2026-11-28). Configuration as Atlassian's Rovo MCP page said on 2026-11-28."
+    },
+    {
+      "name": "io.github.yuque/yuque-mcp",
+      "verified": {
+        "date": "2026-11-27",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-27 build): the package and its publisher checked (the yuque organisation's yuque-mcp-server, https://yuque.github.io/yuque-ecosystem/); not yet run with a token here"
+        ],
+        "version": "0.1.4"
+      },
+      "connector": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "yuque-mcp@0.1.4"
+        ],
+        "env": {
+          "YUQUE_PERSONAL_TOKEN": "${YUQUE_PERSONAL_TOKEN}"
+        }
+      },
+      "notes": "Yuque (语雀), the vendor's own MCP server (yuque/yuque-mcp-server, MIT): search, read and write your knowledge bases, docs and notes. It runs on this computer with Node.js (npx) and a personal token: create one at https://www.yuque.com/settings/tokens (give it only the knowledge bases it needs), set YUQUE_PERSONAL_TOKEN in your environment, then `frey connectors test yuque`. No browser sign-in: Yuque offers none for MCP."
+    },
+    {
+      "name": "com.slack/slack",
+      "verified": {
+        "date": "2026-11-28",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-28 build): the entry read and planned by frey connectors add in the tests; not signed in or called here — it needs the person's own Slack app (the requester picks whether to sign in)"
+        ],
+        "version": "1.0.0"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://mcp.slack.com/mcp",
+        "oauth_client_id": "${SLACK_CLIENT_ID}",
+        "oauth_client_secret": "${SLACK_CLIENT_SECRET}",
+        "oauth_redirect_uri": "http://localhost:3118/callback",
+        "oauth_scopes": [
+          "search:read.public",
+          "search:read.private",
+          "search:read.im",
+          "search:read.mpim",
+          "channels:history",
+          "groups:history",
+          "im:history",
+          "mpim:history",
+          "users:read",
+          "chat:write"
+        ]
+      },
+      "notes": "Slack's own hosted MCP server (https://docs.slack.dev/ai/slack-mcp-server/): search and read messages, channels and threads, send messages. First do this yourself, at https://api.slack.com/apps: create an app for your workspace; under OAuth & Permissions add the redirect URL http://localhost:3118/callback (it must say localhost, with that port) and these User Token Scopes: search:read.public, search:read.private, search:read.im, search:read.mpim, channels:history, groups:history, im:history, mpim:history, users:read, chat:write; turn on MCP (Model Context Protocol) under Agents & AI Apps; the app must be an internal app of your workspace or published in the Slack Marketplace (Slack does not let unlisted apps use MCP), and a workspace admin may have to approve it. No secret is needed if you turn on PKCE for the app (https://docs.slack.dev/authentication/using-pkce; once on it cannot be turned off, so try it with an app made for the purpose): then only set SLACK_CLIENT_ID to the app's Client ID. Without PKCE the app's Client Secret is needed too: `frey connectors auth slack` asks for it when SLACK_CLIENT_SECRET is not set, and keeps it. Then `frey connectors add com.slack/slack` and `frey connectors auth slack` (Slack registers no clients itself, so Frey signs in as your app). Slack offers no revocation endpoint: to cut the sign-in off at Slack, remove the app's access on your workspace's Manage apps page. Configuration as Slack's MCP and PKCE pages said on 2026-11-30; not yet signed in with Frey."
+    },
+    {
+      "name": "com.google/gmail",
+      "verified": {
+        "date": "2026-11-28",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-28 build): the entry read and planned by frey connectors add in the tests; not signed in or called here — it needs the person's own Google Cloud project and OAuth client (the requester picks whether to sign in)"
+        ],
+        "version": "1.0.0"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://gmailmcp.googleapis.com/mcp/v1",
+        "oauth_client_id": "${GOOGLE_OAUTH_CLIENT_ID}",
+        "oauth_client_secret": "${GOOGLE_OAUTH_CLIENT_SECRET}",
+        "oauth_redirect_uri": "http://localhost:3119/callback",
+        "oauth_scopes": [
+          "https://www.googleapis.com/auth/gmail.readonly",
+          "https://www.googleapis.com/auth/gmail.compose"
+        ]
+      },
+      "notes": "Gmail's remote MCP server, one of Google Workspace's (https://developers.google.com/workspace/guides/configure-mcp-servers): search and read mail, write drafts. First do this yourself, in the Google Cloud console of a project of yours: enable the Gmail API and the Gmail MCP API (`gcloud services enable gmail.googleapis.com gmailmcp.googleapis.com --project=PROJECT_ID`); set up the OAuth consent screen (Google Auth Platform: Branding, Audience — add yourself as a test user while it is in testing —, Data Access with the scopes gmail.readonly and gmail.compose); then under Clients create an OAuth client of type Web application with the authorized redirect URI http://localhost:3119/callback and \"Use this client for an AI-powered agent\" selected. Set GOOGLE_OAUTH_CLIENT_ID and GOOGLE_OAUTH_CLIENT_SECRET in your environment to its client ID and secret, `frey connectors add com.google/gmail`, and sign in in the browser: `frey connectors auth gmail`. The entry asks for those two scopes only (the server lists 22, the whole mailbox among them). Drive, Calendar, Chat and People have servers of the same kind (https://drivemcp.googleapis.com/mcp/v1, https://calendarmcp.googleapis.com/mcp/v1, …): enable their APIs and add them by hand with the same four oauth_ keys and their own scopes. Signing out asks Google to revoke the tokens; your account's Third-party connections page (https://myaccount.google.com/connections) shows and removes them too. Configuration as Google's MCP page said on 2026-11-28; not yet signed in with Frey."
+    },
+    {
+      "name": "com.microsoft/workiq",
+      "verified": {
+        "date": "2026-11-28",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-28 build): the entry read and planned by frey connectors add in the tests; not signed in or called here — it needs a Microsoft 365 work or school tenant whose admin consented to Work IQ, and a Copilot Studio billing plan (the requester has none to check it with)"
+        ],
+        "version": "1.0.1"
+      },
+      "connector": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@microsoft/workiq@1.0.1",
+          "mcp"
+        ]
+      },
+      "notes": "Needs a Microsoft 365 work or school tenant: its admin's consent to Work IQ and a Copilot Studio billing plan — not checked with Frey (no such tenant to check it with). Microsoft Work IQ (https://learn.microsoft.com/microsoft-365-copilot/extensibility/workiq-overview), Microsoft's own MCP server for Microsoft 365: mail, calendar, Teams, files and Copilot answers, with your account's permissions. It runs on this computer with Node.js (npx) and signs in with Microsoft Entra ID itself. First, what Frey cannot do for you: a work or school Microsoft 365 account; an admin of your tenant consents to the Work IQ app (https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/enable-work-iq); a usage-based billing plan in Copilot Studio (an Azure subscription and resource group) with you assigned to it; and once, in a terminal, `npx -y @microsoft/workiq@1.0.1 accept-eula`. Then `frey connectors add com.microsoft/workiq`. Work IQ is generally available since 2026-06-16 (versions before it are no longer supported); its `retrieve` tool is still a preview, and writes (sending mail, creating items) are blocked until the tenant's policy allows them. Another tenant than your account's default: add `-t <tenant id>` after `mcp` in the entry. Configuration as Microsoft's Work IQ pages said on 2026-11-28; not run with Frey."
+    },
+    {
+      "name": "com.x/xapi",
+      "verified": {
+        "date": "2026-11-28",
+        "with": [
+          "frey 0.9.3 pre-release (2026-11-28 build): the entry read and planned by frey connectors add in the tests; not signed in or called here — it needs the person's own X developer app (the requester picks whether to sign in)"
+        ],
+        "version": "1.3.4"
+      },
+      "connector": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@xdevplatform/xurl@1.3.4",
+          "mcp",
+          "https://api.x.com/mcp"
+        ],
+        "env": {
+          "CLIENT_ID": "${X_CLIENT_ID}",
+          "REDIRECT_URI": "http://127.0.0.1:8080/callback"
+        }
+      },
+      "notes": "X's own hosted MCP server for the X API (https://docs.x.com/tools/mcp): search posts and users, bookmarks, trends, drafts, with your account's access. It connects through X's xurl bridge (MIT), which runs on this computer with Node.js (npx) and holds the sign-in itself (https://api.x.com/mcp has no sign-in an MCP client can find). First do this yourself: a developer account at https://console.x.com (the X API is paid by use); an app with OAuth 2.0 turned on (type Native App: no secret needed) and the callback URL http://127.0.0.1:8080/callback, as X says to use 127.0.0.1 and not localhost for a local callback (https://docs.x.com/fundamentals/developer-apps; the entry hands it to xurl as REDIRECT_URI); set X_CLIENT_ID in your environment to its Client ID (an app of another type has a Client Secret too: add CLIENT_SECRET = \"${X_CLIENT_SECRET}\" to the entry's env). Sign in once in a terminal, with CLIENT_ID (and CLIENT_SECRET, if the app has one) and REDIRECT_URI=http://127.0.0.1:8080/callback set: `npx -y @xdevplatform/xurl@1.3.4 auth oauth2` (the browser opens; the token is kept in ~/.xurl/auth.yml and the bridge refreshes it) — otherwise the bridge opens the browser the first time Frey starts it, and X says to give that 300 seconds (`startup_timeout_secs = 300` in the entry). Then `frey connectors add com.x/xapi`. To cut the sign-in off at X, remove the app on https://x.com/settings/connected_apps. Configuration as X's MCP page and xurl's README said on 2026-11-28 and 2026-11-30; not run with Frey."
+    },
+    {
+      "name": "com.cloudflare/api",
+      "verified": {
+        "date": "2026-12-04",
+        "with": [
+          "frey 0.9.3 pre-release (2026-12-04 build): the entry read and planned by frey connectors add in the tests; not signed in or called here (the requester signs in with his own Cloudflare account)"
+        ],
+        "version": "1.0.0"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://mcp.cloudflare.com/mcp"
+      },
+      "notes": "Cloudflare's own hosted MCP server for the whole Cloudflare API (https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/): search the API and its docs, then run calls against your account with the permissions you grant. Cloudflare recommends it over its product servers, several of which (Workers Bindings, Observability, Builds, Radar, Logpush, AI Gateway, AutoRAG, Audit Logs, DNS Analytics, GraphQL) its repository marks deprecated in favour of this one. Add it with a name of its own: `frey connectors add com.cloudflare/api --as cloudflare`, then sign in in the browser: `frey connectors auth cloudflare` (OAuth with dynamic registration and PKCE: no app to make first). On Cloudflare's consent page you choose the account and what to grant; a sign-in starts with user:read and account:read, and a call that needs more asks again. Its execute tool can change your account when you grant write permissions: grant read-only ones unless you mean to. For automation Cloudflare also takes an API token as a bearer header instead of the sign-in. Configuration as Cloudflare's page and the server's OAuth metadata (registration endpoint present) said on 2026-12-04; not yet signed in with Frey."
+    },
+    {
+      "name": "com.cloudflare.mcp/mcp",
+      "verified": {
+        "date": "2026-12-04",
+        "with": [
+          "frey 0.9.3 pre-release (2026-12-04 build): the entry read and planned by frey connectors add in the tests; not signed in or called here"
+        ],
+        "version": "1.0.0"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://docs.mcp.cloudflare.com/mcp"
+      },
+      "notes": "Cloudflare's documentation server (the first server of Cloudflare's entry in the MCP registry): up-to-date reference on Cloudflare's products, read-only; no sign-in. Add it with a name of its own: `frey connectors add com.cloudflare.mcp/mcp --as cloudflare-docs` (the registry name ends in mcp). Cloudflare's other product servers are left out: most are deprecated in favour of the API server (com.cloudflare/api), and the rest (containers, browser, DEX, CASB) are for particular products. Configuration as Cloudflare's page said on 2026-12-04; not yet called with Frey."
+    },
+    {
+      "name": "io.github.github/github-mcp-server",
+      "verified": {
+        "date": "2026-12-04",
+        "with": [
+          "frey 0.9.3 pre-release (2026-12-04 build): the entry read and planned by frey connectors add in the tests; not signed in or called here — it needs the person's own GitHub OAuth app (the requester picks whether to sign in)"
+        ],
+        "version": "0.30.1"
+      },
+      "connector": {
+        "transport": "streamable-http",
+        "url": "https://api.githubcopilot.com/mcp/",
+        "oauth_client_id": "${GITHUB_CLIENT_ID}",
+        "oauth_client_secret": "${GITHUB_CLIENT_SECRET}",
+        "oauth_redirect_uri": "http://localhost:3120/callback",
+        "oauth_scopes": [
+          "repo",
+          "read:org"
+        ]
+      },
+      "notes": "GitHub's own hosted MCP server (https://github.com/github/github-mcp-server): repositories, files, issues, pull requests, Actions and more, with your account's access. GitHub registers no clients itself: each host signs in as an OAuth app or GitHub App of its own, so first do this yourself at https://github.com/settings/developers: a new OAuth App whose Authorization callback URL is http://localhost:3120/callback; set GITHUB_CLIENT_ID in your environment to its Client ID and generate a client secret (`frey connectors auth github` asks for it when GITHUB_CLIENT_SECRET is not set, and keeps it). Then `frey connectors add io.github.github/github-mcp-server --as github` and `frey connectors auth github`. The sign-in asks for repo and read:org; a tool that needs another scope makes GitHub ask again. An organization may have to approve the app before its repositories show (its OAuth app policy), and Copilot's MCP policy of a business or enterprise account may turn the server off. Only tools that read: put /readonly at the end of the url (https://api.githubcopilot.com/mcp/readonly). Instead of the sign-in, a personal access token: remove the oauth_ lines and write headers = { Authorization = \"Bearer ${GITHUB_PERSONAL_ACCESS_TOKEN}\" }, with the token in that environment variable (never in the file). GitHub Enterprise Server has no remote server (use GitHub's local server); GitHub Enterprise Cloud with data residency (ghe.com) has its own address. To cut the sign-in off, revoke the app at https://github.com/settings/applications. Configuration as GitHub's README and remote-server page said on 2026-12-04; not yet signed in with Frey."
+    },
+    {
+      "name": "io.github.wrong-nebula/forma",
+      "verified": {
+        "date": "2026-12-05",
+        "with": [
+          "frey 0.9.3 pre-release (2026-12-05 build), on Windows 11 with Node.js 24: frey connectors test connected and listed its 4 tools; a DeepSeek turn called eval (a 20 mm cube) and then export, which wrote a 684-byte binary STL"
+        ],
+        "version": "0.4.5"
+      },
+      "connector": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "-p",
+          "forma-3d@0.4.5",
+          "forma-3d-mcp"
+        ]
+      },
+      "notes": "Forma's own MCP server (wrong-nebula/forma; GPL-3.0-or-later): a small headless 3D solid-modelling engine — 4 tools: eval (parts in a short pipe language), inspect, tx (snapshots and rollback) and export (GLB, STEP, 3MF, STL, OBJ, PNG preview); about 690 tokens of tool definitions per request (Frey's estimate). From the npm package forma-3d pinned at 0.4.5 (Node.js 18+); forma-3d-mcp is a command inside that package, not a package of its own. A new project, opened 2026-12-02 and kept by one person; its speed and pass-rate figures are its author's own. Not Blender: no sculpting, animation or materials. Not Autodesk Forma (com.aecomcps/forma-mcp), a different product. Its skill (forma in the skills list) costs only its name and description until used."
     }
   ]
 }

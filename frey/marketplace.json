@@ -49,6 +49,69 @@
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       }
+    },
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail",
+        "sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+      },
+      "description": "Lazy senior dev mode: six skills that push the model to the simplest working solution (YAGNI, standard library first, no abstractions nobody asked for). In Claude Code its hooks keep it on all the time; Frey does not run those hook events yet (SessionStart, UserPromptSubmit, SubagentStart), so here it is ordinary skills — to keep it always on, copy its AGENTS.md into your own AGENTS.md.",
+      "version": "5.3.3",
+      "category": "development",
+      "tags": [
+        "recommended"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/DietrichGebert/ponytail",
+      "content_sha256": "5eaad241b756303c973d72c7ec803858c9329b6932422b08ff75697037d9bb78",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "diagram-design",
+      "source": {
+        "source": "github",
+        "repo": "cathrynlavery/diagram-design",
+        "sha": "795eec47fd376e5dda0b9e056a49520060cd2f13"
+      },
+      "description": "Editorial diagrams as one self-contained HTML file with inline SVG (architecture, flowcharts, sequence, state machines, ER, swimlanes, Gantt and more; it can redraw draw.io, Mermaid, Excalidraw and PlantUML). It needs Python for redrawing, checks and export (PNG also needs Playwright: pip install playwright && playwright install chromium). Its diagrams load Google Fonts by default — the only request they make, and it may not load in mainland China; ask it for system fonts and the diagrams make none. The first time in a project it asks whether to match your brand's colours and fonts; keeping its defaults is fine. Unused, it costs only its name and description in the skill list; used, it reads its SKILL.md (about 33,000 characters) and the one reference for the kind of diagram drawn.",
+      "version": "2.6.181",
+      "category": "design",
+      "tags": [
+        "recommended"
+      ],
+      "license": "MIT",
+      "homepage": "https://diagramdesign.dev",
+      "content_sha256": "fec71af271daa77a52763b77a2e4f146e43bb80c915b723935a9c61ec0672ce0",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills",
+        "sha": "58af1d77d729302e277e034758973e42561a63f8"
+      },
+      "description": "Matt Pocock's engineering skills: 27 of them — 11 the model can pick by itself (code-review, codebase-design, diagnosing-bugs, domain-modeling, grilling, pr, prototype, research, tdd, wizard, writing-for-agents) and 16 you start by name (/grill-me, /triage and the rest). It runs no program of its own. Always loaded, the 11 cost about 960 tokens of the system prompt (Frey's own estimate, measured on 1.3.2); the 16 cost nothing until called.",
+      "version": "1.3.2",
+      "category": "development",
+      "tags": [
+        "recommended"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/mattpocock/skills",
+      "content_sha256": "a05d6582f428942990d1c6f9c881dd0a264814820e383018190882513fd0ae2a",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
     }
   ]
 }
