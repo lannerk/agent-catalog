@@ -23,7 +23,7 @@
     },
     {
       "name": "com.browser-use/browser-use",
-      "title": "browser-use",
+      "title": "Browser Use",
       "publisher": {
         "name": "Browser Use",
         "source": "https://github.com/browser-use/browser-use"
@@ -311,6 +311,11 @@
     },
     {
       "name": "com.qq.docs/tencent-docs",
+      "title": "Tencent Docs",
+      "publisher": {
+        "name": "Tencent",
+        "source": "https://docs.qq.com/open/auth/mcp.html"
+      },
       "verified": {
         "date": "2026-11-27",
         "with": [
@@ -326,6 +331,11 @@
     },
     {
       "name": "com.tencent.meeting/wemeet",
+      "title": "Tencent Meeting",
+      "publisher": {
+        "name": "Tencent",
+        "source": "https://meeting.tencent.com/ai-skill.html"
+      },
       "verified": {
         "date": "2026-11-27",
         "with": [
@@ -341,6 +351,11 @@
     },
     {
       "name": "com.dida365/dida365",
+      "title": "Dida365",
+      "publisher": {
+        "name": "Dida365",
+        "source": "https://help.dida365.com/articles/7438132116019216384"
+      },
       "verified": {
         "date": "2026-11-27",
         "with": [
@@ -356,6 +371,11 @@
     },
     {
       "name": "com.notion/mcp",
+      "title": "Notion",
+      "publisher": {
+        "name": "Notion",
+        "source": "https://developers.notion.com/docs/mcp"
+      },
       "verified": {
         "date": "2026-11-27",
         "with": [
@@ -371,6 +391,11 @@
     },
     {
       "name": "app.linear/linear",
+      "title": "Linear",
+      "publisher": {
+        "name": "Linear",
+        "source": "https://linear.app/docs/mcp"
+      },
       "verified": {
         "date": "2026-11-27",
         "with": [
@@ -386,6 +411,11 @@
     },
     {
       "name": "com.atlassian/atlassian-mcp-server",
+      "title": "Atlassian",
+      "publisher": {
+        "name": "Atlassian",
+        "source": "https://support.atlassian.com/rovo/docs/getting-started-with-the-atlassian-remote-mcp-server/"
+      },
       "verified": {
         "date": "2026-11-27",
         "with": [
@@ -401,6 +431,11 @@
     },
     {
       "name": "io.github.yuque/yuque-mcp",
+      "title": "Yuque",
+      "publisher": {
+        "name": "Yuque",
+        "source": "https://github.com/yuque/yuque-mcp-server"
+      },
       "verified": {
         "date": "2026-11-27",
         "with": [
@@ -423,6 +458,11 @@
     },
     {
       "name": "com.slack/slack",
+      "title": "Slack",
+      "publisher": {
+        "name": "Slack",
+        "source": "https://docs.slack.dev/ai/slack-mcp-server/"
+      },
       "verified": {
         "date": "2026-11-28",
         "with": [
@@ -453,6 +493,11 @@
     },
     {
       "name": "com.google/gmail",
+      "title": "Gmail",
+      "publisher": {
+        "name": "Google",
+        "source": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+      },
       "verified": {
         "date": "2026-11-28",
         "with": [
@@ -475,6 +520,11 @@
     },
     {
       "name": "com.microsoft/workiq",
+      "title": "Microsoft Work IQ",
+      "publisher": {
+        "name": "Microsoft",
+        "source": "https://learn.microsoft.com/microsoft-365-copilot/extensibility/workiq-overview"
+      },
       "verified": {
         "date": "2026-11-28",
         "with": [
@@ -495,6 +545,11 @@
     },
     {
       "name": "com.x/xapi",
+      "title": "X",
+      "publisher": {
+        "name": "X",
+        "source": "https://docs.x.com/tools/mcp"
+      },
       "verified": {
         "date": "2026-11-28",
         "with": [
@@ -520,6 +575,11 @@
     },
     {
       "name": "com.cloudflare/api",
+      "title": "Cloudflare",
+      "publisher": {
+        "name": "Cloudflare",
+        "source": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+      },
       "verified": {
         "date": "2026-12-04",
         "with": [
@@ -535,6 +595,11 @@
     },
     {
       "name": "com.cloudflare.mcp/mcp",
+      "title": "Cloudflare Docs",
+      "publisher": {
+        "name": "Cloudflare",
+        "source": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+      },
       "verified": {
         "date": "2026-12-04",
         "with": [
@@ -550,6 +615,11 @@
     },
     {
       "name": "io.github.github/github-mcp-server",
+      "title": "GitHub",
+      "publisher": {
+        "name": "GitHub",
+        "source": "https://github.com/github/github-mcp-server"
+      },
       "verified": {
         "date": "2026-12-04",
         "with": [
@@ -572,6 +642,11 @@
     },
     {
       "name": "io.github.wrong-nebula/forma",
+      "title": "Forma",
+      "publisher": {
+        "name": "wrong-nebula",
+        "source": "https://github.com/wrong-nebula/forma"
+      },
       "verified": {
         "date": "2026-12-05",
         "with": [

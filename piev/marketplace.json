@@ -14,18 +14,40 @@
       "title": "Git",
       "source": {
         "source": "archive",
-        "url": "https://raw.githubusercontent.com/lannerk/agent-catalog/main/apps/git/git-1.0.0.pievpkg",
-        "sha256": "77a95f1af2501ef460e20a33668be61c5e59ebfe0e0ea779a7ac02126770aaa4",
-        "size": 104838
+        "url": "https://raw.githubusercontent.com/lannerk/agent-catalog/main/apps/git/git-1.0.1.pievpkg",
+        "sha256": "ce2d200033d752939befa62f94b9e98f668377a2a2edc093b7a1b15a16b03b1f",
+        "size": 104859
       },
-      "description": "Git 应用：一整页看提交历史、分支、改动和远程；装上后左边竖条多一个入口，卸掉就没有。Official PiEv app (app-view package git@1.0.0); PiEv installs its bundled copy, checked against this sha256.",
-      "version": "1.0.0",
+      "description": "Git 应用：一整页看提交历史、分支、改动和远程；装上后左边竖条多一个入口，卸掉就没有。Official app (app-view package git@1.0.1); installs the bundled copy, checked against this sha256.",
+      "version": "1.0.1",
       "category": "app",
       "tags": [
         "recommended",
         "app"
       ],
       "homepage": "https://github.com/lannerk/agent-catalog/tree/main/apps/git",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      }
+    },
+    {
+      "name": "piev.evolve",
+      "title": "自我演化",
+      "source": {
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/lannerk/agent-catalog/main/apps/evolve/piev.evolve-1.0.2.pievpkg",
+        "sha256": "bcb6ca5808d8ae99924efb08e7df8effb8e317a3a6b20fb916cd7bb7a74801d8",
+        "size": 502897
+      },
+      "description": "自我演化：让 AI 看自己哪里做得不顺、提改进；你在演进收件箱里批了才生效，只写演化目录。Official plugin (package piev.evolve@1.0.2); installs its bundled copy, checked against this sha256.",
+      "version": "1.0.2",
+      "category": "plugin",
+      "tags": [
+        "recommended",
+        "plugin"
+      ],
+      "homepage": "https://github.com/lannerk/agent-catalog/tree/main/apps/evolve",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "NONE"
