@@ -317,9 +317,10 @@
         "source": "https://docs.qq.com/open/auth/mcp.html"
       },
       "verified": {
-        "date": "2026-11-27",
+        "date": "2026-12-21",
         "with": [
-          "frey 0.9.3 pre-release (2026-11-27 build), on Windows 11: signed in by the person with frey connectors auth on 2026-11-28 (OAuth with dynamic registration and PKCE S256); frey connectors test connected and listed 251 tools; no tool called yet"
+          "frey 0.9.3 pre-release (2026-11-27 build), on Windows 11: signed in by the person with frey connectors auth on 2026-11-28 (OAuth with dynamic registration and PKCE S256); frey connectors test connected and listed 251 tools; no tool called yet",
+          "frey 1.0.0 pre-release (2026-12-21 build), on Windows 11 (T-0217): signed in again by the person in a test home; a Qwen3.6 turn (llama.cpp) chose query_space_list, and Frey refused the call — --mode read-only with no one to approve it, as its server does not mark the tool read-only; no call completed (the requester chose not to run it again)"
         ],
         "version": "1.0.0"
       },
@@ -357,9 +358,10 @@
         "source": "https://help.dida365.com/articles/7438132116019216384"
       },
       "verified": {
-        "date": "2026-11-27",
+        "date": "2026-12-21",
         "with": [
-          "frey 0.9.3 pre-release (2026-11-27 build), on Windows 11: signed in by the person with frey connectors auth on 2026-11-28 (OAuth with dynamic registration and PKCE S256); frey connectors test connected and listed 59 tools; no tool called yet"
+          "frey 0.9.3 pre-release (2026-11-27 build), on Windows 11: signed in by the person with frey connectors auth on 2026-11-28 (OAuth with dynamic registration and PKCE S256); frey connectors test connected and listed 59 tools; no tool called yet",
+          "frey 1.0.0 pre-release (2026-12-21 build), on Windows 11 (T-0217): signed in again by the person in a test home; a Qwen3.6 turn (llama.cpp) chose list_projects, and Frey refused the call — --mode read-only with no one to approve it, as its server does not mark the tool read-only; no call completed (the requester chose not to run it again)"
         ],
         "version": "1.0.0"
       },
