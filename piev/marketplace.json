@@ -36,12 +36,12 @@
       "title": "自我演化",
       "source": {
         "source": "archive",
-        "url": "https://raw.githubusercontent.com/lannerk/agent-catalog/main/apps/evolve/piev.evolve-1.0.2.pievpkg",
-        "sha256": "bcb6ca5808d8ae99924efb08e7df8effb8e317a3a6b20fb916cd7bb7a74801d8",
-        "size": 502897
+        "url": "https://raw.githubusercontent.com/lannerk/agent-catalog/main/apps/evolve/piev.evolve-1.0.3.pievpkg",
+        "sha256": "51d76d83e17feba1ab639f573302aa98273d9cca54f8aabf043f557ab1046506",
+        "size": 510094
       },
-      "description": "自我演化：让 AI 看自己哪里做得不顺、提改进；你在演进收件箱里批了才生效，只写演化目录。Official plugin (package piev.evolve@1.0.2); installs its bundled copy, checked against this sha256.",
-      "version": "1.0.2",
+      "description": "自我演化：让 AI 看自己哪里做得不顺、提改进；你在演进收件箱里批了才生效，只写演化目录。Official plugin (package piev.evolve@1.0.3); installs its bundled copy, checked against this sha256.",
+      "version": "1.0.3",
       "category": "plugin",
       "tags": [
         "recommended",
