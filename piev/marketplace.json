@@ -14,12 +14,12 @@
       "title": "Git",
       "source": {
         "source": "archive",
-        "url": "https://raw.githubusercontent.com/lannerk/agent-catalog/main/apps/git/git-1.0.1.pievpkg",
-        "sha256": "ce2d200033d752939befa62f94b9e98f668377a2a2edc093b7a1b15a16b03b1f",
-        "size": 104859
+        "url": "https://raw.githubusercontent.com/lannerk/agent-catalog/main/apps/git/git-1.0.2.pievpkg",
+        "sha256": "f7cf9a02ce3093452a4e8b8dd86de17fa463016608b18e73334661b46f8c688e",
+        "size": 104685
       },
-      "description": "Git 应用：一整页看提交历史、分支、改动和远程；装上后左边竖条多一个入口，卸掉就没有。Official app (app-view package git@1.0.1); installs the bundled copy, checked against this sha256.",
-      "version": "1.0.1",
+      "description": "看改动、提交、切分支；一整页看提交历史、分支、改动和远程，推送每次都先问你。Official app (app-view package git@1.0.2); installs the bundled copy, checked against this sha256.",
+      "version": "1.0.2",
       "category": "app",
       "tags": [
         "recommended",
@@ -29,6 +29,15 @@
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "NONE"
+      },
+      "piev": {
+        "app": {
+          "rank": 1,
+          "notes": {
+            "zh": "左边那一栏跟别的面板一个样子，各种风格下都有边线。",
+            "en": "The left column now looks like every other panel in all styles."
+          }
+        }
       }
     },
     {
